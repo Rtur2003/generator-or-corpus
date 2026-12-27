@@ -1,0 +1,2773 @@
+system,regime,train,source,generator,n,tpr
+S0,r0,sonics|fma,aime,AudioLDM 2 Large,103,1.0
+S0,r0,sonics|fma,aime,AudioLDM 2 Music,103,1.0
+S0,r0,sonics|fma,aime,MusicGen Large,106,1.0
+S0,r0,sonics|fma,aime,MusicGen Medium,98,1.0
+S0,r0,sonics|fma,aime,MusicGen Small,103,1.0
+S0,r0,sonics|fma,aime,Mustango,105,1.0
+S0,r0,sonics|fma,aime,Riffusion,109,1.0
+S0,r0,sonics|fma,aime,Stable Audio v1,110,1.0
+S0,r0,sonics|fma,aime,Stable Audio v2,104,1.0
+S0,r0,sonics|fma,aime,Suno v3,107,1.0
+S0,r0,sonics|fma,aime,Suno v3.5,103,1.0
+S0,r0,sonics|fma,aime,Udio,99,1.0
+S0,r0,sonics|fma,echoes,acestep,88,0.7386364
+S0,r0,sonics|fma,echoes,audioldm,152,1.0
+S0,r0,sonics|fma,echoes,brev,82,1.0
+S0,r0,sonics|fma,echoes,diffrhythm,161,1.0
+S0,r0,sonics|fma,echoes,elevenlabs,88,0.03409091
+S0,r0,sonics|fma,echoes,mubert,49,1.0
+S0,r0,sonics|fma,echoes,musicgen,149,1.0
+S0,r0,sonics|fma,echoes,producer,88,0.97727275
+S0,r0,sonics|fma,echoes,songgen,161,1.0
+S0,r0,sonics|fma,echoes,stableaudio,68,1.0
+S0,r0,sonics|fma,echoes,suno,78,1.0
+S0,r0,sonics|fma,echoes,udio,86,1.0
+S0,r0,sonics|fma,fakemusiccaps,MusicGen_medium,259,1.0
+S0,r0,sonics|fma,fakemusiccaps,audioldm2,247,1.0
+S0,r0,sonics|fma,fakemusiccaps,musicldm,250,1.0
+S0,r0,sonics|fma,fakemusiccaps,mustango,246,1.0
+S0,r0,sonics|fma,fakemusiccaps,stable_audio_open,248,1.0
+S0,r0,sonics|fma,music8k,acestep1.5,229,1.0
+S0,r0,sonics|fma,music8k,heartmula,217,1.0
+S0,r0,sonics|fma,music8k,minimax_2.6,56,0.0
+S0,r0,sonics|fma,music8k,mureka_v9,144,0.0
+S0,r0,sonics|fma,music8k,suno_v5,307,0.0
+S0,r0,sonics|fma,music8k,suno_v5.5,297,0.0
+S0,r0,sonics|jamendo,aime,AudioLDM 2 Large,103,1.0
+S0,r0,sonics|jamendo,aime,AudioLDM 2 Music,103,1.0
+S0,r0,sonics|jamendo,aime,MusicGen Large,106,0.018867925
+S0,r0,sonics|jamendo,aime,MusicGen Medium,98,0.030612245
+S0,r0,sonics|jamendo,aime,MusicGen Small,103,0.029126214
+S0,r0,sonics|jamendo,aime,Mustango,105,1.0
+S0,r0,sonics|jamendo,aime,Riffusion,109,0.0
+S0,r0,sonics|jamendo,aime,Stable Audio v1,110,0.018181818
+S0,r0,sonics|jamendo,aime,Stable Audio v2,104,0.01923077
+S0,r0,sonics|jamendo,aime,Suno v3,107,0.018691588
+S0,r0,sonics|jamendo,aime,Suno v3.5,103,0.029126214
+S0,r0,sonics|jamendo,aime,Udio,99,0.0
+S0,r0,sonics|jamendo,echoes,acestep,88,0.011363637
+S0,r0,sonics|jamendo,echoes,audioldm,152,1.0
+S0,r0,sonics|jamendo,echoes,brev,82,0.0
+S0,r0,sonics|jamendo,echoes,diffrhythm,161,0.0
+S0,r0,sonics|jamendo,echoes,elevenlabs,88,0.011363637
+S0,r0,sonics|jamendo,echoes,mubert,49,0.0
+S0,r0,sonics|jamendo,echoes,musicgen,149,0.0
+S0,r0,sonics|jamendo,echoes,producer,88,0.0
+S0,r0,sonics|jamendo,echoes,songgen,161,1.0
+S0,r0,sonics|jamendo,echoes,stableaudio,68,0.014705882
+S0,r0,sonics|jamendo,echoes,suno,78,0.0
+S0,r0,sonics|jamendo,echoes,udio,86,0.011627907
+S0,r0,sonics|jamendo,fakemusiccaps,MusicGen_medium,259,1.0
+S0,r0,sonics|jamendo,fakemusiccaps,audioldm2,247,1.0
+S0,r0,sonics|jamendo,fakemusiccaps,musicldm,250,1.0
+S0,r0,sonics|jamendo,fakemusiccaps,mustango,246,1.0
+S0,r0,sonics|jamendo,fakemusiccaps,stable_audio_open,248,1.0
+S0,r0,sonics|jamendo,music8k,acestep1.5,229,0.0
+S0,r0,sonics|jamendo,music8k,heartmula,217,0.0
+S0,r0,sonics|jamendo,music8k,minimax_2.6,56,0.0
+S0,r0,sonics|jamendo,music8k,mureka_v9,144,0.0
+S0,r0,sonics|jamendo,music8k,suno_v5,307,0.0
+S0,r0,sonics|jamendo,music8k,suno_v5.5,297,0.0
+S0,r0,fakemusiccaps|fma,aime,AudioLDM 2 Large,103,1.0
+S0,r0,fakemusiccaps|fma,aime,AudioLDM 2 Music,103,1.0
+S0,r0,fakemusiccaps|fma,aime,MusicGen Large,106,1.0
+S0,r0,fakemusiccaps|fma,aime,MusicGen Medium,98,1.0
+S0,r0,fakemusiccaps|fma,aime,MusicGen Small,103,1.0
+S0,r0,fakemusiccaps|fma,aime,Mustango,105,1.0
+S0,r0,fakemusiccaps|fma,aime,Riffusion,109,1.0
+S0,r0,fakemusiccaps|fma,aime,Stable Audio v1,110,1.0
+S0,r0,fakemusiccaps|fma,aime,Stable Audio v2,104,1.0
+S0,r0,fakemusiccaps|fma,aime,Suno v3,107,1.0
+S0,r0,fakemusiccaps|fma,aime,Suno v3.5,103,1.0
+S0,r0,fakemusiccaps|fma,aime,Udio,99,1.0
+S0,r0,fakemusiccaps|fma,echoes,acestep,88,0.022727273
+S0,r0,fakemusiccaps|fma,echoes,audioldm,152,1.0
+S0,r0,fakemusiccaps|fma,echoes,brev,82,0.0121951215
+S0,r0,fakemusiccaps|fma,echoes,diffrhythm,161,0.18012422
+S0,r0,fakemusiccaps|fma,echoes,elevenlabs,88,0.045454547
+S0,r0,fakemusiccaps|fma,echoes,mubert,49,0.0
+S0,r0,fakemusiccaps|fma,echoes,musicgen,149,1.0
+S0,r0,fakemusiccaps|fma,echoes,producer,88,0.022727273
+S0,r0,fakemusiccaps|fma,echoes,songgen,161,1.0
+S0,r0,fakemusiccaps|fma,echoes,stableaudio,68,0.04411765
+S0,r0,fakemusiccaps|fma,echoes,suno,78,0.0
+S0,r0,fakemusiccaps|fma,echoes,udio,86,0.034883723
+S0,r0,fakemusiccaps|fma,music8k,acestep1.5,229,0.008733625
+S0,r0,fakemusiccaps|fma,music8k,heartmula,217,0.00921659
+S0,r0,fakemusiccaps|fma,music8k,minimax_2.6,56,0.0
+S0,r0,fakemusiccaps|fma,music8k,mureka_v9,144,0.0
+S0,r0,fakemusiccaps|fma,music8k,suno_v5,307,0.0032573289
+S0,r0,fakemusiccaps|fma,music8k,suno_v5.5,297,0.0
+S0,r0,fakemusiccaps|fma,sonics,chirp-v2-xxl-alpha,62,1.0
+S0,r0,fakemusiccaps|fma,sonics,chirp-v3,126,1.0
+S0,r0,fakemusiccaps|fma,sonics,chirp-v3.5,474,1.0
+S0,r0,fakemusiccaps|fma,sonics,udio-120s,457,1.0
+S0,r0,fakemusiccaps|fma,sonics,udio-30s,131,1.0
+S0,r0,fakemusiccaps|jamendo,aime,AudioLDM 2 Large,103,1.0
+S0,r0,fakemusiccaps|jamendo,aime,AudioLDM 2 Music,103,1.0
+S0,r0,fakemusiccaps|jamendo,aime,MusicGen Large,106,0.31132075
+S0,r0,fakemusiccaps|jamendo,aime,MusicGen Medium,98,0.4489796
+S0,r0,fakemusiccaps|jamendo,aime,MusicGen Small,103,0.29126215
+S0,r0,fakemusiccaps|jamendo,aime,Mustango,105,1.0
+S0,r0,fakemusiccaps|jamendo,aime,Riffusion,109,0.32110092
+S0,r0,fakemusiccaps|jamendo,aime,Stable Audio v1,110,0.6727273
+S0,r0,fakemusiccaps|jamendo,aime,Stable Audio v2,104,0.44230768
+S0,r0,fakemusiccaps|jamendo,aime,Suno v3,107,0.5607477
+S0,r0,fakemusiccaps|jamendo,aime,Suno v3.5,103,0.3883495
+S0,r0,fakemusiccaps|jamendo,aime,Udio,99,0.7777778
+S0,r0,fakemusiccaps|jamendo,echoes,acestep,88,0.03409091
+S0,r0,fakemusiccaps|jamendo,echoes,audioldm,152,1.0
+S0,r0,fakemusiccaps|jamendo,echoes,brev,82,0.0
+S0,r0,fakemusiccaps|jamendo,echoes,diffrhythm,161,0.0
+S0,r0,fakemusiccaps|jamendo,echoes,elevenlabs,88,0.022727273
+S0,r0,fakemusiccaps|jamendo,echoes,mubert,49,0.0
+S0,r0,fakemusiccaps|jamendo,echoes,musicgen,149,1.0
+S0,r0,fakemusiccaps|jamendo,echoes,producer,88,0.011363637
+S0,r0,fakemusiccaps|jamendo,echoes,songgen,161,1.0
+S0,r0,fakemusiccaps|jamendo,echoes,stableaudio,68,0.04411765
+S0,r0,fakemusiccaps|jamendo,echoes,suno,78,0.0
+S0,r0,fakemusiccaps|jamendo,echoes,udio,86,0.023255814
+S0,r0,fakemusiccaps|jamendo,music8k,acestep1.5,229,0.0
+S0,r0,fakemusiccaps|jamendo,music8k,heartmula,217,0.0
+S0,r0,fakemusiccaps|jamendo,music8k,minimax_2.6,56,0.0
+S0,r0,fakemusiccaps|jamendo,music8k,mureka_v9,144,0.0
+S0,r0,fakemusiccaps|jamendo,music8k,suno_v5,307,0.0
+S0,r0,fakemusiccaps|jamendo,music8k,suno_v5.5,297,0.0
+S0,r0,fakemusiccaps|jamendo,sonics,chirp-v2-xxl-alpha,62,1.0
+S0,r0,fakemusiccaps|jamendo,sonics,chirp-v3,126,1.0
+S0,r0,fakemusiccaps|jamendo,sonics,chirp-v3.5,474,1.0
+S0,r0,fakemusiccaps|jamendo,sonics,udio-120s,457,1.0
+S0,r0,fakemusiccaps|jamendo,sonics,udio-30s,131,1.0
+S0,r0,echoes|fma,aime,AudioLDM 2 Large,103,1.0
+S0,r0,echoes|fma,aime,AudioLDM 2 Music,103,1.0
+S0,r0,echoes|fma,aime,MusicGen Large,106,1.0
+S0,r0,echoes|fma,aime,MusicGen Medium,98,0.9897959
+S0,r0,echoes|fma,aime,MusicGen Small,103,0.99029124
+S0,r0,echoes|fma,aime,Mustango,105,1.0
+S0,r0,echoes|fma,aime,Riffusion,109,0.0
+S0,r0,echoes|fma,aime,Stable Audio v1,110,0.48181817
+S0,r0,echoes|fma,aime,Stable Audio v2,104,0.1826923
+S0,r0,echoes|fma,aime,Suno v3,107,0.35514018
+S0,r0,echoes|fma,aime,Suno v3.5,103,0.16504854
+S0,r0,echoes|fma,aime,Udio,99,0.5252525
+S0,r0,echoes|fma,fakemusiccaps,MusicGen_medium,259,1.0
+S0,r0,echoes|fma,fakemusiccaps,audioldm2,247,1.0
+S0,r0,echoes|fma,fakemusiccaps,musicldm,250,1.0
+S0,r0,echoes|fma,fakemusiccaps,mustango,246,1.0
+S0,r0,echoes|fma,fakemusiccaps,stable_audio_open,248,1.0
+S0,r0,echoes|fma,music8k,acestep1.5,229,1.0
+S0,r0,echoes|fma,music8k,heartmula,217,1.0
+S0,r0,echoes|fma,music8k,minimax_2.6,56,0.0
+S0,r0,echoes|fma,music8k,mureka_v9,144,0.0069444445
+S0,r0,echoes|fma,music8k,suno_v5,307,0.14332248
+S0,r0,echoes|fma,music8k,suno_v5.5,297,0.24242425
+S0,r0,echoes|fma,sonics,chirp-v2-xxl-alpha,62,1.0
+S0,r0,echoes|fma,sonics,chirp-v3,126,1.0
+S0,r0,echoes|fma,sonics,chirp-v3.5,474,1.0
+S0,r0,echoes|fma,sonics,udio-120s,457,1.0
+S0,r0,echoes|fma,sonics,udio-30s,131,1.0
+S0,r0,echoes|jamendo,aime,AudioLDM 2 Large,103,1.0
+S0,r0,echoes|jamendo,aime,AudioLDM 2 Music,103,1.0
+S0,r0,echoes|jamendo,aime,MusicGen Large,106,1.0
+S0,r0,echoes|jamendo,aime,MusicGen Medium,98,1.0
+S0,r0,echoes|jamendo,aime,MusicGen Small,103,1.0
+S0,r0,echoes|jamendo,aime,Mustango,105,1.0
+S0,r0,echoes|jamendo,aime,Riffusion,109,1.0
+S0,r0,echoes|jamendo,aime,Stable Audio v1,110,1.0
+S0,r0,echoes|jamendo,aime,Stable Audio v2,104,1.0
+S0,r0,echoes|jamendo,aime,Suno v3,107,1.0
+S0,r0,echoes|jamendo,aime,Suno v3.5,103,1.0
+S0,r0,echoes|jamendo,aime,Udio,99,1.0
+S0,r0,echoes|jamendo,fakemusiccaps,MusicGen_medium,259,1.0
+S0,r0,echoes|jamendo,fakemusiccaps,audioldm2,247,1.0
+S0,r0,echoes|jamendo,fakemusiccaps,musicldm,250,1.0
+S0,r0,echoes|jamendo,fakemusiccaps,mustango,246,1.0
+S0,r0,echoes|jamendo,fakemusiccaps,stable_audio_open,248,1.0
+S0,r0,echoes|jamendo,music8k,acestep1.5,229,1.0
+S0,r0,echoes|jamendo,music8k,heartmula,217,1.0
+S0,r0,echoes|jamendo,music8k,minimax_2.6,56,1.0
+S0,r0,echoes|jamendo,music8k,mureka_v9,144,1.0
+S0,r0,echoes|jamendo,music8k,suno_v5,307,1.0
+S0,r0,echoes|jamendo,music8k,suno_v5.5,297,1.0
+S0,r0,echoes|jamendo,sonics,chirp-v2-xxl-alpha,62,1.0
+S0,r0,echoes|jamendo,sonics,chirp-v3,126,1.0
+S0,r0,echoes|jamendo,sonics,chirp-v3.5,474,1.0
+S0,r0,echoes|jamendo,sonics,udio-120s,457,1.0
+S0,r0,echoes|jamendo,sonics,udio-30s,131,1.0
+S0,r0,aime|fma,echoes,acestep,88,0.97727275
+S0,r0,aime|fma,echoes,audioldm,152,1.0
+S0,r0,aime|fma,echoes,brev,82,0.42682928
+S0,r0,aime|fma,echoes,diffrhythm,161,0.18012422
+S0,r0,aime|fma,echoes,elevenlabs,88,0.022727273
+S0,r0,aime|fma,echoes,mubert,49,0.020408163
+S0,r0,aime|fma,echoes,musicgen,149,1.0
+S0,r0,aime|fma,echoes,producer,88,0.022727273
+S0,r0,aime|fma,echoes,songgen,161,1.0
+S0,r0,aime|fma,echoes,stableaudio,68,0.0882353
+S0,r0,aime|fma,echoes,suno,78,0.46153846
+S0,r0,aime|fma,echoes,udio,86,0.47674417
+S0,r0,aime|fma,fakemusiccaps,MusicGen_medium,259,1.0
+S0,r0,aime|fma,fakemusiccaps,audioldm2,247,1.0
+S0,r0,aime|fma,fakemusiccaps,musicldm,250,1.0
+S0,r0,aime|fma,fakemusiccaps,mustango,246,1.0
+S0,r0,aime|fma,fakemusiccaps,stable_audio_open,248,1.0
+S0,r0,aime|fma,music8k,acestep1.5,229,0.9956332
+S0,r0,aime|fma,music8k,heartmula,217,0.37327188
+S0,r0,aime|fma,music8k,minimax_2.6,56,0.0
+S0,r0,aime|fma,music8k,mureka_v9,144,0.0
+S0,r0,aime|fma,music8k,suno_v5,307,0.9446254
+S0,r0,aime|fma,music8k,suno_v5.5,297,1.0
+S0,r0,aime|fma,sonics,chirp-v2-xxl-alpha,62,1.0
+S0,r0,aime|fma,sonics,chirp-v3,126,1.0
+S0,r0,aime|fma,sonics,chirp-v3.5,474,1.0
+S0,r0,aime|fma,sonics,udio-120s,457,1.0
+S0,r0,aime|fma,sonics,udio-30s,131,1.0
+S0,r0,aime|jamendo,echoes,acestep,88,1.0
+S0,r0,aime|jamendo,echoes,audioldm,152,1.0
+S0,r0,aime|jamendo,echoes,brev,82,1.0
+S0,r0,aime|jamendo,echoes,diffrhythm,161,0.7515528
+S0,r0,aime|jamendo,echoes,elevenlabs,88,1.0
+S0,r0,aime|jamendo,echoes,mubert,49,1.0
+S0,r0,aime|jamendo,echoes,musicgen,149,1.0
+S0,r0,aime|jamendo,echoes,producer,88,0.95454544
+S0,r0,aime|jamendo,echoes,songgen,161,1.0
+S0,r0,aime|jamendo,echoes,stableaudio,68,0.9705882
+S0,r0,aime|jamendo,echoes,suno,78,1.0
+S0,r0,aime|jamendo,echoes,udio,86,1.0
+S0,r0,aime|jamendo,fakemusiccaps,MusicGen_medium,259,1.0
+S0,r0,aime|jamendo,fakemusiccaps,audioldm2,247,1.0
+S0,r0,aime|jamendo,fakemusiccaps,musicldm,250,1.0
+S0,r0,aime|jamendo,fakemusiccaps,mustango,246,1.0
+S0,r0,aime|jamendo,fakemusiccaps,stable_audio_open,248,1.0
+S0,r0,aime|jamendo,music8k,acestep1.5,229,1.0
+S0,r0,aime|jamendo,music8k,heartmula,217,1.0
+S0,r0,aime|jamendo,music8k,minimax_2.6,56,1.0
+S0,r0,aime|jamendo,music8k,mureka_v9,144,1.0
+S0,r0,aime|jamendo,music8k,suno_v5,307,1.0
+S0,r0,aime|jamendo,music8k,suno_v5.5,297,1.0
+S0,r0,aime|jamendo,sonics,chirp-v2-xxl-alpha,62,1.0
+S0,r0,aime|jamendo,sonics,chirp-v3,126,1.0
+S0,r0,aime|jamendo,sonics,chirp-v3.5,474,1.0
+S0,r0,aime|jamendo,sonics,udio-120s,457,1.0
+S0,r0,aime|jamendo,sonics,udio-30s,131,1.0
+S1,r1_lp7,sonics|fma,aime,AudioLDM 2 Large,103,0.1553398
+S1,r1_lp7,sonics|fma,aime,AudioLDM 2 Music,103,0.009708738
+S1,r1_lp7,sonics|fma,aime,MusicGen Large,106,0.028301887
+S1,r1_lp7,sonics|fma,aime,MusicGen Medium,98,0.030612245
+S1,r1_lp7,sonics|fma,aime,MusicGen Small,103,0.019417476
+S1,r1_lp7,sonics|fma,aime,Mustango,105,0.06666667
+S1,r1_lp7,sonics|fma,aime,Riffusion,109,0.0
+S1,r1_lp7,sonics|fma,aime,Stable Audio v1,110,0.0
+S1,r1_lp7,sonics|fma,aime,Stable Audio v2,104,0.009615385
+S1,r1_lp7,sonics|fma,aime,Suno v3,107,0.1495327
+S1,r1_lp7,sonics|fma,aime,Suno v3.5,103,0.26213592
+S1,r1_lp7,sonics|fma,aime,Udio,99,0.01010101
+S1,r1_lp7,sonics|fma,echoes,acestep,88,0.0
+S1,r1_lp7,sonics|fma,echoes,audioldm,152,0.013157895
+S1,r1_lp7,sonics|fma,echoes,brev,82,0.09756097
+S1,r1_lp7,sonics|fma,echoes,diffrhythm,161,0.049689442
+S1,r1_lp7,sonics|fma,echoes,elevenlabs,88,0.09090909
+S1,r1_lp7,sonics|fma,echoes,mubert,49,0.0
+S1,r1_lp7,sonics|fma,echoes,musicgen,149,0.0
+S1,r1_lp7,sonics|fma,echoes,producer,88,0.09090909
+S1,r1_lp7,sonics|fma,echoes,songgen,161,0.06832298
+S1,r1_lp7,sonics|fma,echoes,stableaudio,68,0.05882353
+S1,r1_lp7,sonics|fma,echoes,suno,78,0.34615386
+S1,r1_lp7,sonics|fma,echoes,udio,86,0.046511628
+S1,r1_lp7,sonics|fma,fakemusiccaps,MusicGen_medium,259,0.011583012
+S1,r1_lp7,sonics|fma,fakemusiccaps,audioldm2,247,0.012145749
+S1,r1_lp7,sonics|fma,fakemusiccaps,musicldm,250,0.028
+S1,r1_lp7,sonics|fma,fakemusiccaps,mustango,246,0.09756097
+S1,r1_lp7,sonics|fma,fakemusiccaps,stable_audio_open,248,0.048387095
+S1,r1_lp7,sonics|fma,music8k,acestep1.5,229,0.3842795
+S1,r1_lp7,sonics|fma,music8k,heartmula,217,0.6543779
+S1,r1_lp7,sonics|fma,music8k,minimax_2.6,56,0.58928573
+S1,r1_lp7,sonics|fma,music8k,mureka_v9,144,0.31944445
+S1,r1_lp7,sonics|fma,music8k,suno_v5,307,0.45276874
+S1,r1_lp7,sonics|fma,music8k,suno_v5.5,297,0.5252525
+S1,r1_lp7,sonics|jamendo,aime,AudioLDM 2 Large,103,0.2038835
+S1,r1_lp7,sonics|jamendo,aime,AudioLDM 2 Music,103,0.009708738
+S1,r1_lp7,sonics|jamendo,aime,MusicGen Large,106,0.06603774
+S1,r1_lp7,sonics|jamendo,aime,MusicGen Medium,98,0.020408163
+S1,r1_lp7,sonics|jamendo,aime,MusicGen Small,103,0.058252428
+S1,r1_lp7,sonics|jamendo,aime,Mustango,105,0.0952381
+S1,r1_lp7,sonics|jamendo,aime,Riffusion,109,0.0
+S1,r1_lp7,sonics|jamendo,aime,Stable Audio v1,110,0.027272727
+S1,r1_lp7,sonics|jamendo,aime,Stable Audio v2,104,0.028846154
+S1,r1_lp7,sonics|jamendo,aime,Suno v3,107,0.10280374
+S1,r1_lp7,sonics|jamendo,aime,Suno v3.5,103,0.2038835
+S1,r1_lp7,sonics|jamendo,aime,Udio,99,0.02020202
+S1,r1_lp7,sonics|jamendo,echoes,acestep,88,0.03409091
+S1,r1_lp7,sonics|jamendo,echoes,audioldm,152,0.118421055
+S1,r1_lp7,sonics|jamendo,echoes,brev,82,0.13414635
+S1,r1_lp7,sonics|jamendo,echoes,diffrhythm,161,0.0931677
+S1,r1_lp7,sonics|jamendo,echoes,elevenlabs,88,0.11363637
+S1,r1_lp7,sonics|jamendo,echoes,mubert,49,0.020408163
+S1,r1_lp7,sonics|jamendo,echoes,musicgen,149,0.147651
+S1,r1_lp7,sonics|jamendo,echoes,producer,88,0.06818182
+S1,r1_lp7,sonics|jamendo,echoes,songgen,161,0.18012422
+S1,r1_lp7,sonics|jamendo,echoes,stableaudio,68,0.11764706
+S1,r1_lp7,sonics|jamendo,echoes,suno,78,0.34615386
+S1,r1_lp7,sonics|jamendo,echoes,udio,86,0.08139535
+S1,r1_lp7,sonics|jamendo,fakemusiccaps,MusicGen_medium,259,0.034749035
+S1,r1_lp7,sonics|jamendo,fakemusiccaps,audioldm2,247,0.020242915
+S1,r1_lp7,sonics|jamendo,fakemusiccaps,musicldm,250,0.052
+S1,r1_lp7,sonics|jamendo,fakemusiccaps,mustango,246,0.18292683
+S1,r1_lp7,sonics|jamendo,fakemusiccaps,stable_audio_open,248,0.15322581
+S1,r1_lp7,sonics|jamendo,music8k,acestep1.5,229,0.34497815
+S1,r1_lp7,sonics|jamendo,music8k,heartmula,217,0.686636
+S1,r1_lp7,sonics|jamendo,music8k,minimax_2.6,56,0.73214287
+S1,r1_lp7,sonics|jamendo,music8k,mureka_v9,144,0.3125
+S1,r1_lp7,sonics|jamendo,music8k,suno_v5,307,0.4136808
+S1,r1_lp7,sonics|jamendo,music8k,suno_v5.5,297,0.53535354
+S1,r1_lp7,fakemusiccaps|fma,aime,AudioLDM 2 Large,103,0.3106796
+S1,r1_lp7,fakemusiccaps|fma,aime,AudioLDM 2 Music,103,0.2524272
+S1,r1_lp7,fakemusiccaps|fma,aime,MusicGen Large,106,0.36792454
+S1,r1_lp7,fakemusiccaps|fma,aime,MusicGen Medium,98,0.5
+S1,r1_lp7,fakemusiccaps|fma,aime,MusicGen Small,103,0.5048544
+S1,r1_lp7,fakemusiccaps|fma,aime,Mustango,105,0.40952381
+S1,r1_lp7,fakemusiccaps|fma,aime,Riffusion,109,0.0
+S1,r1_lp7,fakemusiccaps|fma,aime,Stable Audio v1,110,0.38181818
+S1,r1_lp7,fakemusiccaps|fma,aime,Stable Audio v2,104,0.33653846
+S1,r1_lp7,fakemusiccaps|fma,aime,Suno v3,107,0.1588785
+S1,r1_lp7,fakemusiccaps|fma,aime,Suno v3.5,103,0.106796116
+S1,r1_lp7,fakemusiccaps|fma,aime,Udio,99,0.11111111
+S1,r1_lp7,fakemusiccaps|fma,echoes,acestep,88,0.1590909
+S1,r1_lp7,fakemusiccaps|fma,echoes,audioldm,152,0.24342105
+S1,r1_lp7,fakemusiccaps|fma,echoes,brev,82,0.036585364
+S1,r1_lp7,fakemusiccaps|fma,echoes,diffrhythm,161,0.14906833
+S1,r1_lp7,fakemusiccaps|fma,echoes,elevenlabs,88,0.06818182
+S1,r1_lp7,fakemusiccaps|fma,echoes,mubert,49,0.12244898
+S1,r1_lp7,fakemusiccaps|fma,echoes,musicgen,149,0.44966444
+S1,r1_lp7,fakemusiccaps|fma,echoes,producer,88,0.07954545
+S1,r1_lp7,fakemusiccaps|fma,echoes,songgen,161,0.20496894
+S1,r1_lp7,fakemusiccaps|fma,echoes,stableaudio,68,0.16176471
+S1,r1_lp7,fakemusiccaps|fma,echoes,suno,78,0.012820513
+S1,r1_lp7,fakemusiccaps|fma,echoes,udio,86,0.058139537
+S1,r1_lp7,fakemusiccaps|fma,music8k,acestep1.5,229,0.06550218
+S1,r1_lp7,fakemusiccaps|fma,music8k,heartmula,217,0.013824885
+S1,r1_lp7,fakemusiccaps|fma,music8k,minimax_2.6,56,0.0
+S1,r1_lp7,fakemusiccaps|fma,music8k,mureka_v9,144,0.041666668
+S1,r1_lp7,fakemusiccaps|fma,music8k,suno_v5,307,0.0032573289
+S1,r1_lp7,fakemusiccaps|fma,music8k,suno_v5.5,297,0.0
+S1,r1_lp7,fakemusiccaps|fma,sonics,chirp-v2-xxl-alpha,62,0.016129032
+S1,r1_lp7,fakemusiccaps|fma,sonics,chirp-v3,126,0.0952381
+S1,r1_lp7,fakemusiccaps|fma,sonics,chirp-v3.5,474,0.021097047
+S1,r1_lp7,fakemusiccaps|fma,sonics,udio-120s,457,0.024070023
+S1,r1_lp7,fakemusiccaps|fma,sonics,udio-30s,131,0.129771
+S1,r1_lp7,fakemusiccaps|jamendo,aime,AudioLDM 2 Large,103,0.33009708
+S1,r1_lp7,fakemusiccaps|jamendo,aime,AudioLDM 2 Music,103,0.0776699
+S1,r1_lp7,fakemusiccaps|jamendo,aime,MusicGen Large,106,0.38679245
+S1,r1_lp7,fakemusiccaps|jamendo,aime,MusicGen Medium,98,0.4489796
+S1,r1_lp7,fakemusiccaps|jamendo,aime,MusicGen Small,103,0.5145631
+S1,r1_lp7,fakemusiccaps|jamendo,aime,Mustango,105,0.34285715
+S1,r1_lp7,fakemusiccaps|jamendo,aime,Riffusion,109,0.0091743115
+S1,r1_lp7,fakemusiccaps|jamendo,aime,Stable Audio v1,110,0.27272728
+S1,r1_lp7,fakemusiccaps|jamendo,aime,Stable Audio v2,104,0.22115384
+S1,r1_lp7,fakemusiccaps|jamendo,aime,Suno v3,107,0.056074765
+S1,r1_lp7,fakemusiccaps|jamendo,aime,Suno v3.5,103,0.009708738
+S1,r1_lp7,fakemusiccaps|jamendo,aime,Udio,99,0.09090909
+S1,r1_lp7,fakemusiccaps|jamendo,echoes,acestep,88,0.13636364
+S1,r1_lp7,fakemusiccaps|jamendo,echoes,audioldm,152,0.4473684
+S1,r1_lp7,fakemusiccaps|jamendo,echoes,brev,82,0.0121951215
+S1,r1_lp7,fakemusiccaps|jamendo,echoes,diffrhythm,161,0.124223605
+S1,r1_lp7,fakemusiccaps|jamendo,echoes,elevenlabs,88,0.1590909
+S1,r1_lp7,fakemusiccaps|jamendo,echoes,mubert,49,0.1632653
+S1,r1_lp7,fakemusiccaps|jamendo,echoes,musicgen,149,0.6375839
+S1,r1_lp7,fakemusiccaps|jamendo,echoes,producer,88,0.11363637
+S1,r1_lp7,fakemusiccaps|jamendo,echoes,songgen,161,0.24844721
+S1,r1_lp7,fakemusiccaps|jamendo,echoes,stableaudio,68,0.13235295
+S1,r1_lp7,fakemusiccaps|jamendo,echoes,suno,78,0.025641026
+S1,r1_lp7,fakemusiccaps|jamendo,echoes,udio,86,0.093023255
+S1,r1_lp7,fakemusiccaps|jamendo,music8k,acestep1.5,229,0.052401748
+S1,r1_lp7,fakemusiccaps|jamendo,music8k,heartmula,217,0.023041476
+S1,r1_lp7,fakemusiccaps|jamendo,music8k,minimax_2.6,56,0.05357143
+S1,r1_lp7,fakemusiccaps|jamendo,music8k,mureka_v9,144,0.0069444445
+S1,r1_lp7,fakemusiccaps|jamendo,music8k,suno_v5,307,0.0065146578
+S1,r1_lp7,fakemusiccaps|jamendo,music8k,suno_v5.5,297,0.0033670033
+S1,r1_lp7,fakemusiccaps|jamendo,sonics,chirp-v2-xxl-alpha,62,0.0
+S1,r1_lp7,fakemusiccaps|jamendo,sonics,chirp-v3,126,0.11111111
+S1,r1_lp7,fakemusiccaps|jamendo,sonics,chirp-v3.5,474,0.01898734
+S1,r1_lp7,fakemusiccaps|jamendo,sonics,udio-120s,457,0.0678337
+S1,r1_lp7,fakemusiccaps|jamendo,sonics,udio-30s,131,0.16793893
+S1,r1_lp7,echoes|fma,aime,AudioLDM 2 Large,103,0.0776699
+S1,r1_lp7,echoes|fma,aime,AudioLDM 2 Music,103,0.21359223
+S1,r1_lp7,echoes|fma,aime,MusicGen Large,106,0.20754717
+S1,r1_lp7,echoes|fma,aime,MusicGen Medium,98,0.3265306
+S1,r1_lp7,echoes|fma,aime,MusicGen Small,103,0.32038835
+S1,r1_lp7,echoes|fma,aime,Mustango,105,0.028571429
+S1,r1_lp7,echoes|fma,aime,Riffusion,109,0.027522936
+S1,r1_lp7,echoes|fma,aime,Stable Audio v1,110,0.27272728
+S1,r1_lp7,echoes|fma,aime,Stable Audio v2,104,0.23076923
+S1,r1_lp7,echoes|fma,aime,Suno v3,107,0.25233644
+S1,r1_lp7,echoes|fma,aime,Suno v3.5,103,0.30097088
+S1,r1_lp7,echoes|fma,aime,Udio,99,0.08080808
+S1,r1_lp7,echoes|fma,fakemusiccaps,MusicGen_medium,259,0.19305019
+S1,r1_lp7,echoes|fma,fakemusiccaps,audioldm2,247,0.18623482
+S1,r1_lp7,echoes|fma,fakemusiccaps,musicldm,250,0.136
+S1,r1_lp7,echoes|fma,fakemusiccaps,mustango,246,0.016260162
+S1,r1_lp7,echoes|fma,fakemusiccaps,stable_audio_open,248,0.18145162
+S1,r1_lp7,echoes|fma,music8k,acestep1.5,229,0.2532751
+S1,r1_lp7,echoes|fma,music8k,heartmula,217,0.41935483
+S1,r1_lp7,echoes|fma,music8k,minimax_2.6,56,0.23214285
+S1,r1_lp7,echoes|fma,music8k,mureka_v9,144,0.090277776
+S1,r1_lp7,echoes|fma,music8k,suno_v5,307,0.26384366
+S1,r1_lp7,echoes|fma,music8k,suno_v5.5,297,0.13804714
+S1,r1_lp7,echoes|fma,sonics,chirp-v2-xxl-alpha,62,0.11290322
+S1,r1_lp7,echoes|fma,sonics,chirp-v3,126,0.23809524
+S1,r1_lp7,echoes|fma,sonics,chirp-v3.5,474,0.1877637
+S1,r1_lp7,echoes|fma,sonics,udio-120s,457,0.048140045
+S1,r1_lp7,echoes|fma,sonics,udio-30s,131,0.053435113
+S1,r1_lp7,echoes|jamendo,aime,AudioLDM 2 Large,103,0.0776699
+S1,r1_lp7,echoes|jamendo,aime,AudioLDM 2 Music,103,0.1553398
+S1,r1_lp7,echoes|jamendo,aime,MusicGen Large,106,0.21698113
+S1,r1_lp7,echoes|jamendo,aime,MusicGen Medium,98,0.30612245
+S1,r1_lp7,echoes|jamendo,aime,MusicGen Small,103,0.2524272
+S1,r1_lp7,echoes|jamendo,aime,Mustango,105,0.028571429
+S1,r1_lp7,echoes|jamendo,aime,Riffusion,109,0.018348623
+S1,r1_lp7,echoes|jamendo,aime,Stable Audio v1,110,0.2
+S1,r1_lp7,echoes|jamendo,aime,Stable Audio v2,104,0.16346154
+S1,r1_lp7,echoes|jamendo,aime,Suno v3,107,0.08411215
+S1,r1_lp7,echoes|jamendo,aime,Suno v3.5,103,0.08737864
+S1,r1_lp7,echoes|jamendo,aime,Udio,99,0.060606062
+S1,r1_lp7,echoes|jamendo,fakemusiccaps,MusicGen_medium,259,0.25482625
+S1,r1_lp7,echoes|jamendo,fakemusiccaps,audioldm2,247,0.2388664
+S1,r1_lp7,echoes|jamendo,fakemusiccaps,musicldm,250,0.28
+S1,r1_lp7,echoes|jamendo,fakemusiccaps,mustango,246,0.07317073
+S1,r1_lp7,echoes|jamendo,fakemusiccaps,stable_audio_open,248,0.24193548
+S1,r1_lp7,echoes|jamendo,music8k,acestep1.5,229,0.17030568
+S1,r1_lp7,echoes|jamendo,music8k,heartmula,217,0.37327188
+S1,r1_lp7,echoes|jamendo,music8k,minimax_2.6,56,0.23214285
+S1,r1_lp7,echoes|jamendo,music8k,mureka_v9,144,0.104166664
+S1,r1_lp7,echoes|jamendo,music8k,suno_v5,307,0.15960912
+S1,r1_lp7,echoes|jamendo,music8k,suno_v5.5,297,0.09090909
+S1,r1_lp7,echoes|jamendo,sonics,chirp-v2-xxl-alpha,62,0.032258064
+S1,r1_lp7,echoes|jamendo,sonics,chirp-v3,126,0.15079366
+S1,r1_lp7,echoes|jamendo,sonics,chirp-v3.5,474,0.061181433
+S1,r1_lp7,echoes|jamendo,sonics,udio-120s,457,0.0809628
+S1,r1_lp7,echoes|jamendo,sonics,udio-30s,131,0.06870229
+S1,r1_lp7,aime|fma,echoes,acestep,88,0.13636364
+S1,r1_lp7,aime|fma,echoes,audioldm,152,0.09210526
+S1,r1_lp7,aime|fma,echoes,brev,82,0.085365854
+S1,r1_lp7,aime|fma,echoes,diffrhythm,161,0.21118012
+S1,r1_lp7,aime|fma,echoes,elevenlabs,88,0.06818182
+S1,r1_lp7,aime|fma,echoes,mubert,49,0.040816326
+S1,r1_lp7,aime|fma,echoes,musicgen,149,0.24832214
+S1,r1_lp7,aime|fma,echoes,producer,88,0.125
+S1,r1_lp7,aime|fma,echoes,songgen,161,0.124223605
+S1,r1_lp7,aime|fma,echoes,stableaudio,68,0.16176471
+S1,r1_lp7,aime|fma,echoes,suno,78,0.0
+S1,r1_lp7,aime|fma,echoes,udio,86,0.08139535
+S1,r1_lp7,aime|fma,fakemusiccaps,MusicGen_medium,259,0.44401544
+S1,r1_lp7,aime|fma,fakemusiccaps,audioldm2,247,0.27125505
+S1,r1_lp7,aime|fma,fakemusiccaps,musicldm,250,0.16
+S1,r1_lp7,aime|fma,fakemusiccaps,mustango,246,0.08130081
+S1,r1_lp7,aime|fma,fakemusiccaps,stable_audio_open,248,0.33467743
+S1,r1_lp7,aime|fma,music8k,acestep1.5,229,0.069869
+S1,r1_lp7,aime|fma,music8k,heartmula,217,0.04608295
+S1,r1_lp7,aime|fma,music8k,minimax_2.6,56,0.017857144
+S1,r1_lp7,aime|fma,music8k,mureka_v9,144,0.0
+S1,r1_lp7,aime|fma,music8k,suno_v5,307,0.019543974
+S1,r1_lp7,aime|fma,music8k,suno_v5.5,297,0.0067340066
+S1,r1_lp7,aime|fma,sonics,chirp-v2-xxl-alpha,62,0.032258064
+S1,r1_lp7,aime|fma,sonics,chirp-v3,126,0.08730159
+S1,r1_lp7,aime|fma,sonics,chirp-v3.5,474,0.046413504
+S1,r1_lp7,aime|fma,sonics,udio-120s,457,0.008752735
+S1,r1_lp7,aime|fma,sonics,udio-30s,131,0.030534351
+S1,r1_lp7,aime|jamendo,echoes,acestep,88,0.11363637
+S1,r1_lp7,aime|jamendo,echoes,audioldm,152,0.21052632
+S1,r1_lp7,aime|jamendo,echoes,brev,82,0.06097561
+S1,r1_lp7,aime|jamendo,echoes,diffrhythm,161,0.17391305
+S1,r1_lp7,aime|jamendo,echoes,elevenlabs,88,0.056818184
+S1,r1_lp7,aime|jamendo,echoes,mubert,49,0.14285715
+S1,r1_lp7,aime|jamendo,echoes,musicgen,149,0.6510067
+S1,r1_lp7,aime|jamendo,echoes,producer,88,0.11363637
+S1,r1_lp7,aime|jamendo,echoes,songgen,161,0.21118012
+S1,r1_lp7,aime|jamendo,echoes,stableaudio,68,0.25
+S1,r1_lp7,aime|jamendo,echoes,suno,78,0.012820513
+S1,r1_lp7,aime|jamendo,echoes,udio,86,0.15116279
+S1,r1_lp7,aime|jamendo,fakemusiccaps,MusicGen_medium,259,0.5212355
+S1,r1_lp7,aime|jamendo,fakemusiccaps,audioldm2,247,0.32793522
+S1,r1_lp7,aime|jamendo,fakemusiccaps,musicldm,250,0.24
+S1,r1_lp7,aime|jamendo,fakemusiccaps,mustango,246,0.10569106
+S1,r1_lp7,aime|jamendo,fakemusiccaps,stable_audio_open,248,0.5201613
+S1,r1_lp7,aime|jamendo,music8k,acestep1.5,229,0.09170306
+S1,r1_lp7,aime|jamendo,music8k,heartmula,217,0.041474655
+S1,r1_lp7,aime|jamendo,music8k,minimax_2.6,56,0.05357143
+S1,r1_lp7,aime|jamendo,music8k,mureka_v9,144,0.0
+S1,r1_lp7,aime|jamendo,music8k,suno_v5,307,0.0065146578
+S1,r1_lp7,aime|jamendo,music8k,suno_v5.5,297,0.0067340066
+S1,r1_lp7,aime|jamendo,sonics,chirp-v2-xxl-alpha,62,0.032258064
+S1,r1_lp7,aime|jamendo,sonics,chirp-v3,126,0.07936508
+S1,r1_lp7,aime|jamendo,sonics,chirp-v3.5,474,0.033755273
+S1,r1_lp7,aime|jamendo,sonics,udio-120s,457,0.008752735
+S1,r1_lp7,aime|jamendo,sonics,udio-30s,131,0.053435113
+S1,r0,sonics|fma,aime,AudioLDM 2 Large,103,0.94174755
+S1,r0,sonics|fma,aime,AudioLDM 2 Music,103,0.9029126
+S1,r0,sonics|fma,aime,MusicGen Large,106,0.13207547
+S1,r0,sonics|fma,aime,MusicGen Medium,98,0.08163265
+S1,r0,sonics|fma,aime,MusicGen Small,103,0.13592233
+S1,r0,sonics|fma,aime,Mustango,105,1.0
+S1,r0,sonics|fma,aime,Riffusion,109,0.4678899
+S1,r0,sonics|fma,aime,Stable Audio v1,110,0.0
+S1,r0,sonics|fma,aime,Stable Audio v2,104,0.01923077
+S1,r0,sonics|fma,aime,Suno v3,107,0.18691589
+S1,r0,sonics|fma,aime,Suno v3.5,103,0.23300971
+S1,r0,sonics|fma,aime,Udio,99,0.030303031
+S1,r0,sonics|fma,echoes,acestep,88,0.03409091
+S1,r0,sonics|fma,echoes,audioldm,152,1.0
+S1,r0,sonics|fma,echoes,brev,82,0.024390243
+S1,r0,sonics|fma,echoes,diffrhythm,161,0.024844721
+S1,r0,sonics|fma,echoes,elevenlabs,88,0.011363637
+S1,r0,sonics|fma,echoes,mubert,49,0.06122449
+S1,r0,sonics|fma,echoes,musicgen,149,0.0067114094
+S1,r0,sonics|fma,echoes,producer,88,0.03409091
+S1,r0,sonics|fma,echoes,songgen,161,0.9875776
+S1,r0,sonics|fma,echoes,stableaudio,68,0.05882353
+S1,r0,sonics|fma,echoes,suno,78,0.0
+S1,r0,sonics|fma,echoes,udio,86,0.058139537
+S1,r0,sonics|fma,fakemusiccaps,MusicGen_medium,259,0.93822396
+S1,r0,sonics|fma,fakemusiccaps,audioldm2,247,0.9757085
+S1,r0,sonics|fma,fakemusiccaps,musicldm,250,0.952
+S1,r0,sonics|fma,fakemusiccaps,mustango,246,0.9878049
+S1,r0,sonics|fma,fakemusiccaps,stable_audio_open,248,0.5685484
+S1,r0,sonics|fma,music8k,acestep1.5,229,0.030567685
+S1,r0,sonics|fma,music8k,heartmula,217,0.0
+S1,r0,sonics|fma,music8k,minimax_2.6,56,0.0
+S1,r0,sonics|fma,music8k,mureka_v9,144,0.0
+S1,r0,sonics|fma,music8k,suno_v5,307,0.0
+S1,r0,sonics|fma,music8k,suno_v5.5,297,0.0033670033
+S1,r0,sonics|jamendo,aime,AudioLDM 2 Large,103,0.93203884
+S1,r0,sonics|jamendo,aime,AudioLDM 2 Music,103,0.83495146
+S1,r0,sonics|jamendo,aime,MusicGen Large,106,0.06603774
+S1,r0,sonics|jamendo,aime,MusicGen Medium,98,0.05102041
+S1,r0,sonics|jamendo,aime,MusicGen Small,103,0.067961164
+S1,r0,sonics|jamendo,aime,Mustango,105,0.9904762
+S1,r0,sonics|jamendo,aime,Riffusion,109,0.25688073
+S1,r0,sonics|jamendo,aime,Stable Audio v1,110,0.0
+S1,r0,sonics|jamendo,aime,Stable Audio v2,104,0.01923077
+S1,r0,sonics|jamendo,aime,Suno v3,107,0.056074765
+S1,r0,sonics|jamendo,aime,Suno v3.5,103,0.03883495
+S1,r0,sonics|jamendo,aime,Udio,99,0.01010101
+S1,r0,sonics|jamendo,echoes,acestep,88,0.011363637
+S1,r0,sonics|jamendo,echoes,audioldm,152,0.9934211
+S1,r0,sonics|jamendo,echoes,brev,82,0.0
+S1,r0,sonics|jamendo,echoes,diffrhythm,161,0.0124223605
+S1,r0,sonics|jamendo,echoes,elevenlabs,88,0.0
+S1,r0,sonics|jamendo,echoes,mubert,49,0.040816326
+S1,r0,sonics|jamendo,echoes,musicgen,149,0.0
+S1,r0,sonics|jamendo,echoes,producer,88,0.022727273
+S1,r0,sonics|jamendo,echoes,songgen,161,0.9875776
+S1,r0,sonics|jamendo,echoes,stableaudio,68,0.04411765
+S1,r0,sonics|jamendo,echoes,suno,78,0.0
+S1,r0,sonics|jamendo,echoes,udio,86,0.046511628
+S1,r0,sonics|jamendo,fakemusiccaps,MusicGen_medium,259,0.87258685
+S1,r0,sonics|jamendo,fakemusiccaps,audioldm2,247,0.951417
+S1,r0,sonics|jamendo,fakemusiccaps,musicldm,250,0.936
+S1,r0,sonics|jamendo,fakemusiccaps,mustango,246,0.96747965
+S1,r0,sonics|jamendo,fakemusiccaps,stable_audio_open,248,0.516129
+S1,r0,sonics|jamendo,music8k,acestep1.5,229,0.008733625
+S1,r0,sonics|jamendo,music8k,heartmula,217,0.0
+S1,r0,sonics|jamendo,music8k,minimax_2.6,56,0.0
+S1,r0,sonics|jamendo,music8k,mureka_v9,144,0.0
+S1,r0,sonics|jamendo,music8k,suno_v5,307,0.0
+S1,r0,sonics|jamendo,music8k,suno_v5.5,297,0.0
+S1,r0,fakemusiccaps|fma,aime,AudioLDM 2 Large,103,0.99029124
+S1,r0,fakemusiccaps|fma,aime,AudioLDM 2 Music,103,0.99029124
+S1,r0,fakemusiccaps|fma,aime,MusicGen Large,106,0.14150943
+S1,r0,fakemusiccaps|fma,aime,MusicGen Medium,98,0.10204082
+S1,r0,fakemusiccaps|fma,aime,MusicGen Small,103,0.16504854
+S1,r0,fakemusiccaps|fma,aime,Mustango,105,1.0
+S1,r0,fakemusiccaps|fma,aime,Riffusion,109,0.09174312
+S1,r0,fakemusiccaps|fma,aime,Stable Audio v1,110,0.045454547
+S1,r0,fakemusiccaps|fma,aime,Stable Audio v2,104,0.2596154
+S1,r0,fakemusiccaps|fma,aime,Suno v3,107,0.093457945
+S1,r0,fakemusiccaps|fma,aime,Suno v3.5,103,0.18446602
+S1,r0,fakemusiccaps|fma,aime,Udio,99,0.02020202
+S1,r0,fakemusiccaps|fma,echoes,acestep,88,0.045454547
+S1,r0,fakemusiccaps|fma,echoes,audioldm,152,1.0
+S1,r0,fakemusiccaps|fma,echoes,brev,82,0.024390243
+S1,r0,fakemusiccaps|fma,echoes,diffrhythm,161,0.13043478
+S1,r0,fakemusiccaps|fma,echoes,elevenlabs,88,0.011363637
+S1,r0,fakemusiccaps|fma,echoes,mubert,49,0.06122449
+S1,r0,fakemusiccaps|fma,echoes,musicgen,149,0.046979867
+S1,r0,fakemusiccaps|fma,echoes,producer,88,0.03409091
+S1,r0,fakemusiccaps|fma,echoes,songgen,161,1.0
+S1,r0,fakemusiccaps|fma,echoes,stableaudio,68,0.073529415
+S1,r0,fakemusiccaps|fma,echoes,suno,78,0.0
+S1,r0,fakemusiccaps|fma,echoes,udio,86,0.08139535
+S1,r0,fakemusiccaps|fma,music8k,acestep1.5,229,0.0
+S1,r0,fakemusiccaps|fma,music8k,heartmula,217,0.0
+S1,r0,fakemusiccaps|fma,music8k,minimax_2.6,56,0.0
+S1,r0,fakemusiccaps|fma,music8k,mureka_v9,144,0.0
+S1,r0,fakemusiccaps|fma,music8k,suno_v5,307,0.0
+S1,r0,fakemusiccaps|fma,music8k,suno_v5.5,297,0.0033670033
+S1,r0,fakemusiccaps|fma,sonics,chirp-v2-xxl-alpha,62,1.0
+S1,r0,fakemusiccaps|fma,sonics,chirp-v3,126,1.0
+S1,r0,fakemusiccaps|fma,sonics,chirp-v3.5,474,1.0
+S1,r0,fakemusiccaps|fma,sonics,udio-120s,457,1.0
+S1,r0,fakemusiccaps|fma,sonics,udio-30s,131,1.0
+S1,r0,fakemusiccaps|jamendo,aime,AudioLDM 2 Large,103,0.98058254
+S1,r0,fakemusiccaps|jamendo,aime,AudioLDM 2 Music,103,0.8640777
+S1,r0,fakemusiccaps|jamendo,aime,MusicGen Large,106,0.08490566
+S1,r0,fakemusiccaps|jamendo,aime,MusicGen Medium,98,0.071428575
+S1,r0,fakemusiccaps|jamendo,aime,MusicGen Small,103,0.08737864
+S1,r0,fakemusiccaps|jamendo,aime,Mustango,105,0.9904762
+S1,r0,fakemusiccaps|jamendo,aime,Riffusion,109,0.0091743115
+S1,r0,fakemusiccaps|jamendo,aime,Stable Audio v1,110,0.009090909
+S1,r0,fakemusiccaps|jamendo,aime,Stable Audio v2,104,0.086538464
+S1,r0,fakemusiccaps|jamendo,aime,Suno v3,107,0.0
+S1,r0,fakemusiccaps|jamendo,aime,Suno v3.5,103,0.03883495
+S1,r0,fakemusiccaps|jamendo,aime,Udio,99,0.0
+S1,r0,fakemusiccaps|jamendo,echoes,acestep,88,0.0
+S1,r0,fakemusiccaps|jamendo,echoes,audioldm,152,1.0
+S1,r0,fakemusiccaps|jamendo,echoes,brev,82,0.0
+S1,r0,fakemusiccaps|jamendo,echoes,diffrhythm,161,0.03726708
+S1,r0,fakemusiccaps|jamendo,echoes,elevenlabs,88,0.011363637
+S1,r0,fakemusiccaps|jamendo,echoes,mubert,49,0.0
+S1,r0,fakemusiccaps|jamendo,echoes,musicgen,149,0.0067114094
+S1,r0,fakemusiccaps|jamendo,echoes,producer,88,0.03409091
+S1,r0,fakemusiccaps|jamendo,echoes,songgen,161,0.99378884
+S1,r0,fakemusiccaps|jamendo,echoes,stableaudio,68,0.04411765
+S1,r0,fakemusiccaps|jamendo,echoes,suno,78,0.0
+S1,r0,fakemusiccaps|jamendo,echoes,udio,86,0.046511628
+S1,r0,fakemusiccaps|jamendo,music8k,acestep1.5,229,0.0
+S1,r0,fakemusiccaps|jamendo,music8k,heartmula,217,0.0
+S1,r0,fakemusiccaps|jamendo,music8k,minimax_2.6,56,0.0
+S1,r0,fakemusiccaps|jamendo,music8k,mureka_v9,144,0.0
+S1,r0,fakemusiccaps|jamendo,music8k,suno_v5,307,0.0
+S1,r0,fakemusiccaps|jamendo,music8k,suno_v5.5,297,0.0
+S1,r0,fakemusiccaps|jamendo,sonics,chirp-v2-xxl-alpha,62,1.0
+S1,r0,fakemusiccaps|jamendo,sonics,chirp-v3,126,1.0
+S1,r0,fakemusiccaps|jamendo,sonics,chirp-v3.5,474,1.0
+S1,r0,fakemusiccaps|jamendo,sonics,udio-120s,457,1.0
+S1,r0,fakemusiccaps|jamendo,sonics,udio-30s,131,0.97709924
+S1,r0,echoes|fma,aime,AudioLDM 2 Large,103,0.8640777
+S1,r0,echoes|fma,aime,AudioLDM 2 Music,103,0.78640777
+S1,r0,echoes|fma,aime,MusicGen Large,106,0.21698113
+S1,r0,echoes|fma,aime,MusicGen Medium,98,0.14285715
+S1,r0,echoes|fma,aime,MusicGen Small,103,0.24271844
+S1,r0,echoes|fma,aime,Mustango,105,0.94285715
+S1,r0,echoes|fma,aime,Riffusion,109,0.0091743115
+S1,r0,echoes|fma,aime,Stable Audio v1,110,0.53636366
+S1,r0,echoes|fma,aime,Stable Audio v2,104,0.48076922
+S1,r0,echoes|fma,aime,Suno v3,107,0.45794392
+S1,r0,echoes|fma,aime,Suno v3.5,103,0.49514562
+S1,r0,echoes|fma,aime,Udio,99,0.16161616
+S1,r0,echoes|fma,fakemusiccaps,MusicGen_medium,259,0.7258687
+S1,r0,echoes|fma,fakemusiccaps,audioldm2,247,0.8947368
+S1,r0,echoes|fma,fakemusiccaps,musicldm,250,0.832
+S1,r0,echoes|fma,fakemusiccaps,mustango,246,0.8902439
+S1,r0,echoes|fma,fakemusiccaps,stable_audio_open,248,0.44758064
+S1,r0,echoes|fma,music8k,acestep1.5,229,0.6637555
+S1,r0,echoes|fma,music8k,heartmula,217,0.42396313
+S1,r0,echoes|fma,music8k,minimax_2.6,56,0.071428575
+S1,r0,echoes|fma,music8k,mureka_v9,144,0.6111111
+S1,r0,echoes|fma,music8k,suno_v5,307,0.48859936
+S1,r0,echoes|fma,music8k,suno_v5.5,297,0.41750842
+S1,r0,echoes|fma,sonics,chirp-v2-xxl-alpha,62,0.983871
+S1,r0,echoes|fma,sonics,chirp-v3,126,0.984127
+S1,r0,echoes|fma,sonics,chirp-v3.5,474,0.9978903
+S1,r0,echoes|fma,sonics,udio-120s,457,0.99562365
+S1,r0,echoes|fma,sonics,udio-30s,131,0.84732825
+S1,r0,echoes|jamendo,aime,AudioLDM 2 Large,103,0.8640777
+S1,r0,echoes|jamendo,aime,AudioLDM 2 Music,103,0.7669903
+S1,r0,echoes|jamendo,aime,MusicGen Large,106,0.16037735
+S1,r0,echoes|jamendo,aime,MusicGen Medium,98,0.091836736
+S1,r0,echoes|jamendo,aime,MusicGen Small,103,0.18446602
+S1,r0,echoes|jamendo,aime,Mustango,105,0.9238095
+S1,r0,echoes|jamendo,aime,Riffusion,109,0.018348623
+S1,r0,echoes|jamendo,aime,Stable Audio v1,110,0.46363637
+S1,r0,echoes|jamendo,aime,Stable Audio v2,104,0.44230768
+S1,r0,echoes|jamendo,aime,Suno v3,107,0.26168224
+S1,r0,echoes|jamendo,aime,Suno v3.5,103,0.27184466
+S1,r0,echoes|jamendo,aime,Udio,99,0.1010101
+S1,r0,echoes|jamendo,fakemusiccaps,MusicGen_medium,259,0.7335907
+S1,r0,echoes|jamendo,fakemusiccaps,audioldm2,247,0.9068826
+S1,r0,echoes|jamendo,fakemusiccaps,musicldm,250,0.82
+S1,r0,echoes|jamendo,fakemusiccaps,mustango,246,0.91463417
+S1,r0,echoes|jamendo,fakemusiccaps,stable_audio_open,248,0.8185484
+S1,r0,echoes|jamendo,music8k,acestep1.5,229,0.33624455
+S1,r0,echoes|jamendo,music8k,heartmula,217,0.23502304
+S1,r0,echoes|jamendo,music8k,minimax_2.6,56,0.035714287
+S1,r0,echoes|jamendo,music8k,mureka_v9,144,0.4861111
+S1,r0,echoes|jamendo,music8k,suno_v5,307,0.3061889
+S1,r0,echoes|jamendo,music8k,suno_v5.5,297,0.25589225
+S1,r0,echoes|jamendo,sonics,chirp-v2-xxl-alpha,62,0.983871
+S1,r0,echoes|jamendo,sonics,chirp-v3,126,0.99206346
+S1,r0,echoes|jamendo,sonics,chirp-v3.5,474,0.9936709
+S1,r0,echoes|jamendo,sonics,udio-120s,457,0.99562365
+S1,r0,echoes|jamendo,sonics,udio-30s,131,0.79389316
+S1,r0,aime|fma,echoes,acestep,88,0.26136363
+S1,r0,aime|fma,echoes,audioldm,152,0.93421054
+S1,r0,aime|fma,echoes,brev,82,0.12195122
+S1,r0,aime|fma,echoes,diffrhythm,161,0.32298136
+S1,r0,aime|fma,echoes,elevenlabs,88,0.045454547
+S1,r0,aime|fma,echoes,mubert,49,0.10204082
+S1,r0,aime|fma,echoes,musicgen,149,0.053691275
+S1,r0,aime|fma,echoes,producer,88,0.32954547
+S1,r0,aime|fma,echoes,songgen,161,0.863354
+S1,r0,aime|fma,echoes,stableaudio,68,0.2647059
+S1,r0,aime|fma,echoes,suno,78,0.06410257
+S1,r0,aime|fma,echoes,udio,86,0.22093023
+S1,r0,aime|fma,fakemusiccaps,MusicGen_medium,259,0.8610039
+S1,r0,aime|fma,fakemusiccaps,audioldm2,247,0.9676113
+S1,r0,aime|fma,fakemusiccaps,musicldm,250,0.876
+S1,r0,aime|fma,fakemusiccaps,mustango,246,0.9268293
+S1,r0,aime|fma,fakemusiccaps,stable_audio_open,248,0.7096774
+S1,r0,aime|fma,music8k,acestep1.5,229,0.16157205
+S1,r0,aime|fma,music8k,heartmula,217,0.09677419
+S1,r0,aime|fma,music8k,minimax_2.6,56,0.017857144
+S1,r0,aime|fma,music8k,mureka_v9,144,0.0
+S1,r0,aime|fma,music8k,suno_v5,307,0.042345278
+S1,r0,aime|fma,music8k,suno_v5.5,297,0.016835017
+S1,r0,aime|fma,sonics,chirp-v2-xxl-alpha,62,0.8548387
+S1,r0,aime|fma,sonics,chirp-v3,126,0.99206346
+S1,r0,aime|fma,sonics,chirp-v3.5,474,1.0
+S1,r0,aime|fma,sonics,udio-120s,457,0.726477
+S1,r0,aime|fma,sonics,udio-30s,131,0.8778626
+S1,r0,aime|jamendo,echoes,acestep,88,0.25
+S1,r0,aime|jamendo,echoes,audioldm,152,0.9736842
+S1,r0,aime|jamendo,echoes,brev,82,0.07317073
+S1,r0,aime|jamendo,echoes,diffrhythm,161,0.29192546
+S1,r0,aime|jamendo,echoes,elevenlabs,88,0.03409091
+S1,r0,aime|jamendo,echoes,mubert,49,0.18367347
+S1,r0,aime|jamendo,echoes,musicgen,149,0.22147651
+S1,r0,aime|jamendo,echoes,producer,88,0.26136363
+S1,r0,aime|jamendo,echoes,songgen,161,0.98136646
+S1,r0,aime|jamendo,echoes,stableaudio,68,0.25
+S1,r0,aime|jamendo,echoes,suno,78,0.06410257
+S1,r0,aime|jamendo,echoes,udio,86,0.22093023
+S1,r0,aime|jamendo,fakemusiccaps,MusicGen_medium,259,0.8957529
+S1,r0,aime|jamendo,fakemusiccaps,audioldm2,247,0.94331986
+S1,r0,aime|jamendo,fakemusiccaps,musicldm,250,0.912
+S1,r0,aime|jamendo,fakemusiccaps,mustango,246,0.9512195
+S1,r0,aime|jamendo,fakemusiccaps,stable_audio_open,248,0.9798387
+S1,r0,aime|jamendo,music8k,acestep1.5,229,0.12663755
+S1,r0,aime|jamendo,music8k,heartmula,217,0.05529954
+S1,r0,aime|jamendo,music8k,minimax_2.6,56,0.035714287
+S1,r0,aime|jamendo,music8k,mureka_v9,144,0.0
+S1,r0,aime|jamendo,music8k,suno_v5,307,0.0130293155
+S1,r0,aime|jamendo,music8k,suno_v5.5,297,0.013468013
+S1,r0,aime|jamendo,sonics,chirp-v2-xxl-alpha,62,1.0
+S1,r0,aime|jamendo,sonics,chirp-v3,126,1.0
+S1,r0,aime|jamendo,sonics,chirp-v3.5,474,0.9957806
+S1,r0,aime|jamendo,sonics,udio-120s,457,0.9978118
+S1,r0,aime|jamendo,sonics,udio-30s,131,0.86259544
+S5,r1_lp7,sonics|fma,aime,AudioLDM 2 Large,103,0.21359223
+S5,r1_lp7,sonics|fma,aime,AudioLDM 2 Music,103,0.2038835
+S5,r1_lp7,sonics|fma,aime,MusicGen Large,106,0.21698113
+S5,r1_lp7,sonics|fma,aime,MusicGen Medium,98,0.26530612
+S5,r1_lp7,sonics|fma,aime,MusicGen Small,103,0.3106796
+S5,r1_lp7,sonics|fma,aime,Mustango,105,0.22857143
+S5,r1_lp7,sonics|fma,aime,Riffusion,109,0.27522936
+S5,r1_lp7,sonics|fma,aime,Stable Audio v1,110,0.027272727
+S5,r1_lp7,sonics|fma,aime,Stable Audio v2,104,0.028846154
+S5,r1_lp7,sonics|fma,aime,Suno v3,107,0.53271025
+S5,r1_lp7,sonics|fma,aime,Suno v3.5,103,0.52427185
+S5,r1_lp7,sonics|fma,aime,Udio,99,0.3939394
+S5,r1_lp7,sonics|fma,echoes,acestep,88,0.22727273
+S5,r1_lp7,sonics|fma,echoes,audioldm,152,0.09210526
+S5,r1_lp7,sonics|fma,echoes,brev,82,0.25609756
+S5,r1_lp7,sonics|fma,echoes,diffrhythm,161,0.49689442
+S5,r1_lp7,sonics|fma,echoes,elevenlabs,88,0.23863636
+S5,r1_lp7,sonics|fma,echoes,mubert,49,0.06122449
+S5,r1_lp7,sonics|fma,echoes,musicgen,149,0.47651008
+S5,r1_lp7,sonics|fma,echoes,producer,88,0.1590909
+S5,r1_lp7,sonics|fma,echoes,songgen,161,0.18012422
+S5,r1_lp7,sonics|fma,echoes,stableaudio,68,0.0882353
+S5,r1_lp7,sonics|fma,echoes,suno,78,0.41025642
+S5,r1_lp7,sonics|fma,echoes,udio,86,0.6511628
+S5,r1_lp7,sonics|fma,fakemusiccaps,MusicGen_medium,259,0.27799228
+S5,r1_lp7,sonics|fma,fakemusiccaps,audioldm2,247,0.08906882
+S5,r1_lp7,sonics|fma,fakemusiccaps,musicldm,250,0.224
+S5,r1_lp7,sonics|fma,fakemusiccaps,mustango,246,0.27642277
+S5,r1_lp7,sonics|fma,fakemusiccaps,stable_audio_open,248,0.18145162
+S5,r1_lp7,sonics|fma,music8k,acestep1.5,229,0.33187774
+S5,r1_lp7,sonics|fma,music8k,heartmula,217,0.96313363
+S5,r1_lp7,sonics|fma,music8k,minimax_2.6,56,0.83928573
+S5,r1_lp7,sonics|fma,music8k,mureka_v9,144,0.6736111
+S5,r1_lp7,sonics|fma,music8k,suno_v5,307,0.43322477
+S5,r1_lp7,sonics|fma,music8k,suno_v5.5,297,0.7811448
+S5,r1_lp7,sonics|jamendo,aime,AudioLDM 2 Large,103,0.27184466
+S5,r1_lp7,sonics|jamendo,aime,AudioLDM 2 Music,103,0.13592233
+S5,r1_lp7,sonics|jamendo,aime,MusicGen Large,106,0.2264151
+S5,r1_lp7,sonics|jamendo,aime,MusicGen Medium,98,0.2244898
+S5,r1_lp7,sonics|jamendo,aime,MusicGen Small,103,0.29126215
+S5,r1_lp7,sonics|jamendo,aime,Mustango,105,0.21904762
+S5,r1_lp7,sonics|jamendo,aime,Riffusion,109,0.055045873
+S5,r1_lp7,sonics|jamendo,aime,Stable Audio v1,110,0.036363635
+S5,r1_lp7,sonics|jamendo,aime,Stable Audio v2,104,0.067307696
+S5,r1_lp7,sonics|jamendo,aime,Suno v3,107,0.48598132
+S5,r1_lp7,sonics|jamendo,aime,Suno v3.5,103,0.5631068
+S5,r1_lp7,sonics|jamendo,aime,Udio,99,0.42424244
+S5,r1_lp7,sonics|jamendo,echoes,acestep,88,0.22727273
+S5,r1_lp7,sonics|jamendo,echoes,audioldm,152,0.23684211
+S5,r1_lp7,sonics|jamendo,echoes,brev,82,0.34146342
+S5,r1_lp7,sonics|jamendo,echoes,diffrhythm,161,0.47826087
+S5,r1_lp7,sonics|jamendo,echoes,elevenlabs,88,0.23863636
+S5,r1_lp7,sonics|jamendo,echoes,mubert,49,0.040816326
+S5,r1_lp7,sonics|jamendo,echoes,musicgen,149,0.6912752
+S5,r1_lp7,sonics|jamendo,echoes,producer,88,0.2159091
+S5,r1_lp7,sonics|jamendo,echoes,songgen,161,0.35403726
+S5,r1_lp7,sonics|jamendo,echoes,stableaudio,68,0.11764706
+S5,r1_lp7,sonics|jamendo,echoes,suno,78,0.41025642
+S5,r1_lp7,sonics|jamendo,echoes,udio,86,0.60465115
+S5,r1_lp7,sonics|jamendo,fakemusiccaps,MusicGen_medium,259,0.27799228
+S5,r1_lp7,sonics|jamendo,fakemusiccaps,audioldm2,247,0.097165994
+S5,r1_lp7,sonics|jamendo,fakemusiccaps,musicldm,250,0.276
+S5,r1_lp7,sonics|jamendo,fakemusiccaps,mustango,246,0.3495935
+S5,r1_lp7,sonics|jamendo,fakemusiccaps,stable_audio_open,248,0.35887095
+S5,r1_lp7,sonics|jamendo,music8k,acestep1.5,229,0.44104803
+S5,r1_lp7,sonics|jamendo,music8k,heartmula,217,0.96313363
+S5,r1_lp7,sonics|jamendo,music8k,minimax_2.6,56,0.9285714
+S5,r1_lp7,sonics|jamendo,music8k,mureka_v9,144,0.6805556
+S5,r1_lp7,sonics|jamendo,music8k,suno_v5,307,0.46905538
+S5,r1_lp7,sonics|jamendo,music8k,suno_v5.5,297,0.7777778
+S5,r1_lp7,fakemusiccaps|fma,aime,AudioLDM 2 Large,103,0.63106793
+S5,r1_lp7,fakemusiccaps|fma,aime,AudioLDM 2 Music,103,0.65048546
+S5,r1_lp7,fakemusiccaps|fma,aime,MusicGen Large,106,0.7264151
+S5,r1_lp7,fakemusiccaps|fma,aime,MusicGen Medium,98,0.75510204
+S5,r1_lp7,fakemusiccaps|fma,aime,MusicGen Small,103,0.83495146
+S5,r1_lp7,fakemusiccaps|fma,aime,Mustango,105,0.7047619
+S5,r1_lp7,fakemusiccaps|fma,aime,Riffusion,109,0.21100917
+S5,r1_lp7,fakemusiccaps|fma,aime,Stable Audio v1,110,0.22727273
+S5,r1_lp7,fakemusiccaps|fma,aime,Stable Audio v2,104,0.30769232
+S5,r1_lp7,fakemusiccaps|fma,aime,Suno v3,107,0.42990655
+S5,r1_lp7,fakemusiccaps|fma,aime,Suno v3.5,103,0.27184466
+S5,r1_lp7,fakemusiccaps|fma,aime,Udio,99,0.37373737
+S5,r1_lp7,fakemusiccaps|fma,echoes,acestep,88,0.5
+S5,r1_lp7,fakemusiccaps|fma,echoes,audioldm,152,0.4276316
+S5,r1_lp7,fakemusiccaps|fma,echoes,brev,82,0.024390243
+S5,r1_lp7,fakemusiccaps|fma,echoes,diffrhythm,161,0.27329192
+S5,r1_lp7,fakemusiccaps|fma,echoes,elevenlabs,88,0.09090909
+S5,r1_lp7,fakemusiccaps|fma,echoes,mubert,49,0.26530612
+S5,r1_lp7,fakemusiccaps|fma,echoes,musicgen,149,0.72483224
+S5,r1_lp7,fakemusiccaps|fma,echoes,producer,88,0.2159091
+S5,r1_lp7,fakemusiccaps|fma,echoes,songgen,161,0.378882
+S5,r1_lp7,fakemusiccaps|fma,echoes,stableaudio,68,0.14705883
+S5,r1_lp7,fakemusiccaps|fma,echoes,suno,78,0.03846154
+S5,r1_lp7,fakemusiccaps|fma,echoes,udio,86,0.4651163
+S5,r1_lp7,fakemusiccaps|fma,music8k,acestep1.5,229,0.104803495
+S5,r1_lp7,fakemusiccaps|fma,music8k,heartmula,217,0.47004607
+S5,r1_lp7,fakemusiccaps|fma,music8k,minimax_2.6,56,0.51785713
+S5,r1_lp7,fakemusiccaps|fma,music8k,mureka_v9,144,0.2013889
+S5,r1_lp7,fakemusiccaps|fma,music8k,suno_v5,307,0.03583062
+S5,r1_lp7,fakemusiccaps|fma,music8k,suno_v5.5,297,0.14141414
+S5,r1_lp7,fakemusiccaps|fma,sonics,chirp-v2-xxl-alpha,62,0.19354838
+S5,r1_lp7,fakemusiccaps|fma,sonics,chirp-v3,126,0.46825397
+S5,r1_lp7,fakemusiccaps|fma,sonics,chirp-v3.5,474,0.221519
+S5,r1_lp7,fakemusiccaps|fma,sonics,udio-120s,457,0.40700218
+S5,r1_lp7,fakemusiccaps|fma,sonics,udio-30s,131,0.35114503
+S5,r1_lp7,fakemusiccaps|jamendo,aime,AudioLDM 2 Large,103,0.57281554
+S5,r1_lp7,fakemusiccaps|jamendo,aime,AudioLDM 2 Music,103,0.6407767
+S5,r1_lp7,fakemusiccaps|jamendo,aime,MusicGen Large,106,0.6603774
+S5,r1_lp7,fakemusiccaps|jamendo,aime,MusicGen Medium,98,0.7346939
+S5,r1_lp7,fakemusiccaps|jamendo,aime,MusicGen Small,103,0.80582523
+S5,r1_lp7,fakemusiccaps|jamendo,aime,Mustango,105,0.552381
+S5,r1_lp7,fakemusiccaps|jamendo,aime,Riffusion,109,0.027522936
+S5,r1_lp7,fakemusiccaps|jamendo,aime,Stable Audio v1,110,0.14545454
+S5,r1_lp7,fakemusiccaps|jamendo,aime,Stable Audio v2,104,0.25
+S5,r1_lp7,fakemusiccaps|jamendo,aime,Suno v3,107,0.28037384
+S5,r1_lp7,fakemusiccaps|jamendo,aime,Suno v3.5,103,0.1553398
+S5,r1_lp7,fakemusiccaps|jamendo,aime,Udio,99,0.18181819
+S5,r1_lp7,fakemusiccaps|jamendo,echoes,acestep,88,0.375
+S5,r1_lp7,fakemusiccaps|jamendo,echoes,audioldm,152,0.46710527
+S5,r1_lp7,fakemusiccaps|jamendo,echoes,brev,82,0.06097561
+S5,r1_lp7,fakemusiccaps|jamendo,echoes,diffrhythm,161,0.19254659
+S5,r1_lp7,fakemusiccaps|jamendo,echoes,elevenlabs,88,0.03409091
+S5,r1_lp7,fakemusiccaps|jamendo,echoes,mubert,49,0.06122449
+S5,r1_lp7,fakemusiccaps|jamendo,echoes,musicgen,149,0.84563756
+S5,r1_lp7,fakemusiccaps|jamendo,echoes,producer,88,0.13636364
+S5,r1_lp7,fakemusiccaps|jamendo,echoes,songgen,161,0.49068323
+S5,r1_lp7,fakemusiccaps|jamendo,echoes,stableaudio,68,0.22058824
+S5,r1_lp7,fakemusiccaps|jamendo,echoes,suno,78,0.012820513
+S5,r1_lp7,fakemusiccaps|jamendo,echoes,udio,86,0.3488372
+S5,r1_lp7,fakemusiccaps|jamendo,music8k,acestep1.5,229,0.09170306
+S5,r1_lp7,fakemusiccaps|jamendo,music8k,heartmula,217,0.21658987
+S5,r1_lp7,fakemusiccaps|jamendo,music8k,minimax_2.6,56,0.375
+S5,r1_lp7,fakemusiccaps|jamendo,music8k,mureka_v9,144,0.07638889
+S5,r1_lp7,fakemusiccaps|jamendo,music8k,suno_v5,307,0.029315962
+S5,r1_lp7,fakemusiccaps|jamendo,music8k,suno_v5.5,297,0.043771043
+S5,r1_lp7,fakemusiccaps|jamendo,sonics,chirp-v2-xxl-alpha,62,0.06451613
+S5,r1_lp7,fakemusiccaps|jamendo,sonics,chirp-v3,126,0.30952382
+S5,r1_lp7,fakemusiccaps|jamendo,sonics,chirp-v3.5,474,0.101265825
+S5,r1_lp7,fakemusiccaps|jamendo,sonics,udio-120s,457,0.29102844
+S5,r1_lp7,fakemusiccaps|jamendo,sonics,udio-30s,131,0.28244275
+S5,r1_lp7,echoes|fma,aime,AudioLDM 2 Large,103,0.116504855
+S5,r1_lp7,echoes|fma,aime,AudioLDM 2 Music,103,0.39805827
+S5,r1_lp7,echoes|fma,aime,MusicGen Large,106,0.5188679
+S5,r1_lp7,echoes|fma,aime,MusicGen Medium,98,0.5816327
+S5,r1_lp7,echoes|fma,aime,MusicGen Small,103,0.66019416
+S5,r1_lp7,echoes|fma,aime,Mustango,105,0.24761905
+S5,r1_lp7,echoes|fma,aime,Riffusion,109,0.8348624
+S5,r1_lp7,echoes|fma,aime,Stable Audio v1,110,0.21818182
+S5,r1_lp7,echoes|fma,aime,Stable Audio v2,104,0.27884614
+S5,r1_lp7,echoes|fma,aime,Suno v3,107,0.7009346
+S5,r1_lp7,echoes|fma,aime,Suno v3.5,103,0.7281553
+S5,r1_lp7,echoes|fma,aime,Udio,99,0.2929293
+S5,r1_lp7,echoes|fma,fakemusiccaps,MusicGen_medium,259,0.5135135
+S5,r1_lp7,echoes|fma,fakemusiccaps,audioldm2,247,0.17004049
+S5,r1_lp7,echoes|fma,fakemusiccaps,musicldm,250,0.3
+S5,r1_lp7,echoes|fma,fakemusiccaps,mustango,246,0.21544716
+S5,r1_lp7,echoes|fma,fakemusiccaps,stable_audio_open,248,0.28629032
+S5,r1_lp7,echoes|fma,music8k,acestep1.5,229,0.8165939
+S5,r1_lp7,echoes|fma,music8k,heartmula,217,0.953917
+S5,r1_lp7,echoes|fma,music8k,minimax_2.6,56,0.89285713
+S5,r1_lp7,echoes|fma,music8k,mureka_v9,144,0.3263889
+S5,r1_lp7,echoes|fma,music8k,suno_v5,307,0.77198696
+S5,r1_lp7,echoes|fma,music8k,suno_v5.5,297,0.956229
+S5,r1_lp7,echoes|fma,sonics,chirp-v2-xxl-alpha,62,0.7580645
+S5,r1_lp7,echoes|fma,sonics,chirp-v3,126,0.9126984
+S5,r1_lp7,echoes|fma,sonics,chirp-v3.5,474,0.87341774
+S5,r1_lp7,echoes|fma,sonics,udio-120s,457,0.41137856
+S5,r1_lp7,echoes|fma,sonics,udio-30s,131,0.35877863
+S5,r1_lp7,echoes|jamendo,aime,AudioLDM 2 Large,103,0.14563107
+S5,r1_lp7,echoes|jamendo,aime,AudioLDM 2 Music,103,0.3883495
+S5,r1_lp7,echoes|jamendo,aime,MusicGen Large,106,0.5377358
+S5,r1_lp7,echoes|jamendo,aime,MusicGen Medium,98,0.67346936
+S5,r1_lp7,echoes|jamendo,aime,MusicGen Small,103,0.65048546
+S5,r1_lp7,echoes|jamendo,aime,Mustango,105,0.104761906
+S5,r1_lp7,echoes|jamendo,aime,Riffusion,109,0.29357797
+S5,r1_lp7,echoes|jamendo,aime,Stable Audio v1,110,0.2090909
+S5,r1_lp7,echoes|jamendo,aime,Stable Audio v2,104,0.23076923
+S5,r1_lp7,echoes|jamendo,aime,Suno v3,107,0.5981308
+S5,r1_lp7,echoes|jamendo,aime,Suno v3.5,103,0.5631068
+S5,r1_lp7,echoes|jamendo,aime,Udio,99,0.17171717
+S5,r1_lp7,echoes|jamendo,fakemusiccaps,MusicGen_medium,259,0.5984556
+S5,r1_lp7,echoes|jamendo,fakemusiccaps,audioldm2,247,0.18623482
+S5,r1_lp7,echoes|jamendo,fakemusiccaps,musicldm,250,0.232
+S5,r1_lp7,echoes|jamendo,fakemusiccaps,mustango,246,0.20325203
+S5,r1_lp7,echoes|jamendo,fakemusiccaps,stable_audio_open,248,0.46370968
+S5,r1_lp7,echoes|jamendo,music8k,acestep1.5,229,0.72925764
+S5,r1_lp7,echoes|jamendo,music8k,heartmula,217,0.9032258
+S5,r1_lp7,echoes|jamendo,music8k,minimax_2.6,56,0.83928573
+S5,r1_lp7,echoes|jamendo,music8k,mureka_v9,144,0.19444445
+S5,r1_lp7,echoes|jamendo,music8k,suno_v5,307,0.58957654
+S5,r1_lp7,echoes|jamendo,music8k,suno_v5.5,297,0.86868685
+S5,r1_lp7,echoes|jamendo,sonics,chirp-v2-xxl-alpha,62,0.5645161
+S5,r1_lp7,echoes|jamendo,sonics,chirp-v3,126,0.9126984
+S5,r1_lp7,echoes|jamendo,sonics,chirp-v3.5,474,0.7679325
+S5,r1_lp7,echoes|jamendo,sonics,udio-120s,457,0.32603937
+S5,r1_lp7,echoes|jamendo,sonics,udio-30s,131,0.29007635
+S5,r1_lp7,aime|fma,echoes,acestep,88,0.7386364
+S5,r1_lp7,aime|fma,echoes,audioldm,152,0.33552632
+S5,r1_lp7,aime|fma,echoes,brev,82,0.048780486
+S5,r1_lp7,aime|fma,echoes,diffrhythm,161,0.46583852
+S5,r1_lp7,aime|fma,echoes,elevenlabs,88,0.19318181
+S5,r1_lp7,aime|fma,echoes,mubert,49,0.26530612
+S5,r1_lp7,aime|fma,echoes,musicgen,149,0.84563756
+S5,r1_lp7,aime|fma,echoes,producer,88,0.45454547
+S5,r1_lp7,aime|fma,echoes,songgen,161,0.3726708
+S5,r1_lp7,aime|fma,echoes,stableaudio,68,0.16176471
+S5,r1_lp7,aime|fma,echoes,suno,78,0.051282052
+S5,r1_lp7,aime|fma,echoes,udio,86,0.61627907
+S5,r1_lp7,aime|fma,fakemusiccaps,MusicGen_medium,259,0.8146718
+S5,r1_lp7,aime|fma,fakemusiccaps,audioldm2,247,0.5263158
+S5,r1_lp7,aime|fma,fakemusiccaps,musicldm,250,0.492
+S5,r1_lp7,aime|fma,fakemusiccaps,mustango,246,0.4512195
+S5,r1_lp7,aime|fma,fakemusiccaps,stable_audio_open,248,0.28629032
+S5,r1_lp7,aime|fma,music8k,acestep1.5,229,0.14847161
+S5,r1_lp7,aime|fma,music8k,heartmula,217,0.6451613
+S5,r1_lp7,aime|fma,music8k,minimax_2.6,56,0.58928573
+S5,r1_lp7,aime|fma,music8k,mureka_v9,144,0.06944445
+S5,r1_lp7,aime|fma,music8k,suno_v5,307,0.029315962
+S5,r1_lp7,aime|fma,music8k,suno_v5.5,297,0.28619528
+S5,r1_lp7,aime|fma,sonics,chirp-v2-xxl-alpha,62,0.29032257
+S5,r1_lp7,aime|fma,sonics,chirp-v3,126,0.5555556
+S5,r1_lp7,aime|fma,sonics,chirp-v3.5,474,0.51687765
+S5,r1_lp7,aime|fma,sonics,udio-120s,457,0.3522976
+S5,r1_lp7,aime|fma,sonics,udio-30s,131,0.35877863
+S5,r1_lp7,aime|jamendo,echoes,acestep,88,0.5
+S5,r1_lp7,aime|jamendo,echoes,audioldm,152,0.24342105
+S5,r1_lp7,aime|jamendo,echoes,brev,82,0.036585364
+S5,r1_lp7,aime|jamendo,echoes,diffrhythm,161,0.3043478
+S5,r1_lp7,aime|jamendo,echoes,elevenlabs,88,0.056818184
+S5,r1_lp7,aime|jamendo,echoes,mubert,49,0.10204082
+S5,r1_lp7,aime|jamendo,echoes,musicgen,149,0.8724832
+S5,r1_lp7,aime|jamendo,echoes,producer,88,0.27272728
+S5,r1_lp7,aime|jamendo,echoes,songgen,161,0.45962733
+S5,r1_lp7,aime|jamendo,echoes,stableaudio,68,0.22058824
+S5,r1_lp7,aime|jamendo,echoes,suno,78,0.0
+S5,r1_lp7,aime|jamendo,echoes,udio,86,0.5813953
+S5,r1_lp7,aime|jamendo,fakemusiccaps,MusicGen_medium,259,0.8069498
+S5,r1_lp7,aime|jamendo,fakemusiccaps,audioldm2,247,0.3319838
+S5,r1_lp7,aime|jamendo,fakemusiccaps,musicldm,250,0.38
+S5,r1_lp7,aime|jamendo,fakemusiccaps,mustango,246,0.3292683
+S5,r1_lp7,aime|jamendo,fakemusiccaps,stable_audio_open,248,0.3830645
+S5,r1_lp7,aime|jamendo,music8k,acestep1.5,229,0.06550218
+S5,r1_lp7,aime|jamendo,music8k,heartmula,217,0.4423963
+S5,r1_lp7,aime|jamendo,music8k,minimax_2.6,56,0.3392857
+S5,r1_lp7,aime|jamendo,music8k,mureka_v9,144,0.013888889
+S5,r1_lp7,aime|jamendo,music8k,suno_v5,307,0.019543974
+S5,r1_lp7,aime|jamendo,music8k,suno_v5.5,297,0.12794612
+S5,r1_lp7,aime|jamendo,sonics,chirp-v2-xxl-alpha,62,0.14516129
+S5,r1_lp7,aime|jamendo,sonics,chirp-v3,126,0.3888889
+S5,r1_lp7,aime|jamendo,sonics,chirp-v3.5,474,0.30168778
+S5,r1_lp7,aime|jamendo,sonics,udio-120s,457,0.18599562
+S5,r1_lp7,aime|jamendo,sonics,udio-30s,131,0.20610687
+S5,r0,sonics|fma,aime,AudioLDM 2 Large,103,0.27184466
+S5,r0,sonics|fma,aime,AudioLDM 2 Music,103,0.26213592
+S5,r0,sonics|fma,aime,MusicGen Large,106,0.1981132
+S5,r0,sonics|fma,aime,MusicGen Medium,98,0.23469388
+S5,r0,sonics|fma,aime,MusicGen Small,103,0.2815534
+S5,r0,sonics|fma,aime,Mustango,105,0.5904762
+S5,r0,sonics|fma,aime,Riffusion,109,0.36697248
+S5,r0,sonics|fma,aime,Stable Audio v1,110,0.045454547
+S5,r0,sonics|fma,aime,Stable Audio v2,104,0.125
+S5,r0,sonics|fma,aime,Suno v3,107,0.42990655
+S5,r0,sonics|fma,aime,Suno v3.5,103,0.29126215
+S5,r0,sonics|fma,aime,Udio,99,0.35353535
+S5,r0,sonics|fma,echoes,acestep,88,0.20454545
+S5,r0,sonics|fma,echoes,audioldm,152,0.32894737
+S5,r0,sonics|fma,echoes,brev,82,0.2682927
+S5,r0,sonics|fma,echoes,diffrhythm,161,0.35403726
+S5,r0,sonics|fma,echoes,elevenlabs,88,0.13636364
+S5,r0,sonics|fma,echoes,mubert,49,0.040816326
+S5,r0,sonics|fma,echoes,musicgen,149,0.30201343
+S5,r0,sonics|fma,echoes,producer,88,0.2159091
+S5,r0,sonics|fma,echoes,songgen,161,0.39130434
+S5,r0,sonics|fma,echoes,stableaudio,68,0.10294118
+S5,r0,sonics|fma,echoes,suno,78,0.2948718
+S5,r0,sonics|fma,echoes,udio,86,0.68604654
+S5,r0,sonics|fma,fakemusiccaps,MusicGen_medium,259,0.32046333
+S5,r0,sonics|fma,fakemusiccaps,audioldm2,247,0.11336032
+S5,r0,sonics|fma,fakemusiccaps,musicldm,250,0.292
+S5,r0,sonics|fma,fakemusiccaps,mustango,246,0.5
+S5,r0,sonics|fma,fakemusiccaps,stable_audio_open,248,0.31854838
+S5,r0,sonics|fma,music8k,acestep1.5,229,0.31004366
+S5,r0,sonics|fma,music8k,heartmula,217,0.92626727
+S5,r0,sonics|fma,music8k,minimax_2.6,56,0.85714287
+S5,r0,sonics|fma,music8k,mureka_v9,144,0.7083333
+S5,r0,sonics|fma,music8k,suno_v5,307,0.32899022
+S5,r0,sonics|fma,music8k,suno_v5.5,297,0.60942763
+S5,r0,sonics|jamendo,aime,AudioLDM 2 Large,103,0.27184466
+S5,r0,sonics|jamendo,aime,AudioLDM 2 Music,103,0.21359223
+S5,r0,sonics|jamendo,aime,MusicGen Large,106,0.21698113
+S5,r0,sonics|jamendo,aime,MusicGen Medium,98,0.1632653
+S5,r0,sonics|jamendo,aime,MusicGen Small,103,0.2038835
+S5,r0,sonics|jamendo,aime,Mustango,105,0.45714286
+S5,r0,sonics|jamendo,aime,Riffusion,109,0.055045873
+S5,r0,sonics|jamendo,aime,Stable Audio v1,110,0.018181818
+S5,r0,sonics|jamendo,aime,Stable Audio v2,104,0.13461539
+S5,r0,sonics|jamendo,aime,Suno v3,107,0.41121495
+S5,r0,sonics|jamendo,aime,Suno v3.5,103,0.41747573
+S5,r0,sonics|jamendo,aime,Udio,99,0.4040404
+S5,r0,sonics|jamendo,echoes,acestep,88,0.25
+S5,r0,sonics|jamendo,echoes,audioldm,152,0.5
+S5,r0,sonics|jamendo,echoes,brev,82,0.2682927
+S5,r0,sonics|jamendo,echoes,diffrhythm,161,0.22981367
+S5,r0,sonics|jamendo,echoes,elevenlabs,88,0.19318181
+S5,r0,sonics|jamendo,echoes,mubert,49,0.08163265
+S5,r0,sonics|jamendo,echoes,musicgen,149,0.53691274
+S5,r0,sonics|jamendo,echoes,producer,88,0.2159091
+S5,r0,sonics|jamendo,echoes,songgen,161,0.5590062
+S5,r0,sonics|jamendo,echoes,stableaudio,68,0.13235295
+S5,r0,sonics|jamendo,echoes,suno,78,0.34615386
+S5,r0,sonics|jamendo,echoes,udio,86,0.5
+S5,r0,sonics|jamendo,fakemusiccaps,MusicGen_medium,259,0.34362933
+S5,r0,sonics|jamendo,fakemusiccaps,audioldm2,247,0.12145749
+S5,r0,sonics|jamendo,fakemusiccaps,musicldm,250,0.392
+S5,r0,sonics|jamendo,fakemusiccaps,mustango,246,0.5813008
+S5,r0,sonics|jamendo,fakemusiccaps,stable_audio_open,248,0.3830645
+S5,r0,sonics|jamendo,music8k,acestep1.5,229,0.30131003
+S5,r0,sonics|jamendo,music8k,heartmula,217,0.921659
+S5,r0,sonics|jamendo,music8k,minimax_2.6,56,0.85714287
+S5,r0,sonics|jamendo,music8k,mureka_v9,144,0.7222222
+S5,r0,sonics|jamendo,music8k,suno_v5,307,0.36482084
+S5,r0,sonics|jamendo,music8k,suno_v5.5,297,0.5589225
+S5,r0,fakemusiccaps|fma,aime,AudioLDM 2 Large,103,0.5533981
+S5,r0,fakemusiccaps|fma,aime,AudioLDM 2 Music,103,0.7184466
+S5,r0,fakemusiccaps|fma,aime,MusicGen Large,106,0.7075472
+S5,r0,fakemusiccaps|fma,aime,MusicGen Medium,98,0.75510204
+S5,r0,fakemusiccaps|fma,aime,MusicGen Small,103,0.815534
+S5,r0,fakemusiccaps|fma,aime,Mustango,105,0.9142857
+S5,r0,fakemusiccaps|fma,aime,Riffusion,109,0.39449543
+S5,r0,fakemusiccaps|fma,aime,Stable Audio v1,110,0.46363637
+S5,r0,fakemusiccaps|fma,aime,Stable Audio v2,104,0.58653843
+S5,r0,fakemusiccaps|fma,aime,Suno v3,107,0.39252338
+S5,r0,fakemusiccaps|fma,aime,Suno v3.5,103,0.2815534
+S5,r0,fakemusiccaps|fma,aime,Udio,99,0.44444445
+S5,r0,fakemusiccaps|fma,echoes,acestep,88,0.54545456
+S5,r0,fakemusiccaps|fma,echoes,audioldm,152,0.6381579
+S5,r0,fakemusiccaps|fma,echoes,brev,82,0.036585364
+S5,r0,fakemusiccaps|fma,echoes,diffrhythm,161,0.39751554
+S5,r0,fakemusiccaps|fma,echoes,elevenlabs,88,0.056818184
+S5,r0,fakemusiccaps|fma,echoes,mubert,49,0.2244898
+S5,r0,fakemusiccaps|fma,echoes,musicgen,149,0.6107383
+S5,r0,fakemusiccaps|fma,echoes,producer,88,0.20454545
+S5,r0,fakemusiccaps|fma,echoes,songgen,161,0.38509318
+S5,r0,fakemusiccaps|fma,echoes,stableaudio,68,0.14705883
+S5,r0,fakemusiccaps|fma,echoes,suno,78,0.07692308
+S5,r0,fakemusiccaps|fma,echoes,udio,86,0.5697674
+S5,r0,fakemusiccaps|fma,music8k,acestep1.5,229,0.06550218
+S5,r0,fakemusiccaps|fma,music8k,heartmula,217,0.53456223
+S5,r0,fakemusiccaps|fma,music8k,minimax_2.6,56,0.4642857
+S5,r0,fakemusiccaps|fma,music8k,mureka_v9,144,0.2013889
+S5,r0,fakemusiccaps|fma,music8k,suno_v5,307,0.022801302
+S5,r0,fakemusiccaps|fma,music8k,suno_v5.5,297,0.05050505
+S5,r0,fakemusiccaps|fma,sonics,chirp-v2-xxl-alpha,62,0.30645162
+S5,r0,fakemusiccaps|fma,sonics,chirp-v3,126,0.67460316
+S5,r0,fakemusiccaps|fma,sonics,chirp-v3.5,474,0.4957806
+S5,r0,fakemusiccaps|fma,sonics,udio-120s,457,0.6892779
+S5,r0,fakemusiccaps|fma,sonics,udio-30s,131,0.55725193
+S5,r0,fakemusiccaps|jamendo,aime,AudioLDM 2 Large,103,0.4368932
+S5,r0,fakemusiccaps|jamendo,aime,AudioLDM 2 Music,103,0.592233
+S5,r0,fakemusiccaps|jamendo,aime,MusicGen Large,106,0.6226415
+S5,r0,fakemusiccaps|jamendo,aime,MusicGen Medium,98,0.71428573
+S5,r0,fakemusiccaps|jamendo,aime,MusicGen Small,103,0.74757284
+S5,r0,fakemusiccaps|jamendo,aime,Mustango,105,0.7809524
+S5,r0,fakemusiccaps|jamendo,aime,Riffusion,109,0.07339449
+S5,r0,fakemusiccaps|jamendo,aime,Stable Audio v1,110,0.4
+S5,r0,fakemusiccaps|jamendo,aime,Stable Audio v2,104,0.45192307
+S5,r0,fakemusiccaps|jamendo,aime,Suno v3,107,0.3364486
+S5,r0,fakemusiccaps|jamendo,aime,Suno v3.5,103,0.1553398
+S5,r0,fakemusiccaps|jamendo,aime,Udio,99,0.21212122
+S5,r0,fakemusiccaps|jamendo,echoes,acestep,88,0.35227272
+S5,r0,fakemusiccaps|jamendo,echoes,audioldm,152,0.69736844
+S5,r0,fakemusiccaps|jamendo,echoes,brev,82,0.0121951215
+S5,r0,fakemusiccaps|jamendo,echoes,diffrhythm,161,0.2857143
+S5,r0,fakemusiccaps|jamendo,echoes,elevenlabs,88,0.03409091
+S5,r0,fakemusiccaps|jamendo,echoes,mubert,49,0.12244898
+S5,r0,fakemusiccaps|jamendo,echoes,musicgen,149,0.7516779
+S5,r0,fakemusiccaps|jamendo,echoes,producer,88,0.14772727
+S5,r0,fakemusiccaps|jamendo,echoes,songgen,161,0.49068323
+S5,r0,fakemusiccaps|jamendo,echoes,stableaudio,68,0.1764706
+S5,r0,fakemusiccaps|jamendo,echoes,suno,78,0.03846154
+S5,r0,fakemusiccaps|jamendo,echoes,udio,86,0.43023255
+S5,r0,fakemusiccaps|jamendo,music8k,acestep1.5,229,0.030567685
+S5,r0,fakemusiccaps|jamendo,music8k,heartmula,217,0.23502304
+S5,r0,fakemusiccaps|jamendo,music8k,minimax_2.6,56,0.17857143
+S5,r0,fakemusiccaps|jamendo,music8k,mureka_v9,144,0.07638889
+S5,r0,fakemusiccaps|jamendo,music8k,suno_v5,307,0.0032573289
+S5,r0,fakemusiccaps|jamendo,music8k,suno_v5.5,297,0.013468013
+S5,r0,fakemusiccaps|jamendo,sonics,chirp-v2-xxl-alpha,62,0.24193548
+S5,r0,fakemusiccaps|jamendo,sonics,chirp-v3,126,0.5952381
+S5,r0,fakemusiccaps|jamendo,sonics,chirp-v3.5,474,0.38818565
+S5,r0,fakemusiccaps|jamendo,sonics,udio-120s,457,0.56892776
+S5,r0,fakemusiccaps|jamendo,sonics,udio-30s,131,0.4427481
+S5,r0,echoes|fma,aime,AudioLDM 2 Large,103,0.116504855
+S5,r0,echoes|fma,aime,AudioLDM 2 Music,103,0.41747573
+S5,r0,echoes|fma,aime,MusicGen Large,106,0.4528302
+S5,r0,echoes|fma,aime,MusicGen Medium,98,0.622449
+S5,r0,echoes|fma,aime,MusicGen Small,103,0.60194176
+S5,r0,echoes|fma,aime,Mustango,105,0.47619048
+S5,r0,echoes|fma,aime,Riffusion,109,0.88990825
+S5,r0,echoes|fma,aime,Stable Audio v1,110,0.19090909
+S5,r0,echoes|fma,aime,Stable Audio v2,104,0.32692307
+S5,r0,echoes|fma,aime,Suno v3,107,0.6542056
+S5,r0,echoes|fma,aime,Suno v3.5,103,0.6213592
+S5,r0,echoes|fma,aime,Udio,99,0.33333334
+S5,r0,echoes|fma,fakemusiccaps,MusicGen_medium,259,0.5405405
+S5,r0,echoes|fma,fakemusiccaps,audioldm2,247,0.17408907
+S5,r0,echoes|fma,fakemusiccaps,musicldm,250,0.304
+S5,r0,echoes|fma,fakemusiccaps,mustango,246,0.21544716
+S5,r0,echoes|fma,fakemusiccaps,stable_audio_open,248,0.34274194
+S5,r0,echoes|fma,music8k,acestep1.5,229,0.8427948
+S5,r0,echoes|fma,music8k,heartmula,217,0.94009215
+S5,r0,echoes|fma,music8k,minimax_2.6,56,0.9464286
+S5,r0,echoes|fma,music8k,mureka_v9,144,0.36805555
+S5,r0,echoes|fma,music8k,suno_v5,307,0.752443
+S5,r0,echoes|fma,music8k,suno_v5.5,297,0.9326599
+S5,r0,echoes|fma,sonics,chirp-v2-xxl-alpha,62,0.8548387
+S5,r0,echoes|fma,sonics,chirp-v3,126,0.93650794
+S5,r0,echoes|fma,sonics,chirp-v3.5,474,0.93248945
+S5,r0,echoes|fma,sonics,udio-120s,457,0.50765866
+S5,r0,echoes|fma,sonics,udio-30s,131,0.45801526
+S5,r0,echoes|jamendo,aime,AudioLDM 2 Large,103,0.13592233
+S5,r0,echoes|jamendo,aime,AudioLDM 2 Music,103,0.39805827
+S5,r0,echoes|jamendo,aime,MusicGen Large,106,0.509434
+S5,r0,echoes|jamendo,aime,MusicGen Medium,98,0.6938776
+S5,r0,echoes|jamendo,aime,MusicGen Small,103,0.592233
+S5,r0,echoes|jamendo,aime,Mustango,105,0.16190477
+S5,r0,echoes|jamendo,aime,Riffusion,109,0.33944955
+S5,r0,echoes|jamendo,aime,Stable Audio v1,110,0.19090909
+S5,r0,echoes|jamendo,aime,Stable Audio v2,104,0.30769232
+S5,r0,echoes|jamendo,aime,Suno v3,107,0.57009345
+S5,r0,echoes|jamendo,aime,Suno v3.5,103,0.47572815
+S5,r0,echoes|jamendo,aime,Udio,99,0.21212122
+S5,r0,echoes|jamendo,fakemusiccaps,MusicGen_medium,259,0.6254826
+S5,r0,echoes|jamendo,fakemusiccaps,audioldm2,247,0.18218623
+S5,r0,echoes|jamendo,fakemusiccaps,musicldm,250,0.244
+S5,r0,echoes|jamendo,fakemusiccaps,mustango,246,0.25609756
+S5,r0,echoes|jamendo,fakemusiccaps,stable_audio_open,248,0.5403226
+S5,r0,echoes|jamendo,music8k,acestep1.5,229,0.72925764
+S5,r0,echoes|jamendo,music8k,heartmula,217,0.875576
+S5,r0,echoes|jamendo,music8k,minimax_2.6,56,0.8214286
+S5,r0,echoes|jamendo,music8k,mureka_v9,144,0.22916667
+S5,r0,echoes|jamendo,music8k,suno_v5,307,0.62540716
+S5,r0,echoes|jamendo,music8k,suno_v5.5,297,0.83501685
+S5,r0,echoes|jamendo,sonics,chirp-v2-xxl-alpha,62,0.8064516
+S5,r0,echoes|jamendo,sonics,chirp-v3,126,0.9444444
+S5,r0,echoes|jamendo,sonics,chirp-v3.5,474,0.8523207
+S5,r0,echoes|jamendo,sonics,udio-120s,457,0.44857767
+S5,r0,echoes|jamendo,sonics,udio-30s,131,0.3816794
+S5,r0,aime|fma,echoes,acestep,88,0.71590906
+S5,r0,aime|fma,echoes,audioldm,152,0.34210527
+S5,r0,aime|fma,echoes,brev,82,0.12195122
+S5,r0,aime|fma,echoes,diffrhythm,161,0.6086956
+S5,r0,aime|fma,echoes,elevenlabs,88,0.22727273
+S5,r0,aime|fma,echoes,mubert,49,0.2857143
+S5,r0,aime|fma,echoes,musicgen,149,0.7852349
+S5,r0,aime|fma,echoes,producer,88,0.47727272
+S5,r0,aime|fma,echoes,songgen,161,0.5031056
+S5,r0,aime|fma,echoes,stableaudio,68,0.16176471
+S5,r0,aime|fma,echoes,suno,78,0.051282052
+S5,r0,aime|fma,echoes,udio,86,0.6744186
+S5,r0,aime|fma,fakemusiccaps,MusicGen_medium,259,0.8648649
+S5,r0,aime|fma,fakemusiccaps,audioldm2,247,0.562753
+S5,r0,aime|fma,fakemusiccaps,musicldm,250,0.548
+S5,r0,aime|fma,fakemusiccaps,mustango,246,0.63414633
+S5,r0,aime|fma,fakemusiccaps,stable_audio_open,248,0.6491935
+S5,r0,aime|fma,music8k,acestep1.5,229,0.2489083
+S5,r0,aime|fma,music8k,heartmula,217,0.7511521
+S5,r0,aime|fma,music8k,minimax_2.6,56,0.71428573
+S5,r0,aime|fma,music8k,mureka_v9,144,0.097222224
+S5,r0,aime|fma,music8k,suno_v5,307,0.07491857
+S5,r0,aime|fma,music8k,suno_v5.5,297,0.3131313
+S5,r0,aime|fma,sonics,chirp-v2-xxl-alpha,62,0.61290324
+S5,r0,aime|fma,sonics,chirp-v3,126,0.8174603
+S5,r0,aime|fma,sonics,chirp-v3.5,474,0.84177214
+S5,r0,aime|fma,sonics,udio-120s,457,0.5514223
+S5,r0,aime|fma,sonics,udio-30s,131,0.54198474
+S5,r0,aime|jamendo,echoes,acestep,88,0.5
+S5,r0,aime|jamendo,echoes,audioldm,152,0.27631578
+S5,r0,aime|jamendo,echoes,brev,82,0.07317073
+S5,r0,aime|jamendo,echoes,diffrhythm,161,0.39130434
+S5,r0,aime|jamendo,echoes,elevenlabs,88,0.03409091
+S5,r0,aime|jamendo,echoes,mubert,49,0.08163265
+S5,r0,aime|jamendo,echoes,musicgen,149,0.82550335
+S5,r0,aime|jamendo,echoes,producer,88,0.25
+S5,r0,aime|jamendo,echoes,songgen,161,0.50931674
+S5,r0,aime|jamendo,echoes,stableaudio,68,0.23529412
+S5,r0,aime|jamendo,echoes,suno,78,0.012820513
+S5,r0,aime|jamendo,echoes,udio,86,0.627907
+S5,r0,aime|jamendo,fakemusiccaps,MusicGen_medium,259,0.8146718
+S5,r0,aime|jamendo,fakemusiccaps,audioldm2,247,0.3319838
+S5,r0,aime|jamendo,fakemusiccaps,musicldm,250,0.376
+S5,r0,aime|jamendo,fakemusiccaps,mustango,246,0.5
+S5,r0,aime|jamendo,fakemusiccaps,stable_audio_open,248,0.7782258
+S5,r0,aime|jamendo,music8k,acestep1.5,229,0.10043668
+S5,r0,aime|jamendo,music8k,heartmula,217,0.48387095
+S5,r0,aime|jamendo,music8k,minimax_2.6,56,0.53571427
+S5,r0,aime|jamendo,music8k,mureka_v9,144,0.020833334
+S5,r0,aime|jamendo,music8k,suno_v5,307,0.016286645
+S5,r0,aime|jamendo,music8k,suno_v5.5,297,0.11784512
+S5,r0,aime|jamendo,sonics,chirp-v2-xxl-alpha,62,0.3548387
+S5,r0,aime|jamendo,sonics,chirp-v3,126,0.75396824
+S5,r0,aime|jamendo,sonics,chirp-v3.5,474,0.62025315
+S5,r0,aime|jamendo,sonics,udio-120s,457,0.34792122
+S5,r0,aime|jamendo,sonics,udio-30s,131,0.28244275
+S6,r1_lp7,sonics|fma,aime,AudioLDM 2 Large,103,0.30097088
+S6,r1_lp7,sonics|fma,aime,AudioLDM 2 Music,103,0.27184466
+S6,r1_lp7,sonics|fma,aime,MusicGen Large,106,0.35849056
+S6,r1_lp7,sonics|fma,aime,MusicGen Medium,98,0.3265306
+S6,r1_lp7,sonics|fma,aime,MusicGen Small,103,0.29126215
+S6,r1_lp7,sonics|fma,aime,Mustango,105,0.43809524
+S6,r1_lp7,sonics|fma,aime,Riffusion,109,0.3853211
+S6,r1_lp7,sonics|fma,aime,Stable Audio v1,110,0.1
+S6,r1_lp7,sonics|fma,aime,Stable Audio v2,104,0.09615385
+S6,r1_lp7,sonics|fma,aime,Suno v3,107,0.53271025
+S6,r1_lp7,sonics|fma,aime,Suno v3.5,103,0.592233
+S6,r1_lp7,sonics|fma,aime,Udio,99,0.74747473
+S6,r1_lp7,sonics|fma,echoes,acestep,88,0.42045453
+S6,r1_lp7,sonics|fma,echoes,audioldm,152,0.15789473
+S6,r1_lp7,sonics|fma,echoes,brev,82,0.36585367
+S6,r1_lp7,sonics|fma,echoes,diffrhythm,161,0.6459627
+S6,r1_lp7,sonics|fma,echoes,elevenlabs,88,0.32954547
+S6,r1_lp7,sonics|fma,echoes,mubert,49,0.06122449
+S6,r1_lp7,sonics|fma,echoes,musicgen,149,0.19463088
+S6,r1_lp7,sonics|fma,echoes,producer,88,0.59090906
+S6,r1_lp7,sonics|fma,echoes,songgen,161,0.38509318
+S6,r1_lp7,sonics|fma,echoes,stableaudio,68,0.1764706
+S6,r1_lp7,sonics|fma,echoes,suno,78,0.43589744
+S6,r1_lp7,sonics|fma,echoes,udio,86,0.88372093
+S6,r1_lp7,sonics|fma,fakemusiccaps,MusicGen_medium,259,0.43243244
+S6,r1_lp7,sonics|fma,fakemusiccaps,audioldm2,247,0.14979757
+S6,r1_lp7,sonics|fma,fakemusiccaps,musicldm,250,0.28
+S6,r1_lp7,sonics|fma,fakemusiccaps,mustango,246,0.42682928
+S6,r1_lp7,sonics|fma,fakemusiccaps,stable_audio_open,248,0.29032257
+S6,r1_lp7,sonics|fma,music8k,acestep1.5,229,0.3842795
+S6,r1_lp7,sonics|fma,music8k,heartmula,217,1.0
+S6,r1_lp7,sonics|fma,music8k,minimax_2.6,56,0.98214287
+S6,r1_lp7,sonics|fma,music8k,mureka_v9,144,0.9027778
+S6,r1_lp7,sonics|fma,music8k,suno_v5,307,0.6905537
+S6,r1_lp7,sonics|fma,music8k,suno_v5.5,297,0.94276094
+S6,r1_lp7,sonics|jamendo,aime,AudioLDM 2 Large,103,0.2524272
+S6,r1_lp7,sonics|jamendo,aime,AudioLDM 2 Music,103,0.2038835
+S6,r1_lp7,sonics|jamendo,aime,MusicGen Large,106,0.3773585
+S6,r1_lp7,sonics|jamendo,aime,MusicGen Medium,98,0.2244898
+S6,r1_lp7,sonics|jamendo,aime,MusicGen Small,103,0.33009708
+S6,r1_lp7,sonics|jamendo,aime,Mustango,105,0.3904762
+S6,r1_lp7,sonics|jamendo,aime,Riffusion,109,0.21100917
+S6,r1_lp7,sonics|jamendo,aime,Stable Audio v1,110,0.054545455
+S6,r1_lp7,sonics|jamendo,aime,Stable Audio v2,104,0.125
+S6,r1_lp7,sonics|jamendo,aime,Suno v3,107,0.46728972
+S6,r1_lp7,sonics|jamendo,aime,Suno v3.5,103,0.5145631
+S6,r1_lp7,sonics|jamendo,aime,Udio,99,0.6262626
+S6,r1_lp7,sonics|jamendo,echoes,acestep,88,0.32954547
+S6,r1_lp7,sonics|jamendo,echoes,audioldm,152,0.19078948
+S6,r1_lp7,sonics|jamendo,echoes,brev,82,0.40243903
+S6,r1_lp7,sonics|jamendo,echoes,diffrhythm,161,0.5652174
+S6,r1_lp7,sonics|jamendo,echoes,elevenlabs,88,0.35227272
+S6,r1_lp7,sonics|jamendo,echoes,mubert,49,0.040816326
+S6,r1_lp7,sonics|jamendo,echoes,musicgen,149,0.48322147
+S6,r1_lp7,sonics|jamendo,echoes,producer,88,0.54545456
+S6,r1_lp7,sonics|jamendo,echoes,songgen,161,0.5279503
+S6,r1_lp7,sonics|jamendo,echoes,stableaudio,68,0.10294118
+S6,r1_lp7,sonics|jamendo,echoes,suno,78,0.4871795
+S6,r1_lp7,sonics|jamendo,echoes,udio,86,0.8255814
+S6,r1_lp7,sonics|jamendo,fakemusiccaps,MusicGen_medium,259,0.45173746
+S6,r1_lp7,sonics|jamendo,fakemusiccaps,audioldm2,247,0.10526316
+S6,r1_lp7,sonics|jamendo,fakemusiccaps,musicldm,250,0.18
+S6,r1_lp7,sonics|jamendo,fakemusiccaps,mustango,246,0.44715446
+S6,r1_lp7,sonics|jamendo,fakemusiccaps,stable_audio_open,248,0.37096775
+S6,r1_lp7,sonics|jamendo,music8k,acestep1.5,229,0.3624454
+S6,r1_lp7,sonics|jamendo,music8k,heartmula,217,0.9861751
+S6,r1_lp7,sonics|jamendo,music8k,minimax_2.6,56,0.96428573
+S6,r1_lp7,sonics|jamendo,music8k,mureka_v9,144,0.8541667
+S6,r1_lp7,sonics|jamendo,music8k,suno_v5,307,0.58957654
+S6,r1_lp7,sonics|jamendo,music8k,suno_v5.5,297,0.9023569
+S6,r1_lp7,fakemusiccaps|fma,aime,AudioLDM 2 Large,103,0.6893204
+S6,r1_lp7,fakemusiccaps|fma,aime,AudioLDM 2 Music,103,0.61165047
+S6,r1_lp7,fakemusiccaps|fma,aime,MusicGen Large,106,0.7735849
+S6,r1_lp7,fakemusiccaps|fma,aime,MusicGen Medium,98,0.75510204
+S6,r1_lp7,fakemusiccaps|fma,aime,MusicGen Small,103,0.8446602
+S6,r1_lp7,fakemusiccaps|fma,aime,Mustango,105,0.8095238
+S6,r1_lp7,fakemusiccaps|fma,aime,Riffusion,109,0.08256881
+S6,r1_lp7,fakemusiccaps|fma,aime,Stable Audio v1,110,0.33636364
+S6,r1_lp7,fakemusiccaps|fma,aime,Stable Audio v2,104,0.39423078
+S6,r1_lp7,fakemusiccaps|fma,aime,Suno v3,107,0.42056075
+S6,r1_lp7,fakemusiccaps|fma,aime,Suno v3.5,103,0.23300971
+S6,r1_lp7,fakemusiccaps|fma,aime,Udio,99,0.4040404
+S6,r1_lp7,fakemusiccaps|fma,echoes,acestep,88,0.6363636
+S6,r1_lp7,fakemusiccaps|fma,echoes,audioldm,152,0.5065789
+S6,r1_lp7,fakemusiccaps|fma,echoes,brev,82,0.06097561
+S6,r1_lp7,fakemusiccaps|fma,echoes,diffrhythm,161,0.44720498
+S6,r1_lp7,fakemusiccaps|fma,echoes,elevenlabs,88,0.14772727
+S6,r1_lp7,fakemusiccaps|fma,echoes,mubert,49,0.1632653
+S6,r1_lp7,fakemusiccaps|fma,echoes,musicgen,149,0.7785235
+S6,r1_lp7,fakemusiccaps|fma,echoes,producer,88,0.29545453
+S6,r1_lp7,fakemusiccaps|fma,echoes,songgen,161,0.44720498
+S6,r1_lp7,fakemusiccaps|fma,echoes,stableaudio,68,0.0882353
+S6,r1_lp7,fakemusiccaps|fma,echoes,suno,78,0.051282052
+S6,r1_lp7,fakemusiccaps|fma,echoes,udio,86,0.30232558
+S6,r1_lp7,fakemusiccaps|fma,music8k,acestep1.5,229,0.02183406
+S6,r1_lp7,fakemusiccaps|fma,music8k,heartmula,217,0.2626728
+S6,r1_lp7,fakemusiccaps|fma,music8k,minimax_2.6,56,0.2857143
+S6,r1_lp7,fakemusiccaps|fma,music8k,mureka_v9,144,0.15277778
+S6,r1_lp7,fakemusiccaps|fma,music8k,suno_v5,307,0.048859935
+S6,r1_lp7,fakemusiccaps|fma,music8k,suno_v5.5,297,0.13804714
+S6,r1_lp7,fakemusiccaps|fma,sonics,chirp-v2-xxl-alpha,62,0.4032258
+S6,r1_lp7,fakemusiccaps|fma,sonics,chirp-v3,126,0.6031746
+S6,r1_lp7,fakemusiccaps|fma,sonics,chirp-v3.5,474,0.3649789
+S6,r1_lp7,fakemusiccaps|fma,sonics,udio-120s,457,0.4595186
+S6,r1_lp7,fakemusiccaps|fma,sonics,udio-30s,131,0.4274809
+S6,r1_lp7,fakemusiccaps|jamendo,aime,AudioLDM 2 Large,103,0.6796116
+S6,r1_lp7,fakemusiccaps|jamendo,aime,AudioLDM 2 Music,103,0.5339806
+S6,r1_lp7,fakemusiccaps|jamendo,aime,MusicGen Large,106,0.754717
+S6,r1_lp7,fakemusiccaps|jamendo,aime,MusicGen Medium,98,0.75510204
+S6,r1_lp7,fakemusiccaps|jamendo,aime,MusicGen Small,103,0.815534
+S6,r1_lp7,fakemusiccaps|jamendo,aime,Mustango,105,0.62857145
+S6,r1_lp7,fakemusiccaps|jamendo,aime,Riffusion,109,0.018348623
+S6,r1_lp7,fakemusiccaps|jamendo,aime,Stable Audio v1,110,0.3090909
+S6,r1_lp7,fakemusiccaps|jamendo,aime,Stable Audio v2,104,0.35576922
+S6,r1_lp7,fakemusiccaps|jamendo,aime,Suno v3,107,0.19626169
+S6,r1_lp7,fakemusiccaps|jamendo,aime,Suno v3.5,103,0.097087376
+S6,r1_lp7,fakemusiccaps|jamendo,aime,Udio,99,0.21212122
+S6,r1_lp7,fakemusiccaps|jamendo,echoes,acestep,88,0.3068182
+S6,r1_lp7,fakemusiccaps|jamendo,echoes,audioldm,152,0.45394737
+S6,r1_lp7,fakemusiccaps|jamendo,echoes,brev,82,0.024390243
+S6,r1_lp7,fakemusiccaps|jamendo,echoes,diffrhythm,161,0.3043478
+S6,r1_lp7,fakemusiccaps|jamendo,echoes,elevenlabs,88,0.06818182
+S6,r1_lp7,fakemusiccaps|jamendo,echoes,mubert,49,0.08163265
+S6,r1_lp7,fakemusiccaps|jamendo,echoes,musicgen,149,0.84563756
+S6,r1_lp7,fakemusiccaps|jamendo,echoes,producer,88,0.22727273
+S6,r1_lp7,fakemusiccaps|jamendo,echoes,songgen,161,0.47826087
+S6,r1_lp7,fakemusiccaps|jamendo,echoes,stableaudio,68,0.10294118
+S6,r1_lp7,fakemusiccaps|jamendo,echoes,suno,78,0.051282052
+S6,r1_lp7,fakemusiccaps|jamendo,echoes,udio,86,0.26744187
+S6,r1_lp7,fakemusiccaps|jamendo,music8k,acestep1.5,229,0.013100437
+S6,r1_lp7,fakemusiccaps|jamendo,music8k,heartmula,217,0.124423966
+S6,r1_lp7,fakemusiccaps|jamendo,music8k,minimax_2.6,56,0.19642857
+S6,r1_lp7,fakemusiccaps|jamendo,music8k,mureka_v9,144,0.14583333
+S6,r1_lp7,fakemusiccaps|jamendo,music8k,suno_v5,307,0.026058631
+S6,r1_lp7,fakemusiccaps|jamendo,music8k,suno_v5.5,297,0.05050505
+S6,r1_lp7,fakemusiccaps|jamendo,sonics,chirp-v2-xxl-alpha,62,0.27419356
+S6,r1_lp7,fakemusiccaps|jamendo,sonics,chirp-v3,126,0.46825397
+S6,r1_lp7,fakemusiccaps|jamendo,sonics,chirp-v3.5,474,0.3206751
+S6,r1_lp7,fakemusiccaps|jamendo,sonics,udio-120s,457,0.59956235
+S6,r1_lp7,fakemusiccaps|jamendo,sonics,udio-30s,131,0.28244275
+S6,r1_lp7,echoes|fma,aime,AudioLDM 2 Large,103,0.37864077
+S6,r1_lp7,echoes|fma,aime,AudioLDM 2 Music,103,0.61165047
+S6,r1_lp7,echoes|fma,aime,MusicGen Large,106,0.6415094
+S6,r1_lp7,echoes|fma,aime,MusicGen Medium,98,0.67346936
+S6,r1_lp7,echoes|fma,aime,MusicGen Small,103,0.7669903
+S6,r1_lp7,echoes|fma,aime,Mustango,105,0.5904762
+S6,r1_lp7,echoes|fma,aime,Riffusion,109,0.44954127
+S6,r1_lp7,echoes|fma,aime,Stable Audio v1,110,0.27272728
+S6,r1_lp7,echoes|fma,aime,Stable Audio v2,104,0.375
+S6,r1_lp7,echoes|fma,aime,Suno v3,107,0.635514
+S6,r1_lp7,echoes|fma,aime,Suno v3.5,103,0.61165047
+S6,r1_lp7,echoes|fma,aime,Udio,99,0.57575756
+S6,r1_lp7,echoes|fma,fakemusiccaps,MusicGen_medium,259,0.66795367
+S6,r1_lp7,echoes|fma,fakemusiccaps,audioldm2,247,0.30364373
+S6,r1_lp7,echoes|fma,fakemusiccaps,musicldm,250,0.424
+S6,r1_lp7,echoes|fma,fakemusiccaps,mustango,246,0.56504065
+S6,r1_lp7,echoes|fma,fakemusiccaps,stable_audio_open,248,0.38709676
+S6,r1_lp7,echoes|fma,music8k,acestep1.5,229,0.80349344
+S6,r1_lp7,echoes|fma,music8k,heartmula,217,0.9907834
+S6,r1_lp7,echoes|fma,music8k,minimax_2.6,56,0.83928573
+S6,r1_lp7,echoes|fma,music8k,mureka_v9,144,0.7083333
+S6,r1_lp7,echoes|fma,music8k,suno_v5,307,0.8469055
+S6,r1_lp7,echoes|fma,music8k,suno_v5.5,297,0.97979796
+S6,r1_lp7,echoes|fma,sonics,chirp-v2-xxl-alpha,62,0.9354839
+S6,r1_lp7,echoes|fma,sonics,chirp-v3,126,0.97619045
+S6,r1_lp7,echoes|fma,sonics,chirp-v3.5,474,0.9451477
+S6,r1_lp7,echoes|fma,sonics,udio-120s,457,0.91247267
+S6,r1_lp7,echoes|fma,sonics,udio-30s,131,0.7099237
+S6,r1_lp7,echoes|jamendo,aime,AudioLDM 2 Large,103,0.3398058
+S6,r1_lp7,echoes|jamendo,aime,AudioLDM 2 Music,103,0.4563107
+S6,r1_lp7,echoes|jamendo,aime,MusicGen Large,106,0.5566038
+S6,r1_lp7,echoes|jamendo,aime,MusicGen Medium,98,0.64285713
+S6,r1_lp7,echoes|jamendo,aime,MusicGen Small,103,0.65048546
+S6,r1_lp7,echoes|jamendo,aime,Mustango,105,0.2952381
+S6,r1_lp7,echoes|jamendo,aime,Riffusion,109,0.3119266
+S6,r1_lp7,echoes|jamendo,aime,Stable Audio v1,110,0.17272727
+S6,r1_lp7,echoes|jamendo,aime,Stable Audio v2,104,0.28846154
+S6,r1_lp7,echoes|jamendo,aime,Suno v3,107,0.44859812
+S6,r1_lp7,echoes|jamendo,aime,Suno v3.5,103,0.36893204
+S6,r1_lp7,echoes|jamendo,aime,Udio,99,0.3939394
+S6,r1_lp7,echoes|jamendo,fakemusiccaps,MusicGen_medium,259,0.68725866
+S6,r1_lp7,echoes|jamendo,fakemusiccaps,audioldm2,247,0.21052632
+S6,r1_lp7,echoes|jamendo,fakemusiccaps,musicldm,250,0.356
+S6,r1_lp7,echoes|jamendo,fakemusiccaps,mustango,246,0.42682928
+S6,r1_lp7,echoes|jamendo,fakemusiccaps,stable_audio_open,248,0.5403226
+S6,r1_lp7,echoes|jamendo,music8k,acestep1.5,229,0.6069869
+S6,r1_lp7,echoes|jamendo,music8k,heartmula,217,0.8894009
+S6,r1_lp7,echoes|jamendo,music8k,minimax_2.6,56,0.8214286
+S6,r1_lp7,echoes|jamendo,music8k,mureka_v9,144,0.5763889
+S6,r1_lp7,echoes|jamendo,music8k,suno_v5,307,0.6710098
+S6,r1_lp7,echoes|jamendo,music8k,suno_v5.5,297,0.93939394
+S6,r1_lp7,echoes|jamendo,sonics,chirp-v2-xxl-alpha,62,0.7903226
+S6,r1_lp7,echoes|jamendo,sonics,chirp-v3,126,0.96825397
+S6,r1_lp7,echoes|jamendo,sonics,chirp-v3.5,474,0.92616034
+S6,r1_lp7,echoes|jamendo,sonics,udio-120s,457,0.90809625
+S6,r1_lp7,echoes|jamendo,sonics,udio-30s,131,0.6870229
+S6,r1_lp7,aime|fma,echoes,acestep,88,0.78409094
+S6,r1_lp7,aime|fma,echoes,audioldm,152,0.32894737
+S6,r1_lp7,aime|fma,echoes,brev,82,0.048780486
+S6,r1_lp7,aime|fma,echoes,diffrhythm,161,0.5652174
+S6,r1_lp7,aime|fma,echoes,elevenlabs,88,0.19318181
+S6,r1_lp7,aime|fma,echoes,mubert,49,0.30612245
+S6,r1_lp7,aime|fma,echoes,musicgen,149,0.75838923
+S6,r1_lp7,aime|fma,echoes,producer,88,0.6363636
+S6,r1_lp7,aime|fma,echoes,songgen,161,0.36024845
+S6,r1_lp7,aime|fma,echoes,stableaudio,68,0.16176471
+S6,r1_lp7,aime|fma,echoes,suno,78,0.07692308
+S6,r1_lp7,aime|fma,echoes,udio,86,0.6395349
+S6,r1_lp7,aime|fma,fakemusiccaps,MusicGen_medium,259,0.8416988
+S6,r1_lp7,aime|fma,fakemusiccaps,audioldm2,247,0.5748988
+S6,r1_lp7,aime|fma,fakemusiccaps,musicldm,250,0.66
+S6,r1_lp7,aime|fma,fakemusiccaps,mustango,246,0.5
+S6,r1_lp7,aime|fma,fakemusiccaps,stable_audio_open,248,0.5
+S6,r1_lp7,aime|fma,music8k,acestep1.5,229,0.2139738
+S6,r1_lp7,aime|fma,music8k,heartmula,217,0.60368663
+S6,r1_lp7,aime|fma,music8k,minimax_2.6,56,0.53571427
+S6,r1_lp7,aime|fma,music8k,mureka_v9,144,0.18055555
+S6,r1_lp7,aime|fma,music8k,suno_v5,307,0.055374593
+S6,r1_lp7,aime|fma,music8k,suno_v5.5,297,0.24579124
+S6,r1_lp7,aime|fma,sonics,chirp-v2-xxl-alpha,62,0.5483871
+S6,r1_lp7,aime|fma,sonics,chirp-v3,126,0.515873
+S6,r1_lp7,aime|fma,sonics,chirp-v3.5,474,0.51687765
+S6,r1_lp7,aime|fma,sonics,udio-120s,457,0.6214442
+S6,r1_lp7,aime|fma,sonics,udio-30s,131,0.48854962
+S6,r1_lp7,aime|jamendo,echoes,acestep,88,0.6818182
+S6,r1_lp7,aime|jamendo,echoes,audioldm,152,0.36842105
+S6,r1_lp7,aime|jamendo,echoes,brev,82,0.048780486
+S6,r1_lp7,aime|jamendo,echoes,diffrhythm,161,0.42236024
+S6,r1_lp7,aime|jamendo,echoes,elevenlabs,88,0.125
+S6,r1_lp7,aime|jamendo,echoes,mubert,49,0.10204082
+S6,r1_lp7,aime|jamendo,echoes,musicgen,149,0.81208056
+S6,r1_lp7,aime|jamendo,echoes,producer,88,0.5
+S6,r1_lp7,aime|jamendo,echoes,songgen,161,0.39130434
+S6,r1_lp7,aime|jamendo,echoes,stableaudio,68,0.20588236
+S6,r1_lp7,aime|jamendo,echoes,suno,78,0.025641026
+S6,r1_lp7,aime|jamendo,echoes,udio,86,0.5116279
+S6,r1_lp7,aime|jamendo,fakemusiccaps,MusicGen_medium,259,0.84942085
+S6,r1_lp7,aime|jamendo,fakemusiccaps,audioldm2,247,0.48582995
+S6,r1_lp7,aime|jamendo,fakemusiccaps,musicldm,250,0.54
+S6,r1_lp7,aime|jamendo,fakemusiccaps,mustango,246,0.5569106
+S6,r1_lp7,aime|jamendo,fakemusiccaps,stable_audio_open,248,0.62903225
+S6,r1_lp7,aime|jamendo,music8k,acestep1.5,229,0.04366812
+S6,r1_lp7,aime|jamendo,music8k,heartmula,217,0.1843318
+S6,r1_lp7,aime|jamendo,music8k,minimax_2.6,56,0.3392857
+S6,r1_lp7,aime|jamendo,music8k,mureka_v9,144,0.1388889
+S6,r1_lp7,aime|jamendo,music8k,suno_v5,307,0.058631923
+S6,r1_lp7,aime|jamendo,music8k,suno_v5.5,297,0.107744105
+S6,r1_lp7,aime|jamendo,sonics,chirp-v2-xxl-alpha,62,0.30645162
+S6,r1_lp7,aime|jamendo,sonics,chirp-v3,126,0.47619048
+S6,r1_lp7,aime|jamendo,sonics,chirp-v3.5,474,0.5485232
+S6,r1_lp7,aime|jamendo,sonics,udio-120s,457,0.5820569
+S6,r1_lp7,aime|jamendo,sonics,udio-30s,131,0.2519084
+S6,r0,sonics|fma,aime,AudioLDM 2 Large,103,0.34951457
+S6,r0,sonics|fma,aime,AudioLDM 2 Music,103,0.27184466
+S6,r0,sonics|fma,aime,MusicGen Large,106,0.35849056
+S6,r0,sonics|fma,aime,MusicGen Medium,98,0.3469388
+S6,r0,sonics|fma,aime,MusicGen Small,103,0.3592233
+S6,r0,sonics|fma,aime,Mustango,105,0.6666667
+S6,r0,sonics|fma,aime,Riffusion,109,0.33027524
+S6,r0,sonics|fma,aime,Stable Audio v1,110,0.06363636
+S6,r0,sonics|fma,aime,Stable Audio v2,104,0.115384616
+S6,r0,sonics|fma,aime,Suno v3,107,0.5140187
+S6,r0,sonics|fma,aime,Suno v3.5,103,0.4854369
+S6,r0,sonics|fma,aime,Udio,99,0.74747473
+S6,r0,sonics|fma,echoes,acestep,88,0.47727272
+S6,r0,sonics|fma,echoes,audioldm,152,0.3881579
+S6,r0,sonics|fma,echoes,brev,82,0.2682927
+S6,r0,sonics|fma,echoes,diffrhythm,161,0.47826087
+S6,r0,sonics|fma,echoes,elevenlabs,88,0.3181818
+S6,r0,sonics|fma,echoes,mubert,49,0.040816326
+S6,r0,sonics|fma,echoes,musicgen,149,0.31543624
+S6,r0,sonics|fma,echoes,producer,88,0.53409094
+S6,r0,sonics|fma,echoes,songgen,161,0.6708075
+S6,r0,sonics|fma,echoes,stableaudio,68,0.11764706
+S6,r0,sonics|fma,echoes,suno,78,0.37179488
+S6,r0,sonics|fma,echoes,udio,86,0.872093
+S6,r0,sonics|fma,fakemusiccaps,MusicGen_medium,259,0.58301157
+S6,r0,sonics|fma,fakemusiccaps,audioldm2,247,0.19433199
+S6,r0,sonics|fma,fakemusiccaps,musicldm,250,0.488
+S6,r0,sonics|fma,fakemusiccaps,mustango,246,0.5813008
+S6,r0,sonics|fma,fakemusiccaps,stable_audio_open,248,0.31451613
+S6,r0,sonics|fma,music8k,acestep1.5,229,0.29694322
+S6,r0,sonics|fma,music8k,heartmula,217,0.9861751
+S6,r0,sonics|fma,music8k,minimax_2.6,56,0.91071427
+S6,r0,sonics|fma,music8k,mureka_v9,144,0.8541667
+S6,r0,sonics|fma,music8k,suno_v5,307,0.4723127
+S6,r0,sonics|fma,music8k,suno_v5.5,297,0.8552188
+S6,r0,sonics|jamendo,aime,AudioLDM 2 Large,103,0.3106796
+S6,r0,sonics|jamendo,aime,AudioLDM 2 Music,103,0.23300971
+S6,r0,sonics|jamendo,aime,MusicGen Large,106,0.2735849
+S6,r0,sonics|jamendo,aime,MusicGen Medium,98,0.2244898
+S6,r0,sonics|jamendo,aime,MusicGen Small,103,0.3398058
+S6,r0,sonics|jamendo,aime,Mustango,105,0.50476193
+S6,r0,sonics|jamendo,aime,Riffusion,109,0.14678898
+S6,r0,sonics|jamendo,aime,Stable Audio v1,110,0.06363636
+S6,r0,sonics|jamendo,aime,Stable Audio v2,104,0.125
+S6,r0,sonics|jamendo,aime,Suno v3,107,0.37383178
+S6,r0,sonics|jamendo,aime,Suno v3.5,103,0.3106796
+S6,r0,sonics|jamendo,aime,Udio,99,0.56565654
+S6,r0,sonics|jamendo,echoes,acestep,88,0.2840909
+S6,r0,sonics|jamendo,echoes,audioldm,152,0.34210527
+S6,r0,sonics|jamendo,echoes,brev,82,0.25609756
+S6,r0,sonics|jamendo,echoes,diffrhythm,161,0.2857143
+S6,r0,sonics|jamendo,echoes,elevenlabs,88,0.2159091
+S6,r0,sonics|jamendo,echoes,mubert,49,0.020408163
+S6,r0,sonics|jamendo,echoes,musicgen,149,0.46979865
+S6,r0,sonics|jamendo,echoes,producer,88,0.5
+S6,r0,sonics|jamendo,echoes,songgen,161,0.73913044
+S6,r0,sonics|jamendo,echoes,stableaudio,68,0.073529415
+S6,r0,sonics|jamendo,echoes,suno,78,0.34615386
+S6,r0,sonics|jamendo,echoes,udio,86,0.75581396
+S6,r0,sonics|jamendo,fakemusiccaps,MusicGen_medium,259,0.5096525
+S6,r0,sonics|jamendo,fakemusiccaps,audioldm2,247,0.1417004
+S6,r0,sonics|jamendo,fakemusiccaps,musicldm,250,0.368
+S6,r0,sonics|jamendo,fakemusiccaps,mustango,246,0.61382115
+S6,r0,sonics|jamendo,fakemusiccaps,stable_audio_open,248,0.33467743
+S6,r0,sonics|jamendo,music8k,acestep1.5,229,0.17467248
+S6,r0,sonics|jamendo,music8k,heartmula,217,0.97235024
+S6,r0,sonics|jamendo,music8k,minimax_2.6,56,0.9285714
+S6,r0,sonics|jamendo,music8k,mureka_v9,144,0.7777778
+S6,r0,sonics|jamendo,music8k,suno_v5,307,0.4169381
+S6,r0,sonics|jamendo,music8k,suno_v5.5,297,0.7407407
+S6,r0,fakemusiccaps|fma,aime,AudioLDM 2 Large,103,0.7669903
+S6,r0,fakemusiccaps|fma,aime,AudioLDM 2 Music,103,0.7669903
+S6,r0,fakemusiccaps|fma,aime,MusicGen Large,106,0.8113208
+S6,r0,fakemusiccaps|fma,aime,MusicGen Medium,98,0.71428573
+S6,r0,fakemusiccaps|fma,aime,MusicGen Small,103,0.815534
+S6,r0,fakemusiccaps|fma,aime,Mustango,105,0.9904762
+S6,r0,fakemusiccaps|fma,aime,Riffusion,109,0.2293578
+S6,r0,fakemusiccaps|fma,aime,Stable Audio v1,110,0.6272727
+S6,r0,fakemusiccaps|fma,aime,Stable Audio v2,104,0.72115386
+S6,r0,fakemusiccaps|fma,aime,Suno v3,107,0.36448598
+S6,r0,fakemusiccaps|fma,aime,Suno v3.5,103,0.17475729
+S6,r0,fakemusiccaps|fma,aime,Udio,99,0.45454547
+S6,r0,fakemusiccaps|fma,echoes,acestep,88,0.57954544
+S6,r0,fakemusiccaps|fma,echoes,audioldm,152,0.70394737
+S6,r0,fakemusiccaps|fma,echoes,brev,82,0.048780486
+S6,r0,fakemusiccaps|fma,echoes,diffrhythm,161,0.48447204
+S6,r0,fakemusiccaps|fma,echoes,elevenlabs,88,0.125
+S6,r0,fakemusiccaps|fma,echoes,mubert,49,0.12244898
+S6,r0,fakemusiccaps|fma,echoes,musicgen,149,0.76510066
+S6,r0,fakemusiccaps|fma,echoes,producer,88,0.29545453
+S6,r0,fakemusiccaps|fma,echoes,songgen,161,0.7453416
+S6,r0,fakemusiccaps|fma,echoes,stableaudio,68,0.13235295
+S6,r0,fakemusiccaps|fma,echoes,suno,78,0.012820513
+S6,r0,fakemusiccaps|fma,echoes,udio,86,0.38372093
+S6,r0,fakemusiccaps|fma,music8k,acestep1.5,229,0.0349345
+S6,r0,fakemusiccaps|fma,music8k,heartmula,217,0.1889401
+S6,r0,fakemusiccaps|fma,music8k,minimax_2.6,56,0.2857143
+S6,r0,fakemusiccaps|fma,music8k,mureka_v9,144,0.13194445
+S6,r0,fakemusiccaps|fma,music8k,suno_v5,307,0.0032573289
+S6,r0,fakemusiccaps|fma,music8k,suno_v5.5,297,0.016835017
+S6,r0,fakemusiccaps|fma,sonics,chirp-v2-xxl-alpha,62,0.7903226
+S6,r0,fakemusiccaps|fma,sonics,chirp-v3,126,0.8095238
+S6,r0,fakemusiccaps|fma,sonics,chirp-v3.5,474,0.7510548
+S6,r0,fakemusiccaps|fma,sonics,udio-120s,457,0.7746171
+S6,r0,fakemusiccaps|fma,sonics,udio-30s,131,0.79389316
+S6,r0,fakemusiccaps|jamendo,aime,AudioLDM 2 Large,103,0.75728154
+S6,r0,fakemusiccaps|jamendo,aime,AudioLDM 2 Music,103,0.6699029
+S6,r0,fakemusiccaps|jamendo,aime,MusicGen Large,106,0.6603774
+S6,r0,fakemusiccaps|jamendo,aime,MusicGen Medium,98,0.7346939
+S6,r0,fakemusiccaps|jamendo,aime,MusicGen Small,103,0.7669903
+S6,r0,fakemusiccaps|jamendo,aime,Mustango,105,0.96190476
+S6,r0,fakemusiccaps|jamendo,aime,Riffusion,109,0.08256881
+S6,r0,fakemusiccaps|jamendo,aime,Stable Audio v1,110,0.4181818
+S6,r0,fakemusiccaps|jamendo,aime,Stable Audio v2,104,0.58653843
+S6,r0,fakemusiccaps|jamendo,aime,Suno v3,107,0.19626169
+S6,r0,fakemusiccaps|jamendo,aime,Suno v3.5,103,0.058252428
+S6,r0,fakemusiccaps|jamendo,aime,Udio,99,0.23232323
+S6,r0,fakemusiccaps|jamendo,echoes,acestep,88,0.23863636
+S6,r0,fakemusiccaps|jamendo,echoes,audioldm,152,0.75
+S6,r0,fakemusiccaps|jamendo,echoes,brev,82,0.024390243
+S6,r0,fakemusiccaps|jamendo,echoes,diffrhythm,161,0.3416149
+S6,r0,fakemusiccaps|jamendo,echoes,elevenlabs,88,0.07954545
+S6,r0,fakemusiccaps|jamendo,echoes,mubert,49,0.040816326
+S6,r0,fakemusiccaps|jamendo,echoes,musicgen,149,0.7181208
+S6,r0,fakemusiccaps|jamendo,echoes,producer,88,0.18181819
+S6,r0,fakemusiccaps|jamendo,echoes,songgen,161,0.7453416
+S6,r0,fakemusiccaps|jamendo,echoes,stableaudio,68,0.10294118
+S6,r0,fakemusiccaps|jamendo,echoes,suno,78,0.025641026
+S6,r0,fakemusiccaps|jamendo,echoes,udio,86,0.3139535
+S6,r0,fakemusiccaps|jamendo,music8k,acestep1.5,229,0.008733625
+S6,r0,fakemusiccaps|jamendo,music8k,heartmula,217,0.03686636
+S6,r0,fakemusiccaps|jamendo,music8k,minimax_2.6,56,0.14285715
+S6,r0,fakemusiccaps|jamendo,music8k,mureka_v9,144,0.041666668
+S6,r0,fakemusiccaps|jamendo,music8k,suno_v5,307,0.009771987
+S6,r0,fakemusiccaps|jamendo,music8k,suno_v5.5,297,0.0033670033
+S6,r0,fakemusiccaps|jamendo,sonics,chirp-v2-xxl-alpha,62,0.67741936
+S6,r0,fakemusiccaps|jamendo,sonics,chirp-v3,126,0.6904762
+S6,r0,fakemusiccaps|jamendo,sonics,chirp-v3.5,474,0.6392405
+S6,r0,fakemusiccaps|jamendo,sonics,udio-120s,457,0.79431075
+S6,r0,fakemusiccaps|jamendo,sonics,udio-30s,131,0.65648854
+S6,r0,echoes|fma,aime,AudioLDM 2 Large,103,0.27184466
+S6,r0,echoes|fma,aime,AudioLDM 2 Music,103,0.5825243
+S6,r0,echoes|fma,aime,MusicGen Large,106,0.5660377
+S6,r0,echoes|fma,aime,MusicGen Medium,98,0.67346936
+S6,r0,echoes|fma,aime,MusicGen Small,103,0.7281553
+S6,r0,echoes|fma,aime,Mustango,105,0.7904762
+S6,r0,echoes|fma,aime,Riffusion,109,0.51376146
+S6,r0,echoes|fma,aime,Stable Audio v1,110,0.3090909
+S6,r0,echoes|fma,aime,Stable Audio v2,104,0.39423078
+S6,r0,echoes|fma,aime,Suno v3,107,0.57009345
+S6,r0,echoes|fma,aime,Suno v3.5,103,0.5533981
+S6,r0,echoes|fma,aime,Udio,99,0.5252525
+S6,r0,echoes|fma,fakemusiccaps,MusicGen_medium,259,0.7335907
+S6,r0,echoes|fma,fakemusiccaps,audioldm2,247,0.32388663
+S6,r0,echoes|fma,fakemusiccaps,musicldm,250,0.548
+S6,r0,echoes|fma,fakemusiccaps,mustango,246,0.68292683
+S6,r0,echoes|fma,fakemusiccaps,stable_audio_open,248,0.5564516
+S6,r0,echoes|fma,music8k,acestep1.5,229,0.75982535
+S6,r0,echoes|fma,music8k,heartmula,217,0.98156685
+S6,r0,echoes|fma,music8k,minimax_2.6,56,0.91071427
+S6,r0,echoes|fma,music8k,mureka_v9,144,0.7291667
+S6,r0,echoes|fma,music8k,suno_v5,307,0.8273616
+S6,r0,echoes|fma,music8k,suno_v5.5,297,0.956229
+S6,r0,echoes|fma,sonics,chirp-v2-xxl-alpha,62,1.0
+S6,r0,echoes|fma,sonics,chirp-v3,126,0.99206346
+S6,r0,echoes|fma,sonics,chirp-v3.5,474,0.97890294
+S6,r0,echoes|fma,sonics,udio-120s,457,0.94091904
+S6,r0,echoes|fma,sonics,udio-30s,131,0.77862597
+S6,r0,echoes|jamendo,aime,AudioLDM 2 Large,103,0.3592233
+S6,r0,echoes|jamendo,aime,AudioLDM 2 Music,103,0.46601942
+S6,r0,echoes|jamendo,aime,MusicGen Large,106,0.5188679
+S6,r0,echoes|jamendo,aime,MusicGen Medium,98,0.6530612
+S6,r0,echoes|jamendo,aime,MusicGen Small,103,0.7281553
+S6,r0,echoes|jamendo,aime,Mustango,105,0.4952381
+S6,r0,echoes|jamendo,aime,Riffusion,109,0.34862384
+S6,r0,echoes|jamendo,aime,Stable Audio v1,110,0.27272728
+S6,r0,echoes|jamendo,aime,Stable Audio v2,104,0.30769232
+S6,r0,echoes|jamendo,aime,Suno v3,107,0.43925235
+S6,r0,echoes|jamendo,aime,Suno v3.5,103,0.39805827
+S6,r0,echoes|jamendo,aime,Udio,99,0.4040404
+S6,r0,echoes|jamendo,fakemusiccaps,MusicGen_medium,259,0.71814674
+S6,r0,echoes|jamendo,fakemusiccaps,audioldm2,247,0.24696356
+S6,r0,echoes|jamendo,fakemusiccaps,musicldm,250,0.436
+S6,r0,echoes|jamendo,fakemusiccaps,mustango,246,0.52845526
+S6,r0,echoes|jamendo,fakemusiccaps,stable_audio_open,248,0.62903225
+S6,r0,echoes|jamendo,music8k,acestep1.5,229,0.58515286
+S6,r0,echoes|jamendo,music8k,heartmula,217,0.8986175
+S6,r0,echoes|jamendo,music8k,minimax_2.6,56,0.89285713
+S6,r0,echoes|jamendo,music8k,mureka_v9,144,0.5625
+S6,r0,echoes|jamendo,music8k,suno_v5,307,0.66775244
+S6,r0,echoes|jamendo,music8k,suno_v5.5,297,0.9259259
+S6,r0,echoes|jamendo,sonics,chirp-v2-xxl-alpha,62,0.9516129
+S6,r0,echoes|jamendo,sonics,chirp-v3,126,1.0
+S6,r0,echoes|jamendo,sonics,chirp-v3.5,474,0.97890294
+S6,r0,echoes|jamendo,sonics,udio-120s,457,0.9606127
+S6,r0,echoes|jamendo,sonics,udio-30s,131,0.7633588
+S6,r0,aime|fma,echoes,acestep,88,0.79545456
+S6,r0,aime|fma,echoes,audioldm,152,0.40131578
+S6,r0,aime|fma,echoes,brev,82,0.07317073
+S6,r0,aime|fma,echoes,diffrhythm,161,0.71428573
+S6,r0,aime|fma,echoes,elevenlabs,88,0.1590909
+S6,r0,aime|fma,echoes,mubert,49,0.2244898
+S6,r0,aime|fma,echoes,musicgen,149,0.738255
+S6,r0,aime|fma,echoes,producer,88,0.59090906
+S6,r0,aime|fma,echoes,songgen,161,0.5217391
+S6,r0,aime|fma,echoes,stableaudio,68,0.1764706
+S6,r0,aime|fma,echoes,suno,78,0.06410257
+S6,r0,aime|fma,echoes,udio,86,0.6511628
+S6,r0,aime|fma,fakemusiccaps,MusicGen_medium,259,0.8880309
+S6,r0,aime|fma,fakemusiccaps,audioldm2,247,0.562753
+S6,r0,aime|fma,fakemusiccaps,musicldm,250,0.744
+S6,r0,aime|fma,fakemusiccaps,mustango,246,0.7520325
+S6,r0,aime|fma,fakemusiccaps,stable_audio_open,248,0.7419355
+S6,r0,aime|fma,music8k,acestep1.5,229,0.19650654
+S6,r0,aime|fma,music8k,heartmula,217,0.5391705
+S6,r0,aime|fma,music8k,minimax_2.6,56,0.51785713
+S6,r0,aime|fma,music8k,mureka_v9,144,0.1388889
+S6,r0,aime|fma,music8k,suno_v5,307,0.042345278
+S6,r0,aime|fma,music8k,suno_v5.5,297,0.20875421
+S6,r0,aime|fma,sonics,chirp-v2-xxl-alpha,62,0.7419355
+S6,r0,aime|fma,sonics,chirp-v3,126,0.75396824
+S6,r0,aime|fma,sonics,chirp-v3.5,474,0.78902954
+S6,r0,aime|fma,sonics,udio-120s,457,0.785558
+S6,r0,aime|fma,sonics,udio-30s,131,0.7099237
+S6,r0,aime|jamendo,echoes,acestep,88,0.71590906
+S6,r0,aime|jamendo,echoes,audioldm,152,0.54605263
+S6,r0,aime|jamendo,echoes,brev,82,0.036585364
+S6,r0,aime|jamendo,echoes,diffrhythm,161,0.621118
+S6,r0,aime|jamendo,echoes,elevenlabs,88,0.09090909
+S6,r0,aime|jamendo,echoes,mubert,49,0.10204082
+S6,r0,aime|jamendo,echoes,musicgen,149,0.8187919
+S6,r0,aime|jamendo,echoes,producer,88,0.53409094
+S6,r0,aime|jamendo,echoes,songgen,161,0.51552796
+S6,r0,aime|jamendo,echoes,stableaudio,68,0.22058824
+S6,r0,aime|jamendo,echoes,suno,78,0.025641026
+S6,r0,aime|jamendo,echoes,udio,86,0.53488374
+S6,r0,aime|jamendo,fakemusiccaps,MusicGen_medium,259,0.8918919
+S6,r0,aime|jamendo,fakemusiccaps,audioldm2,247,0.5748988
+S6,r0,aime|jamendo,fakemusiccaps,musicldm,250,0.676
+S6,r0,aime|jamendo,fakemusiccaps,mustango,246,0.8130081
+S6,r0,aime|jamendo,fakemusiccaps,stable_audio_open,248,0.8467742
+S6,r0,aime|jamendo,music8k,acestep1.5,229,0.04366812
+S6,r0,aime|jamendo,music8k,heartmula,217,0.17511521
+S6,r0,aime|jamendo,music8k,minimax_2.6,56,0.44642857
+S6,r0,aime|jamendo,music8k,mureka_v9,144,0.097222224
+S6,r0,aime|jamendo,music8k,suno_v5,307,0.03583062
+S6,r0,aime|jamendo,music8k,suno_v5.5,297,0.08080808
+S6,r0,aime|jamendo,sonics,chirp-v2-xxl-alpha,62,0.58064514
+S6,r0,aime|jamendo,sonics,chirp-v3,126,0.61904764
+S6,r0,aime|jamendo,sonics,chirp-v3.5,474,0.75527424
+S6,r0,aime|jamendo,sonics,udio-120s,457,0.7308534
+S6,r0,aime|jamendo,sonics,udio-30s,131,0.4274809
+S8,r1_lp7,sonics|fma,aime,AudioLDM 2 Large,103,0.44660193
+S8,r1_lp7,sonics|fma,aime,AudioLDM 2 Music,103,0.27184466
+S8,r1_lp7,sonics|fma,aime,MusicGen Large,106,0.31132075
+S8,r1_lp7,sonics|fma,aime,MusicGen Medium,98,0.37755102
+S8,r1_lp7,sonics|fma,aime,MusicGen Small,103,0.407767
+S8,r1_lp7,sonics|fma,aime,Mustango,105,0.53333336
+S8,r1_lp7,sonics|fma,aime,Riffusion,109,0.08256881
+S8,r1_lp7,sonics|fma,aime,Stable Audio v1,110,0.12727273
+S8,r1_lp7,sonics|fma,aime,Stable Audio v2,104,0.21153846
+S8,r1_lp7,sonics|fma,aime,Suno v3,107,0.8037383
+S8,r1_lp7,sonics|fma,aime,Suno v3.5,103,0.78640777
+S8,r1_lp7,sonics|fma,aime,Udio,99,0.5959596
+S8,r1_lp7,sonics|fma,echoes,acestep,88,0.5568182
+S8,r1_lp7,sonics|fma,echoes,audioldm,152,0.40789473
+S8,r1_lp7,sonics|fma,echoes,brev,82,0.5365854
+S8,r1_lp7,sonics|fma,echoes,diffrhythm,161,0.59006214
+S8,r1_lp7,sonics|fma,echoes,elevenlabs,88,0.4090909
+S8,r1_lp7,sonics|fma,echoes,mubert,49,0.06122449
+S8,r1_lp7,sonics|fma,echoes,musicgen,149,0.147651
+S8,r1_lp7,sonics|fma,echoes,producer,88,0.5113636
+S8,r1_lp7,sonics|fma,echoes,songgen,161,0.7080745
+S8,r1_lp7,sonics|fma,echoes,stableaudio,68,0.14705883
+S8,r1_lp7,sonics|fma,echoes,suno,78,0.51282054
+S8,r1_lp7,sonics|fma,echoes,udio,86,0.47674417
+S8,r1_lp7,sonics|fma,fakemusiccaps,MusicGen_medium,259,0.35521236
+S8,r1_lp7,sonics|fma,fakemusiccaps,audioldm2,247,0.41700405
+S8,r1_lp7,sonics|fma,fakemusiccaps,musicldm,250,0.512
+S8,r1_lp7,sonics|fma,fakemusiccaps,mustango,246,0.5081301
+S8,r1_lp7,sonics|fma,fakemusiccaps,stable_audio_open,248,0.3467742
+S8,r1_lp7,sonics|fma,music8k,acestep1.5,229,0.7161572
+S8,r1_lp7,sonics|fma,music8k,heartmula,217,0.9953917
+S8,r1_lp7,sonics|fma,music8k,minimax_2.6,56,0.96428573
+S8,r1_lp7,sonics|fma,music8k,mureka_v9,144,0.9513889
+S8,r1_lp7,sonics|fma,music8k,suno_v5,307,0.85993487
+S8,r1_lp7,sonics|fma,music8k,suno_v5.5,297,0.9225589
+S8,r1_lp7,sonics|jamendo,aime,AudioLDM 2 Large,103,0.5145631
+S8,r1_lp7,sonics|jamendo,aime,AudioLDM 2 Music,103,0.3106796
+S8,r1_lp7,sonics|jamendo,aime,MusicGen Large,106,0.2735849
+S8,r1_lp7,sonics|jamendo,aime,MusicGen Medium,98,0.2755102
+S8,r1_lp7,sonics|jamendo,aime,MusicGen Small,103,0.3883495
+S8,r1_lp7,sonics|jamendo,aime,Mustango,105,0.5619048
+S8,r1_lp7,sonics|jamendo,aime,Riffusion,109,0.0091743115
+S8,r1_lp7,sonics|jamendo,aime,Stable Audio v1,110,0.12727273
+S8,r1_lp7,sonics|jamendo,aime,Stable Audio v2,104,0.14423077
+S8,r1_lp7,sonics|jamendo,aime,Suno v3,107,0.69158876
+S8,r1_lp7,sonics|jamendo,aime,Suno v3.5,103,0.6213592
+S8,r1_lp7,sonics|jamendo,aime,Udio,99,0.4949495
+S8,r1_lp7,sonics|jamendo,echoes,acestep,88,0.42045453
+S8,r1_lp7,sonics|jamendo,echoes,audioldm,152,0.7302632
+S8,r1_lp7,sonics|jamendo,echoes,brev,82,0.3292683
+S8,r1_lp7,sonics|jamendo,echoes,diffrhythm,161,0.49068323
+S8,r1_lp7,sonics|jamendo,echoes,elevenlabs,88,0.45454547
+S8,r1_lp7,sonics|jamendo,echoes,mubert,49,0.040816326
+S8,r1_lp7,sonics|jamendo,echoes,musicgen,149,0.3691275
+S8,r1_lp7,sonics|jamendo,echoes,producer,88,0.4659091
+S8,r1_lp7,sonics|jamendo,echoes,songgen,161,0.70186335
+S8,r1_lp7,sonics|jamendo,echoes,stableaudio,68,0.13235295
+S8,r1_lp7,sonics|jamendo,echoes,suno,78,0.525641
+S8,r1_lp7,sonics|jamendo,echoes,udio,86,0.47674417
+S8,r1_lp7,sonics|jamendo,fakemusiccaps,MusicGen_medium,259,0.38610038
+S8,r1_lp7,sonics|jamendo,fakemusiccaps,audioldm2,247,0.48178136
+S8,r1_lp7,sonics|jamendo,fakemusiccaps,musicldm,250,0.46
+S8,r1_lp7,sonics|jamendo,fakemusiccaps,mustango,246,0.64634144
+S8,r1_lp7,sonics|jamendo,fakemusiccaps,stable_audio_open,248,0.32258064
+S8,r1_lp7,sonics|jamendo,music8k,acestep1.5,229,0.48471615
+S8,r1_lp7,sonics|jamendo,music8k,heartmula,217,0.98156685
+S8,r1_lp7,sonics|jamendo,music8k,minimax_2.6,56,0.9464286
+S8,r1_lp7,sonics|jamendo,music8k,mureka_v9,144,0.8680556
+S8,r1_lp7,sonics|jamendo,music8k,suno_v5,307,0.7491857
+S8,r1_lp7,sonics|jamendo,music8k,suno_v5.5,297,0.8922559
+S8,r1_lp7,fakemusiccaps|fma,aime,AudioLDM 2 Large,103,0.93203884
+S8,r1_lp7,fakemusiccaps|fma,aime,AudioLDM 2 Music,103,0.8737864
+S8,r1_lp7,fakemusiccaps|fma,aime,MusicGen Large,106,0.8490566
+S8,r1_lp7,fakemusiccaps|fma,aime,MusicGen Medium,98,0.81632656
+S8,r1_lp7,fakemusiccaps|fma,aime,MusicGen Small,103,0.89320385
+S8,r1_lp7,fakemusiccaps|fma,aime,Mustango,105,0.96190476
+S8,r1_lp7,fakemusiccaps|fma,aime,Riffusion,109,0.04587156
+S8,r1_lp7,fakemusiccaps|fma,aime,Stable Audio v1,110,0.7181818
+S8,r1_lp7,fakemusiccaps|fma,aime,Stable Audio v2,104,0.625
+S8,r1_lp7,fakemusiccaps|fma,aime,Suno v3,107,0.5233645
+S8,r1_lp7,fakemusiccaps|fma,aime,Suno v3.5,103,0.32038835
+S8,r1_lp7,fakemusiccaps|fma,aime,Udio,99,0.27272728
+S8,r1_lp7,fakemusiccaps|fma,echoes,acestep,88,0.9318182
+S8,r1_lp7,fakemusiccaps|fma,echoes,audioldm,152,0.8355263
+S8,r1_lp7,fakemusiccaps|fma,echoes,brev,82,0.036585364
+S8,r1_lp7,fakemusiccaps|fma,echoes,diffrhythm,161,0.6583851
+S8,r1_lp7,fakemusiccaps|fma,echoes,elevenlabs,88,0.056818184
+S8,r1_lp7,fakemusiccaps|fma,echoes,mubert,49,0.08163265
+S8,r1_lp7,fakemusiccaps|fma,echoes,musicgen,149,0.7181208
+S8,r1_lp7,fakemusiccaps|fma,echoes,producer,88,0.27272728
+S8,r1_lp7,fakemusiccaps|fma,echoes,songgen,161,0.5962733
+S8,r1_lp7,fakemusiccaps|fma,echoes,stableaudio,68,0.14705883
+S8,r1_lp7,fakemusiccaps|fma,echoes,suno,78,0.012820513
+S8,r1_lp7,fakemusiccaps|fma,echoes,udio,86,0.19767442
+S8,r1_lp7,fakemusiccaps|fma,music8k,acestep1.5,229,0.14410481
+S8,r1_lp7,fakemusiccaps|fma,music8k,heartmula,217,0.08755761
+S8,r1_lp7,fakemusiccaps|fma,music8k,minimax_2.6,56,0.16071428
+S8,r1_lp7,fakemusiccaps|fma,music8k,mureka_v9,144,0.083333336
+S8,r1_lp7,fakemusiccaps|fma,music8k,suno_v5,307,0.029315962
+S8,r1_lp7,fakemusiccaps|fma,music8k,suno_v5.5,297,0.14478114
+S8,r1_lp7,fakemusiccaps|fma,sonics,chirp-v2-xxl-alpha,62,0.30645162
+S8,r1_lp7,fakemusiccaps|fma,sonics,chirp-v3,126,0.33333334
+S8,r1_lp7,fakemusiccaps|fma,sonics,chirp-v3.5,474,0.34388185
+S8,r1_lp7,fakemusiccaps|fma,sonics,udio-120s,457,0.22319475
+S8,r1_lp7,fakemusiccaps|fma,sonics,udio-30s,131,0.22900763
+S8,r1_lp7,fakemusiccaps|jamendo,aime,AudioLDM 2 Large,103,0.9029126
+S8,r1_lp7,fakemusiccaps|jamendo,aime,AudioLDM 2 Music,103,0.8252427
+S8,r1_lp7,fakemusiccaps|jamendo,aime,MusicGen Large,106,0.754717
+S8,r1_lp7,fakemusiccaps|jamendo,aime,MusicGen Medium,98,0.8367347
+S8,r1_lp7,fakemusiccaps|jamendo,aime,MusicGen Small,103,0.8446602
+S8,r1_lp7,fakemusiccaps|jamendo,aime,Mustango,105,0.9047619
+S8,r1_lp7,fakemusiccaps|jamendo,aime,Riffusion,109,0.0091743115
+S8,r1_lp7,fakemusiccaps|jamendo,aime,Stable Audio v1,110,0.6090909
+S8,r1_lp7,fakemusiccaps|jamendo,aime,Stable Audio v2,104,0.5
+S8,r1_lp7,fakemusiccaps|jamendo,aime,Suno v3,107,0.27102804
+S8,r1_lp7,fakemusiccaps|jamendo,aime,Suno v3.5,103,0.106796116
+S8,r1_lp7,fakemusiccaps|jamendo,aime,Udio,99,0.13131313
+S8,r1_lp7,fakemusiccaps|jamendo,echoes,acestep,88,0.75
+S8,r1_lp7,fakemusiccaps|jamendo,echoes,audioldm,152,0.8881579
+S8,r1_lp7,fakemusiccaps|jamendo,echoes,brev,82,0.024390243
+S8,r1_lp7,fakemusiccaps|jamendo,echoes,diffrhythm,161,0.45341614
+S8,r1_lp7,fakemusiccaps|jamendo,echoes,elevenlabs,88,0.09090909
+S8,r1_lp7,fakemusiccaps|jamendo,echoes,mubert,49,0.12244898
+S8,r1_lp7,fakemusiccaps|jamendo,echoes,musicgen,149,0.80536914
+S8,r1_lp7,fakemusiccaps|jamendo,echoes,producer,88,0.09090909
+S8,r1_lp7,fakemusiccaps|jamendo,echoes,songgen,161,0.6086956
+S8,r1_lp7,fakemusiccaps|jamendo,echoes,stableaudio,68,0.11764706
+S8,r1_lp7,fakemusiccaps|jamendo,echoes,suno,78,0.012820513
+S8,r1_lp7,fakemusiccaps|jamendo,echoes,udio,86,0.13953489
+S8,r1_lp7,fakemusiccaps|jamendo,music8k,acestep1.5,229,0.048034936
+S8,r1_lp7,fakemusiccaps|jamendo,music8k,heartmula,217,0.02764977
+S8,r1_lp7,fakemusiccaps|jamendo,music8k,minimax_2.6,56,0.05357143
+S8,r1_lp7,fakemusiccaps|jamendo,music8k,mureka_v9,144,0.0069444445
+S8,r1_lp7,fakemusiccaps|jamendo,music8k,suno_v5,307,0.0
+S8,r1_lp7,fakemusiccaps|jamendo,music8k,suno_v5.5,297,0.01010101
+S8,r1_lp7,fakemusiccaps|jamendo,sonics,chirp-v2-xxl-alpha,62,0.17741935
+S8,r1_lp7,fakemusiccaps|jamendo,sonics,chirp-v3,126,0.16666667
+S8,r1_lp7,fakemusiccaps|jamendo,sonics,chirp-v3.5,474,0.09915612
+S8,r1_lp7,fakemusiccaps|jamendo,sonics,udio-120s,457,0.11378556
+S8,r1_lp7,fakemusiccaps|jamendo,sonics,udio-30s,131,0.1908397
+S8,r1_lp7,echoes|fma,aime,AudioLDM 2 Large,103,0.42718446
+S8,r1_lp7,echoes|fma,aime,AudioLDM 2 Music,103,0.65048546
+S8,r1_lp7,echoes|fma,aime,MusicGen Large,106,0.6603774
+S8,r1_lp7,echoes|fma,aime,MusicGen Medium,98,0.75510204
+S8,r1_lp7,echoes|fma,aime,MusicGen Small,103,0.6796116
+S8,r1_lp7,echoes|fma,aime,Mustango,105,0.4952381
+S8,r1_lp7,echoes|fma,aime,Riffusion,109,0.3119266
+S8,r1_lp7,echoes|fma,aime,Stable Audio v1,110,0.27272728
+S8,r1_lp7,echoes|fma,aime,Stable Audio v2,104,0.33653846
+S8,r1_lp7,echoes|fma,aime,Suno v3,107,0.8224299
+S8,r1_lp7,echoes|fma,aime,Suno v3.5,103,0.776699
+S8,r1_lp7,echoes|fma,aime,Udio,99,0.37373737
+S8,r1_lp7,echoes|fma,fakemusiccaps,MusicGen_medium,259,0.6254826
+S8,r1_lp7,echoes|fma,fakemusiccaps,audioldm2,247,0.47368422
+S8,r1_lp7,echoes|fma,fakemusiccaps,musicldm,250,0.508
+S8,r1_lp7,echoes|fma,fakemusiccaps,mustango,246,0.49186993
+S8,r1_lp7,echoes|fma,fakemusiccaps,stable_audio_open,248,0.375
+S8,r1_lp7,echoes|fma,music8k,acestep1.5,229,0.9213974
+S8,r1_lp7,echoes|fma,music8k,heartmula,217,1.0
+S8,r1_lp7,echoes|fma,music8k,minimax_2.6,56,0.96428573
+S8,r1_lp7,echoes|fma,music8k,mureka_v9,144,0.8125
+S8,r1_lp7,echoes|fma,music8k,suno_v5,307,0.9446254
+S8,r1_lp7,echoes|fma,music8k,suno_v5.5,297,0.97643095
+S8,r1_lp7,echoes|fma,sonics,chirp-v2-xxl-alpha,62,1.0
+S8,r1_lp7,echoes|fma,sonics,chirp-v3,126,1.0
+S8,r1_lp7,echoes|fma,sonics,chirp-v3.5,474,0.9957806
+S8,r1_lp7,echoes|fma,sonics,udio-120s,457,0.8293217
+S8,r1_lp7,echoes|fma,sonics,udio-30s,131,0.5954198
+S8,r1_lp7,echoes|jamendo,aime,AudioLDM 2 Large,103,0.57281554
+S8,r1_lp7,echoes|jamendo,aime,AudioLDM 2 Music,103,0.75728154
+S8,r1_lp7,echoes|jamendo,aime,MusicGen Large,106,0.6981132
+S8,r1_lp7,echoes|jamendo,aime,MusicGen Medium,98,0.7755102
+S8,r1_lp7,echoes|jamendo,aime,MusicGen Small,103,0.7669903
+S8,r1_lp7,echoes|jamendo,aime,Mustango,105,0.47619048
+S8,r1_lp7,echoes|jamendo,aime,Riffusion,109,0.4587156
+S8,r1_lp7,echoes|jamendo,aime,Stable Audio v1,110,0.18181819
+S8,r1_lp7,echoes|jamendo,aime,Stable Audio v2,104,0.22115384
+S8,r1_lp7,echoes|jamendo,aime,Suno v3,107,0.7196262
+S8,r1_lp7,echoes|jamendo,aime,Suno v3.5,103,0.65048546
+S8,r1_lp7,echoes|jamendo,aime,Udio,99,0.32323232
+S8,r1_lp7,echoes|jamendo,fakemusiccaps,MusicGen_medium,259,0.6949807
+S8,r1_lp7,echoes|jamendo,fakemusiccaps,audioldm2,247,0.5222672
+S8,r1_lp7,echoes|jamendo,fakemusiccaps,musicldm,250,0.512
+S8,r1_lp7,echoes|jamendo,fakemusiccaps,mustango,246,0.6056911
+S8,r1_lp7,echoes|jamendo,fakemusiccaps,stable_audio_open,248,0.46774194
+S8,r1_lp7,echoes|jamendo,music8k,acestep1.5,229,0.91266376
+S8,r1_lp7,echoes|jamendo,music8k,heartmula,217,0.9907834
+S8,r1_lp7,echoes|jamendo,music8k,minimax_2.6,56,0.91071427
+S8,r1_lp7,echoes|jamendo,music8k,mureka_v9,144,0.625
+S8,r1_lp7,echoes|jamendo,music8k,suno_v5,307,0.8338762
+S8,r1_lp7,echoes|jamendo,music8k,suno_v5.5,297,0.93602693
+S8,r1_lp7,echoes|jamendo,sonics,chirp-v2-xxl-alpha,62,0.9354839
+S8,r1_lp7,echoes|jamendo,sonics,chirp-v3,126,0.984127
+S8,r1_lp7,echoes|jamendo,sonics,chirp-v3.5,474,0.9915612
+S8,r1_lp7,echoes|jamendo,sonics,udio-120s,457,0.8293217
+S8,r1_lp7,echoes|jamendo,sonics,udio-30s,131,0.41984734
+S8,r1_lp7,aime|fma,echoes,acestep,88,0.95454544
+S8,r1_lp7,aime|fma,echoes,audioldm,152,0.69736844
+S8,r1_lp7,aime|fma,echoes,brev,82,0.12195122
+S8,r1_lp7,aime|fma,echoes,diffrhythm,161,0.83229816
+S8,r1_lp7,aime|fma,echoes,elevenlabs,88,0.13636364
+S8,r1_lp7,aime|fma,echoes,mubert,49,0.1632653
+S8,r1_lp7,aime|fma,echoes,musicgen,149,0.6107383
+S8,r1_lp7,aime|fma,echoes,producer,88,0.52272725
+S8,r1_lp7,aime|fma,echoes,songgen,161,0.57763976
+S8,r1_lp7,aime|fma,echoes,stableaudio,68,0.1764706
+S8,r1_lp7,aime|fma,echoes,suno,78,0.115384616
+S8,r1_lp7,aime|fma,echoes,udio,86,0.39534885
+S8,r1_lp7,aime|fma,fakemusiccaps,MusicGen_medium,259,0.8339768
+S8,r1_lp7,aime|fma,fakemusiccaps,audioldm2,247,0.8299595
+S8,r1_lp7,aime|fma,fakemusiccaps,musicldm,250,0.768
+S8,r1_lp7,aime|fma,fakemusiccaps,mustango,246,0.703252
+S8,r1_lp7,aime|fma,fakemusiccaps,stable_audio_open,248,0.5927419
+S8,r1_lp7,aime|fma,music8k,acestep1.5,229,0.30131003
+S8,r1_lp7,aime|fma,music8k,heartmula,217,0.5760369
+S8,r1_lp7,aime|fma,music8k,minimax_2.6,56,0.58928573
+S8,r1_lp7,aime|fma,music8k,mureka_v9,144,0.1875
+S8,r1_lp7,aime|fma,music8k,suno_v5,307,0.22149837
+S8,r1_lp7,aime|fma,music8k,suno_v5.5,297,0.72390574
+S8,r1_lp7,aime|fma,sonics,chirp-v2-xxl-alpha,62,0.8548387
+S8,r1_lp7,aime|fma,sonics,chirp-v3,126,0.84126985
+S8,r1_lp7,aime|fma,sonics,chirp-v3.5,474,0.93670887
+S8,r1_lp7,aime|fma,sonics,udio-120s,457,0.4857768
+S8,r1_lp7,aime|fma,sonics,udio-30s,131,0.5114504
+S8,r1_lp7,aime|jamendo,echoes,acestep,88,0.8636364
+S8,r1_lp7,aime|jamendo,echoes,audioldm,152,0.81578946
+S8,r1_lp7,aime|jamendo,echoes,brev,82,0.036585364
+S8,r1_lp7,aime|jamendo,echoes,diffrhythm,161,0.55279505
+S8,r1_lp7,aime|jamendo,echoes,elevenlabs,88,0.10227273
+S8,r1_lp7,aime|jamendo,echoes,mubert,49,0.08163265
+S8,r1_lp7,aime|jamendo,echoes,musicgen,149,0.6107383
+S8,r1_lp7,aime|jamendo,echoes,producer,88,0.23863636
+S8,r1_lp7,aime|jamendo,echoes,songgen,161,0.5652174
+S8,r1_lp7,aime|jamendo,echoes,stableaudio,68,0.1764706
+S8,r1_lp7,aime|jamendo,echoes,suno,78,0.012820513
+S8,r1_lp7,aime|jamendo,echoes,udio,86,0.3139535
+S8,r1_lp7,aime|jamendo,fakemusiccaps,MusicGen_medium,259,0.76833975
+S8,r1_lp7,aime|jamendo,fakemusiccaps,audioldm2,247,0.8016194
+S8,r1_lp7,aime|jamendo,fakemusiccaps,musicldm,250,0.624
+S8,r1_lp7,aime|jamendo,fakemusiccaps,mustango,246,0.66260165
+S8,r1_lp7,aime|jamendo,fakemusiccaps,stable_audio_open,248,0.5927419
+S8,r1_lp7,aime|jamendo,music8k,acestep1.5,229,0.08733624
+S8,r1_lp7,aime|jamendo,music8k,heartmula,217,0.32718894
+S8,r1_lp7,aime|jamendo,music8k,minimax_2.6,56,0.16071428
+S8,r1_lp7,aime|jamendo,music8k,mureka_v9,144,0.027777778
+S8,r1_lp7,aime|jamendo,music8k,suno_v5,307,0.03257329
+S8,r1_lp7,aime|jamendo,music8k,suno_v5.5,297,0.17508417
+S8,r1_lp7,aime|jamendo,sonics,chirp-v2-xxl-alpha,62,0.37096775
+S8,r1_lp7,aime|jamendo,sonics,chirp-v3,126,0.5555556
+S8,r1_lp7,aime|jamendo,sonics,chirp-v3.5,474,0.60548526
+S8,r1_lp7,aime|jamendo,sonics,udio-120s,457,0.20350109
+S8,r1_lp7,aime|jamendo,sonics,udio-30s,131,0.1908397
+S8,r0,sonics|fma,aime,AudioLDM 2 Large,103,0.9029126
+S8,r0,sonics|fma,aime,AudioLDM 2 Music,103,0.8446602
+S8,r0,sonics|fma,aime,MusicGen Large,106,0.10377359
+S8,r0,sonics|fma,aime,MusicGen Medium,98,0.1122449
+S8,r0,sonics|fma,aime,MusicGen Small,103,0.23300971
+S8,r0,sonics|fma,aime,Mustango,105,1.0
+S8,r0,sonics|fma,aime,Riffusion,109,0.07339449
+S8,r0,sonics|fma,aime,Stable Audio v1,110,0.1
+S8,r0,sonics|fma,aime,Stable Audio v2,104,0.27884614
+S8,r0,sonics|fma,aime,Suno v3,107,0.40186915
+S8,r0,sonics|fma,aime,Suno v3.5,103,0.5145631
+S8,r0,sonics|fma,aime,Udio,99,0.2020202
+S8,r0,sonics|fma,echoes,acestep,88,0.13636364
+S8,r0,sonics|fma,echoes,audioldm,152,0.9868421
+S8,r0,sonics|fma,echoes,brev,82,0.2682927
+S8,r0,sonics|fma,echoes,diffrhythm,161,0.19254659
+S8,r0,sonics|fma,echoes,elevenlabs,88,0.22727273
+S8,r0,sonics|fma,echoes,mubert,49,0.040816326
+S8,r0,sonics|fma,echoes,musicgen,149,0.013422819
+S8,r0,sonics|fma,echoes,producer,88,0.19318181
+S8,r0,sonics|fma,echoes,songgen,161,0.9875776
+S8,r0,sonics|fma,echoes,stableaudio,68,0.11764706
+S8,r0,sonics|fma,echoes,suno,78,0.2948718
+S8,r0,sonics|fma,echoes,udio,86,0.29069766
+S8,r0,sonics|fma,fakemusiccaps,MusicGen_medium,259,0.8918919
+S8,r0,sonics|fma,fakemusiccaps,audioldm2,247,0.9311741
+S8,r0,sonics|fma,fakemusiccaps,musicldm,250,0.916
+S8,r0,sonics|fma,fakemusiccaps,mustango,246,0.9918699
+S8,r0,sonics|fma,fakemusiccaps,stable_audio_open,248,0.94758064
+S8,r0,sonics|fma,music8k,acestep1.5,229,0.40611354
+S8,r0,sonics|fma,music8k,heartmula,217,0.8294931
+S8,r0,sonics|fma,music8k,minimax_2.6,56,0.5535714
+S8,r0,sonics|fma,music8k,mureka_v9,144,0.625
+S8,r0,sonics|fma,music8k,suno_v5,307,0.36807817
+S8,r0,sonics|fma,music8k,suno_v5.5,297,0.11111111
+S8,r0,sonics|jamendo,aime,AudioLDM 2 Large,103,0.89320385
+S8,r0,sonics|jamendo,aime,AudioLDM 2 Music,103,0.78640777
+S8,r0,sonics|jamendo,aime,MusicGen Large,106,0.10377359
+S8,r0,sonics|jamendo,aime,MusicGen Medium,98,0.040816326
+S8,r0,sonics|jamendo,aime,MusicGen Small,103,0.13592233
+S8,r0,sonics|jamendo,aime,Mustango,105,1.0
+S8,r0,sonics|jamendo,aime,Riffusion,109,0.036697246
+S8,r0,sonics|jamendo,aime,Stable Audio v1,110,0.07272727
+S8,r0,sonics|jamendo,aime,Stable Audio v2,104,0.1923077
+S8,r0,sonics|jamendo,aime,Suno v3,107,0.20560747
+S8,r0,sonics|jamendo,aime,Suno v3.5,103,0.3592233
+S8,r0,sonics|jamendo,aime,Udio,99,0.1919192
+S8,r0,sonics|jamendo,echoes,acestep,88,0.022727273
+S8,r0,sonics|jamendo,echoes,audioldm,152,0.9934211
+S8,r0,sonics|jamendo,echoes,brev,82,0.13414635
+S8,r0,sonics|jamendo,echoes,diffrhythm,161,0.11801242
+S8,r0,sonics|jamendo,echoes,elevenlabs,88,0.23863636
+S8,r0,sonics|jamendo,echoes,mubert,49,0.040816326
+S8,r0,sonics|jamendo,echoes,musicgen,149,0.0738255
+S8,r0,sonics|jamendo,echoes,producer,88,0.14772727
+S8,r0,sonics|jamendo,echoes,songgen,161,0.9875776
+S8,r0,sonics|jamendo,echoes,stableaudio,68,0.1764706
+S8,r0,sonics|jamendo,echoes,suno,78,0.1923077
+S8,r0,sonics|jamendo,echoes,udio,86,0.3488372
+S8,r0,sonics|jamendo,fakemusiccaps,MusicGen_medium,259,0.87258685
+S8,r0,sonics|jamendo,fakemusiccaps,audioldm2,247,0.94331986
+S8,r0,sonics|jamendo,fakemusiccaps,musicldm,250,0.904
+S8,r0,sonics|jamendo,fakemusiccaps,mustango,246,0.99593496
+S8,r0,sonics|jamendo,fakemusiccaps,stable_audio_open,248,0.94758064
+S8,r0,sonics|jamendo,music8k,acestep1.5,229,0.2139738
+S8,r0,sonics|jamendo,music8k,heartmula,217,0.77880186
+S8,r0,sonics|jamendo,music8k,minimax_2.6,56,0.51785713
+S8,r0,sonics|jamendo,music8k,mureka_v9,144,0.41666666
+S8,r0,sonics|jamendo,music8k,suno_v5,307,0.20846905
+S8,r0,sonics|jamendo,music8k,suno_v5.5,297,0.053872053
+S8,r0,fakemusiccaps|fma,aime,AudioLDM 2 Large,103,1.0
+S8,r0,fakemusiccaps|fma,aime,AudioLDM 2 Music,103,0.99029124
+S8,r0,fakemusiccaps|fma,aime,MusicGen Large,106,0.44339624
+S8,r0,fakemusiccaps|fma,aime,MusicGen Medium,98,0.36734694
+S8,r0,fakemusiccaps|fma,aime,MusicGen Small,103,0.44660193
+S8,r0,fakemusiccaps|fma,aime,Mustango,105,1.0
+S8,r0,fakemusiccaps|fma,aime,Riffusion,109,0.027522936
+S8,r0,fakemusiccaps|fma,aime,Stable Audio v1,110,0.5181818
+S8,r0,fakemusiccaps|fma,aime,Stable Audio v2,104,0.50961536
+S8,r0,fakemusiccaps|fma,aime,Suno v3,107,0.42056075
+S8,r0,fakemusiccaps|fma,aime,Suno v3.5,103,0.3106796
+S8,r0,fakemusiccaps|fma,aime,Udio,99,0.09090909
+S8,r0,fakemusiccaps|fma,echoes,acestep,88,0.57954544
+S8,r0,fakemusiccaps|fma,echoes,audioldm,152,0.9934211
+S8,r0,fakemusiccaps|fma,echoes,brev,82,0.0121951215
+S8,r0,fakemusiccaps|fma,echoes,diffrhythm,161,0.2173913
+S8,r0,fakemusiccaps|fma,echoes,elevenlabs,88,0.045454547
+S8,r0,fakemusiccaps|fma,echoes,mubert,49,0.10204082
+S8,r0,fakemusiccaps|fma,echoes,musicgen,149,0.1409396
+S8,r0,fakemusiccaps|fma,echoes,producer,88,0.09090909
+S8,r0,fakemusiccaps|fma,echoes,songgen,161,0.99378884
+S8,r0,fakemusiccaps|fma,echoes,stableaudio,68,0.073529415
+S8,r0,fakemusiccaps|fma,echoes,suno,78,0.0
+S8,r0,fakemusiccaps|fma,echoes,udio,86,0.1627907
+S8,r0,fakemusiccaps|fma,music8k,acestep1.5,229,0.030567685
+S8,r0,fakemusiccaps|fma,music8k,heartmula,217,0.0
+S8,r0,fakemusiccaps|fma,music8k,minimax_2.6,56,0.0
+S8,r0,fakemusiccaps|fma,music8k,mureka_v9,144,0.0069444445
+S8,r0,fakemusiccaps|fma,music8k,suno_v5,307,0.0065146578
+S8,r0,fakemusiccaps|fma,music8k,suno_v5.5,297,0.0033670033
+S8,r0,fakemusiccaps|fma,sonics,chirp-v2-xxl-alpha,62,1.0
+S8,r0,fakemusiccaps|fma,sonics,chirp-v3,126,0.97619045
+S8,r0,fakemusiccaps|fma,sonics,chirp-v3.5,474,0.9978903
+S8,r0,fakemusiccaps|fma,sonics,udio-120s,457,0.99562365
+S8,r0,fakemusiccaps|fma,sonics,udio-30s,131,0.99236643
+S8,r0,fakemusiccaps|jamendo,aime,AudioLDM 2 Large,103,1.0
+S8,r0,fakemusiccaps|jamendo,aime,AudioLDM 2 Music,103,0.9611651
+S8,r0,fakemusiccaps|jamendo,aime,MusicGen Large,106,0.3207547
+S8,r0,fakemusiccaps|jamendo,aime,MusicGen Medium,98,0.35714287
+S8,r0,fakemusiccaps|jamendo,aime,MusicGen Small,103,0.34951457
+S8,r0,fakemusiccaps|jamendo,aime,Mustango,105,1.0
+S8,r0,fakemusiccaps|jamendo,aime,Riffusion,109,0.036697246
+S8,r0,fakemusiccaps|jamendo,aime,Stable Audio v1,110,0.24545455
+S8,r0,fakemusiccaps|jamendo,aime,Stable Audio v2,104,0.28846154
+S8,r0,fakemusiccaps|jamendo,aime,Suno v3,107,0.056074765
+S8,r0,fakemusiccaps|jamendo,aime,Suno v3.5,103,0.097087376
+S8,r0,fakemusiccaps|jamendo,aime,Udio,99,0.07070707
+S8,r0,fakemusiccaps|jamendo,echoes,acestep,88,0.14772727
+S8,r0,fakemusiccaps|jamendo,echoes,audioldm,152,1.0
+S8,r0,fakemusiccaps|jamendo,echoes,brev,82,0.0121951215
+S8,r0,fakemusiccaps|jamendo,echoes,diffrhythm,161,0.16770187
+S8,r0,fakemusiccaps|jamendo,echoes,elevenlabs,88,0.03409091
+S8,r0,fakemusiccaps|jamendo,echoes,mubert,49,0.08163265
+S8,r0,fakemusiccaps|jamendo,echoes,musicgen,149,0.17449665
+S8,r0,fakemusiccaps|jamendo,echoes,producer,88,0.056818184
+S8,r0,fakemusiccaps|jamendo,echoes,songgen,161,1.0
+S8,r0,fakemusiccaps|jamendo,echoes,stableaudio,68,0.073529415
+S8,r0,fakemusiccaps|jamendo,echoes,suno,78,0.0
+S8,r0,fakemusiccaps|jamendo,echoes,udio,86,0.093023255
+S8,r0,fakemusiccaps|jamendo,music8k,acestep1.5,229,0.013100437
+S8,r0,fakemusiccaps|jamendo,music8k,heartmula,217,0.0
+S8,r0,fakemusiccaps|jamendo,music8k,minimax_2.6,56,0.0
+S8,r0,fakemusiccaps|jamendo,music8k,mureka_v9,144,0.0069444445
+S8,r0,fakemusiccaps|jamendo,music8k,suno_v5,307,0.0032573289
+S8,r0,fakemusiccaps|jamendo,music8k,suno_v5.5,297,0.0
+S8,r0,fakemusiccaps|jamendo,sonics,chirp-v2-xxl-alpha,62,1.0
+S8,r0,fakemusiccaps|jamendo,sonics,chirp-v3,126,0.99206346
+S8,r0,fakemusiccaps|jamendo,sonics,chirp-v3.5,474,0.9978903
+S8,r0,fakemusiccaps|jamendo,sonics,udio-120s,457,0.9978118
+S8,r0,fakemusiccaps|jamendo,sonics,udio-30s,131,0.9847328
+S8,r0,echoes|fma,aime,AudioLDM 2 Large,103,0.7184466
+S8,r0,echoes|fma,aime,AudioLDM 2 Music,103,0.75728154
+S8,r0,echoes|fma,aime,MusicGen Large,106,0.5943396
+S8,r0,echoes|fma,aime,MusicGen Medium,98,0.71428573
+S8,r0,echoes|fma,aime,MusicGen Small,103,0.6407767
+S8,r0,echoes|fma,aime,Mustango,105,0.73333335
+S8,r0,echoes|fma,aime,Riffusion,109,0.34862384
+S8,r0,echoes|fma,aime,Stable Audio v1,110,0.55454546
+S8,r0,echoes|fma,aime,Stable Audio v2,104,0.5
+S8,r0,echoes|fma,aime,Suno v3,107,0.7383177
+S8,r0,echoes|fma,aime,Suno v3.5,103,0.80582523
+S8,r0,echoes|fma,aime,Udio,99,0.44444445
+S8,r0,echoes|fma,fakemusiccaps,MusicGen_medium,259,0.8146718
+S8,r0,echoes|fma,fakemusiccaps,audioldm2,247,0.8016194
+S8,r0,echoes|fma,fakemusiccaps,musicldm,250,0.792
+S8,r0,echoes|fma,fakemusiccaps,mustango,246,0.8495935
+S8,r0,echoes|fma,fakemusiccaps,stable_audio_open,248,0.8104839
+S8,r0,echoes|fma,music8k,acestep1.5,229,0.88646287
+S8,r0,echoes|fma,music8k,heartmula,217,1.0
+S8,r0,echoes|fma,music8k,minimax_2.6,56,0.9464286
+S8,r0,echoes|fma,music8k,mureka_v9,144,0.9097222
+S8,r0,echoes|fma,music8k,suno_v5,307,0.9218241
+S8,r0,echoes|fma,music8k,suno_v5.5,297,0.98316497
+S8,r0,echoes|fma,sonics,chirp-v2-xxl-alpha,62,1.0
+S8,r0,echoes|fma,sonics,chirp-v3,126,1.0
+S8,r0,echoes|fma,sonics,chirp-v3.5,474,0.9978903
+S8,r0,echoes|fma,sonics,udio-120s,457,0.98249453
+S8,r0,echoes|fma,sonics,udio-30s,131,0.8244275
+S8,r0,echoes|jamendo,aime,AudioLDM 2 Large,103,0.7281553
+S8,r0,echoes|jamendo,aime,AudioLDM 2 Music,103,0.79611653
+S8,r0,echoes|jamendo,aime,MusicGen Large,106,0.6320755
+S8,r0,echoes|jamendo,aime,MusicGen Medium,98,0.67346936
+S8,r0,echoes|jamendo,aime,MusicGen Small,103,0.66019416
+S8,r0,echoes|jamendo,aime,Mustango,105,0.7714286
+S8,r0,echoes|jamendo,aime,Riffusion,109,0.19266056
+S8,r0,echoes|jamendo,aime,Stable Audio v1,110,0.37272727
+S8,r0,echoes|jamendo,aime,Stable Audio v2,104,0.30769232
+S8,r0,echoes|jamendo,aime,Suno v3,107,0.7009346
+S8,r0,echoes|jamendo,aime,Suno v3.5,103,0.63106793
+S8,r0,echoes|jamendo,aime,Udio,99,0.3131313
+S8,r0,echoes|jamendo,fakemusiccaps,MusicGen_medium,259,0.8146718
+S8,r0,echoes|jamendo,fakemusiccaps,audioldm2,247,0.7287449
+S8,r0,echoes|jamendo,fakemusiccaps,musicldm,250,0.764
+S8,r0,echoes|jamendo,fakemusiccaps,mustango,246,0.8821138
+S8,r0,echoes|jamendo,fakemusiccaps,stable_audio_open,248,0.7741935
+S8,r0,echoes|jamendo,music8k,acestep1.5,229,0.9257642
+S8,r0,echoes|jamendo,music8k,heartmula,217,0.9769585
+S8,r0,echoes|jamendo,music8k,minimax_2.6,56,0.875
+S8,r0,echoes|jamendo,music8k,mureka_v9,144,0.6111111
+S8,r0,echoes|jamendo,music8k,suno_v5,307,0.79153097
+S8,r0,echoes|jamendo,music8k,suno_v5.5,297,0.8552188
+S8,r0,echoes|jamendo,sonics,chirp-v2-xxl-alpha,62,0.983871
+S8,r0,echoes|jamendo,sonics,chirp-v3,126,0.99206346
+S8,r0,echoes|jamendo,sonics,chirp-v3.5,474,1.0
+S8,r0,echoes|jamendo,sonics,udio-120s,457,0.9693654
+S8,r0,echoes|jamendo,sonics,udio-30s,131,0.64122134
+S8,r0,aime|fma,echoes,acestep,88,0.97727275
+S8,r0,aime|fma,echoes,audioldm,152,0.9605263
+S8,r0,aime|fma,echoes,brev,82,0.1097561
+S8,r0,aime|fma,echoes,diffrhythm,161,0.89440995
+S8,r0,aime|fma,echoes,elevenlabs,88,0.20454545
+S8,r0,aime|fma,echoes,mubert,49,0.26530612
+S8,r0,aime|fma,echoes,musicgen,149,0.61744964
+S8,r0,aime|fma,echoes,producer,88,0.6136364
+S8,r0,aime|fma,echoes,songgen,161,0.9068323
+S8,r0,aime|fma,echoes,stableaudio,68,0.27941176
+S8,r0,aime|fma,echoes,suno,78,0.12820514
+S8,r0,aime|fma,echoes,udio,86,0.43023255
+S8,r0,aime|fma,fakemusiccaps,MusicGen_medium,259,0.96138996
+S8,r0,aime|fma,fakemusiccaps,audioldm2,247,0.98380566
+S8,r0,aime|fma,fakemusiccaps,musicldm,250,0.956
+S8,r0,aime|fma,fakemusiccaps,mustango,246,0.9390244
+S8,r0,aime|fma,fakemusiccaps,stable_audio_open,248,0.9153226
+S8,r0,aime|fma,music8k,acestep1.5,229,0.41048035
+S8,r0,aime|fma,music8k,heartmula,217,0.640553
+S8,r0,aime|fma,music8k,minimax_2.6,56,0.71428573
+S8,r0,aime|fma,music8k,mureka_v9,144,0.5347222
+S8,r0,aime|fma,music8k,suno_v5,307,0.36807817
+S8,r0,aime|fma,music8k,suno_v5.5,297,0.7912458
+S8,r0,aime|fma,sonics,chirp-v2-xxl-alpha,62,0.983871
+S8,r0,aime|fma,sonics,chirp-v3,126,0.9444444
+S8,r0,aime|fma,sonics,chirp-v3.5,474,0.9957806
+S8,r0,aime|fma,sonics,udio-120s,457,0.9452954
+S8,r0,aime|fma,sonics,udio-30s,131,0.8854962
+S8,r0,aime|jamendo,echoes,acestep,88,0.89772725
+S8,r0,aime|jamendo,echoes,audioldm,152,0.9605263
+S8,r0,aime|jamendo,echoes,brev,82,0.09756097
+S8,r0,aime|jamendo,echoes,diffrhythm,161,0.73913044
+S8,r0,aime|jamendo,echoes,elevenlabs,88,0.1590909
+S8,r0,aime|jamendo,echoes,mubert,49,0.10204082
+S8,r0,aime|jamendo,echoes,musicgen,149,0.76510066
+S8,r0,aime|jamendo,echoes,producer,88,0.36363637
+S8,r0,aime|jamendo,echoes,songgen,161,0.9006211
+S8,r0,aime|jamendo,echoes,stableaudio,68,0.25
+S8,r0,aime|jamendo,echoes,suno,78,0.03846154
+S8,r0,aime|jamendo,echoes,udio,86,0.37209302
+S8,r0,aime|jamendo,fakemusiccaps,MusicGen_medium,259,0.9227799
+S8,r0,aime|jamendo,fakemusiccaps,audioldm2,247,0.91902834
+S8,r0,aime|jamendo,fakemusiccaps,musicldm,250,0.896
+S8,r0,aime|jamendo,fakemusiccaps,mustango,246,0.95528454
+S8,r0,aime|jamendo,fakemusiccaps,stable_audio_open,248,0.8991935
+S8,r0,aime|jamendo,music8k,acestep1.5,229,0.26637554
+S8,r0,aime|jamendo,music8k,heartmula,217,0.39170507
+S8,r0,aime|jamendo,music8k,minimax_2.6,56,0.25
+S8,r0,aime|jamendo,music8k,mureka_v9,144,0.07638889
+S8,r0,aime|jamendo,music8k,suno_v5,307,0.08143322
+S8,r0,aime|jamendo,music8k,suno_v5.5,297,0.18181819
+S8,r0,aime|jamendo,sonics,chirp-v2-xxl-alpha,62,0.9516129
+S8,r0,aime|jamendo,sonics,chirp-v3,126,0.9126984
+S8,r0,aime|jamendo,sonics,chirp-v3.5,474,0.9978903
+S8,r0,aime|jamendo,sonics,udio-120s,457,0.8621444
+S8,r0,aime|jamendo,sonics,udio-30s,131,0.6946565
+S9,r1_lp7,sonics|fma,aime,AudioLDM 2 Large,103,0.116504855
+S9,r1_lp7,sonics|fma,aime,AudioLDM 2 Music,103,0.048543688
+S9,r1_lp7,sonics|fma,aime,MusicGen Large,106,0.03773585
+S9,r1_lp7,sonics|fma,aime,MusicGen Medium,98,0.1122449
+S9,r1_lp7,sonics|fma,aime,MusicGen Small,103,0.019417476
+S9,r1_lp7,sonics|fma,aime,Mustango,105,0.04761905
+S9,r1_lp7,sonics|fma,aime,Riffusion,109,0.0091743115
+S9,r1_lp7,sonics|fma,aime,Stable Audio v1,110,0.06363636
+S9,r1_lp7,sonics|fma,aime,Stable Audio v2,104,0.03846154
+S9,r1_lp7,sonics|fma,aime,Suno v3,107,0.18691589
+S9,r1_lp7,sonics|fma,aime,Suno v3.5,103,0.23300971
+S9,r1_lp7,sonics|fma,aime,Udio,99,0.09090909
+S9,r1_lp7,sonics|fma,echoes,acestep,88,0.056818184
+S9,r1_lp7,sonics|fma,echoes,audioldm,152,0.0065789474
+S9,r1_lp7,sonics|fma,echoes,brev,82,0.085365854
+S9,r1_lp7,sonics|fma,echoes,diffrhythm,161,0.10559006
+S9,r1_lp7,sonics|fma,echoes,elevenlabs,88,0.06818182
+S9,r1_lp7,sonics|fma,echoes,mubert,49,0.020408163
+S9,r1_lp7,sonics|fma,echoes,musicgen,149,0.033557046
+S9,r1_lp7,sonics|fma,echoes,producer,88,0.09090909
+S9,r1_lp7,sonics|fma,echoes,songgen,161,0.124223605
+S9,r1_lp7,sonics|fma,echoes,stableaudio,68,0.029411765
+S9,r1_lp7,sonics|fma,echoes,suno,78,0.012820513
+S9,r1_lp7,sonics|fma,echoes,udio,86,0.13953489
+S9,r1_lp7,sonics|fma,fakemusiccaps,MusicGen_medium,259,0.0038610038
+S9,r1_lp7,sonics|fma,fakemusiccaps,audioldm2,247,0.060728744
+S9,r1_lp7,sonics|fma,fakemusiccaps,musicldm,250,0.036
+S9,r1_lp7,sonics|fma,fakemusiccaps,mustango,246,0.040650405
+S9,r1_lp7,sonics|fma,fakemusiccaps,stable_audio_open,248,0.05645161
+S9,r1_lp7,sonics|fma,music8k,acestep1.5,229,0.030567685
+S9,r1_lp7,sonics|fma,music8k,heartmula,217,0.11981567
+S9,r1_lp7,sonics|fma,music8k,minimax_2.6,56,0.08928572
+S9,r1_lp7,sonics|fma,music8k,mureka_v9,144,0.11805555
+S9,r1_lp7,sonics|fma,music8k,suno_v5,307,0.110749185
+S9,r1_lp7,sonics|fma,music8k,suno_v5.5,297,0.22895622
+S9,r1_lp7,sonics|jamendo,aime,AudioLDM 2 Large,103,0.1262136
+S9,r1_lp7,sonics|jamendo,aime,AudioLDM 2 Music,103,0.058252428
+S9,r1_lp7,sonics|jamendo,aime,MusicGen Large,106,0.08490566
+S9,r1_lp7,sonics|jamendo,aime,MusicGen Medium,98,0.15306123
+S9,r1_lp7,sonics|jamendo,aime,MusicGen Small,103,0.0776699
+S9,r1_lp7,sonics|jamendo,aime,Mustango,105,0.0952381
+S9,r1_lp7,sonics|jamendo,aime,Riffusion,109,0.0091743115
+S9,r1_lp7,sonics|jamendo,aime,Stable Audio v1,110,0.054545455
+S9,r1_lp7,sonics|jamendo,aime,Stable Audio v2,104,0.048076924
+S9,r1_lp7,sonics|jamendo,aime,Suno v3,107,0.23364486
+S9,r1_lp7,sonics|jamendo,aime,Suno v3.5,103,0.2815534
+S9,r1_lp7,sonics|jamendo,aime,Udio,99,0.121212125
+S9,r1_lp7,sonics|jamendo,echoes,acestep,88,0.06818182
+S9,r1_lp7,sonics|jamendo,echoes,audioldm,152,0.0065789474
+S9,r1_lp7,sonics|jamendo,echoes,brev,82,0.09756097
+S9,r1_lp7,sonics|jamendo,echoes,diffrhythm,161,0.124223605
+S9,r1_lp7,sonics|jamendo,echoes,elevenlabs,88,0.13636364
+S9,r1_lp7,sonics|jamendo,echoes,mubert,49,0.020408163
+S9,r1_lp7,sonics|jamendo,echoes,musicgen,149,0.06711409
+S9,r1_lp7,sonics|jamendo,echoes,producer,88,0.11363637
+S9,r1_lp7,sonics|jamendo,echoes,songgen,161,0.16770187
+S9,r1_lp7,sonics|jamendo,echoes,stableaudio,68,0.04411765
+S9,r1_lp7,sonics|jamendo,echoes,suno,78,0.025641026
+S9,r1_lp7,sonics|jamendo,echoes,udio,86,0.20930232
+S9,r1_lp7,sonics|jamendo,fakemusiccaps,MusicGen_medium,259,0.019305019
+S9,r1_lp7,sonics|jamendo,fakemusiccaps,audioldm2,247,0.072874494
+S9,r1_lp7,sonics|jamendo,fakemusiccaps,musicldm,250,0.044
+S9,r1_lp7,sonics|jamendo,fakemusiccaps,mustango,246,0.08130081
+S9,r1_lp7,sonics|jamendo,fakemusiccaps,stable_audio_open,248,0.12903225
+S9,r1_lp7,sonics|jamendo,music8k,acestep1.5,229,0.030567685
+S9,r1_lp7,sonics|jamendo,music8k,heartmula,217,0.16589862
+S9,r1_lp7,sonics|jamendo,music8k,minimax_2.6,56,0.10714286
+S9,r1_lp7,sonics|jamendo,music8k,mureka_v9,144,0.14583333
+S9,r1_lp7,sonics|jamendo,music8k,suno_v5,307,0.11400651
+S9,r1_lp7,sonics|jamendo,music8k,suno_v5.5,297,0.22558923
+S9,r1_lp7,fakemusiccaps|fma,aime,AudioLDM 2 Large,103,0.13592233
+S9,r1_lp7,fakemusiccaps|fma,aime,AudioLDM 2 Music,103,0.3106796
+S9,r1_lp7,fakemusiccaps|fma,aime,MusicGen Large,106,0.17924528
+S9,r1_lp7,fakemusiccaps|fma,aime,MusicGen Medium,98,0.21428572
+S9,r1_lp7,fakemusiccaps|fma,aime,MusicGen Small,103,0.2815534
+S9,r1_lp7,fakemusiccaps|fma,aime,Mustango,105,0.06666667
+S9,r1_lp7,fakemusiccaps|fma,aime,Riffusion,109,0.17431192
+S9,r1_lp7,fakemusiccaps|fma,aime,Stable Audio v1,110,0.11818182
+S9,r1_lp7,fakemusiccaps|fma,aime,Stable Audio v2,104,0.16346154
+S9,r1_lp7,fakemusiccaps|fma,aime,Suno v3,107,0.10280374
+S9,r1_lp7,fakemusiccaps|fma,aime,Suno v3.5,103,0.067961164
+S9,r1_lp7,fakemusiccaps|fma,aime,Udio,99,0.030303031
+S9,r1_lp7,fakemusiccaps|fma,echoes,acestep,88,0.125
+S9,r1_lp7,fakemusiccaps|fma,echoes,audioldm,152,0.1513158
+S9,r1_lp7,fakemusiccaps|fma,echoes,brev,82,0.036585364
+S9,r1_lp7,fakemusiccaps|fma,echoes,diffrhythm,161,0.07453416
+S9,r1_lp7,fakemusiccaps|fma,echoes,elevenlabs,88,0.056818184
+S9,r1_lp7,fakemusiccaps|fma,echoes,mubert,49,0.10204082
+S9,r1_lp7,fakemusiccaps|fma,echoes,musicgen,149,0.295302
+S9,r1_lp7,fakemusiccaps|fma,echoes,producer,88,0.07954545
+S9,r1_lp7,fakemusiccaps|fma,echoes,songgen,161,0.06832298
+S9,r1_lp7,fakemusiccaps|fma,echoes,stableaudio,68,0.029411765
+S9,r1_lp7,fakemusiccaps|fma,echoes,suno,78,0.03846154
+S9,r1_lp7,fakemusiccaps|fma,echoes,udio,86,0.10465116
+S9,r1_lp7,fakemusiccaps|fma,music8k,acestep1.5,229,0.052401748
+S9,r1_lp7,fakemusiccaps|fma,music8k,heartmula,217,0.032258064
+S9,r1_lp7,fakemusiccaps|fma,music8k,minimax_2.6,56,0.05357143
+S9,r1_lp7,fakemusiccaps|fma,music8k,mureka_v9,144,0.020833334
+S9,r1_lp7,fakemusiccaps|fma,music8k,suno_v5,307,0.009771987
+S9,r1_lp7,fakemusiccaps|fma,music8k,suno_v5.5,297,0.057239056
+S9,r1_lp7,fakemusiccaps|fma,sonics,chirp-v2-xxl-alpha,62,0.032258064
+S9,r1_lp7,fakemusiccaps|fma,sonics,chirp-v3,126,0.015873017
+S9,r1_lp7,fakemusiccaps|fma,sonics,chirp-v3.5,474,0.010548524
+S9,r1_lp7,fakemusiccaps|fma,sonics,udio-120s,457,0.030634573
+S9,r1_lp7,fakemusiccaps|fma,sonics,udio-30s,131,0.030534351
+S9,r1_lp7,fakemusiccaps|jamendo,aime,AudioLDM 2 Large,103,0.17475729
+S9,r1_lp7,fakemusiccaps|jamendo,aime,AudioLDM 2 Music,103,0.32038835
+S9,r1_lp7,fakemusiccaps|jamendo,aime,MusicGen Large,106,0.3207547
+S9,r1_lp7,fakemusiccaps|jamendo,aime,MusicGen Medium,98,0.42857143
+S9,r1_lp7,fakemusiccaps|jamendo,aime,MusicGen Small,103,0.42718446
+S9,r1_lp7,fakemusiccaps|jamendo,aime,Mustango,105,0.104761906
+S9,r1_lp7,fakemusiccaps|jamendo,aime,Riffusion,109,0.14678898
+S9,r1_lp7,fakemusiccaps|jamendo,aime,Stable Audio v1,110,0.08181818
+S9,r1_lp7,fakemusiccaps|jamendo,aime,Stable Audio v2,104,0.1826923
+S9,r1_lp7,fakemusiccaps|jamendo,aime,Suno v3,107,0.13084112
+S9,r1_lp7,fakemusiccaps|jamendo,aime,Suno v3.5,103,0.08737864
+S9,r1_lp7,fakemusiccaps|jamendo,aime,Udio,99,0.04040404
+S9,r1_lp7,fakemusiccaps|jamendo,echoes,acestep,88,0.125
+S9,r1_lp7,fakemusiccaps|jamendo,echoes,audioldm,152,0.25657895
+S9,r1_lp7,fakemusiccaps|jamendo,echoes,brev,82,0.06097561
+S9,r1_lp7,fakemusiccaps|jamendo,echoes,diffrhythm,161,0.13664596
+S9,r1_lp7,fakemusiccaps|jamendo,echoes,elevenlabs,88,0.11363637
+S9,r1_lp7,fakemusiccaps|jamendo,echoes,mubert,49,0.12244898
+S9,r1_lp7,fakemusiccaps|jamendo,echoes,musicgen,149,0.6308725
+S9,r1_lp7,fakemusiccaps|jamendo,echoes,producer,88,0.13636364
+S9,r1_lp7,fakemusiccaps|jamendo,echoes,songgen,161,0.25465837
+S9,r1_lp7,fakemusiccaps|jamendo,echoes,stableaudio,68,0.14705883
+S9,r1_lp7,fakemusiccaps|jamendo,echoes,suno,78,0.012820513
+S9,r1_lp7,fakemusiccaps|jamendo,echoes,udio,86,0.22093023
+S9,r1_lp7,fakemusiccaps|jamendo,music8k,acestep1.5,229,0.09170306
+S9,r1_lp7,fakemusiccaps|jamendo,music8k,heartmula,217,0.06451613
+S9,r1_lp7,fakemusiccaps|jamendo,music8k,minimax_2.6,56,0.14285715
+S9,r1_lp7,fakemusiccaps|jamendo,music8k,mureka_v9,144,0.07638889
+S9,r1_lp7,fakemusiccaps|jamendo,music8k,suno_v5,307,0.019543974
+S9,r1_lp7,fakemusiccaps|jamendo,music8k,suno_v5.5,297,0.11784512
+S9,r1_lp7,fakemusiccaps|jamendo,sonics,chirp-v2-xxl-alpha,62,0.016129032
+S9,r1_lp7,fakemusiccaps|jamendo,sonics,chirp-v3,126,0.04761905
+S9,r1_lp7,fakemusiccaps|jamendo,sonics,chirp-v3.5,474,0.03797468
+S9,r1_lp7,fakemusiccaps|jamendo,sonics,udio-120s,457,0.111597374
+S9,r1_lp7,fakemusiccaps|jamendo,sonics,udio-30s,131,0.099236645
+S9,r1_lp7,echoes|fma,aime,AudioLDM 2 Large,103,0.067961164
+S9,r1_lp7,echoes|fma,aime,AudioLDM 2 Music,103,0.21359223
+S9,r1_lp7,echoes|fma,aime,MusicGen Large,106,0.16037735
+S9,r1_lp7,echoes|fma,aime,MusicGen Medium,98,0.15306123
+S9,r1_lp7,echoes|fma,aime,MusicGen Small,103,0.1553398
+S9,r1_lp7,echoes|fma,aime,Mustango,105,0.00952381
+S9,r1_lp7,echoes|fma,aime,Riffusion,109,0.110091746
+S9,r1_lp7,echoes|fma,aime,Stable Audio v1,110,0.045454547
+S9,r1_lp7,echoes|fma,aime,Stable Audio v2,104,0.067307696
+S9,r1_lp7,echoes|fma,aime,Suno v3,107,0.1495327
+S9,r1_lp7,echoes|fma,aime,Suno v3.5,103,0.116504855
+S9,r1_lp7,echoes|fma,aime,Udio,99,0.02020202
+S9,r1_lp7,echoes|fma,fakemusiccaps,MusicGen_medium,259,0.08880309
+S9,r1_lp7,echoes|fma,fakemusiccaps,audioldm2,247,0.06882591
+S9,r1_lp7,echoes|fma,fakemusiccaps,musicldm,250,0.064
+S9,r1_lp7,echoes|fma,fakemusiccaps,mustango,246,0.05284553
+S9,r1_lp7,echoes|fma,fakemusiccaps,stable_audio_open,248,0.09677419
+S9,r1_lp7,echoes|fma,music8k,acestep1.5,229,0.02183406
+S9,r1_lp7,echoes|fma,music8k,heartmula,217,0.050691243
+S9,r1_lp7,echoes|fma,music8k,minimax_2.6,56,0.05357143
+S9,r1_lp7,echoes|fma,music8k,mureka_v9,144,0.013888889
+S9,r1_lp7,echoes|fma,music8k,suno_v5,307,0.058631923
+S9,r1_lp7,echoes|fma,music8k,suno_v5.5,297,0.18518518
+S9,r1_lp7,echoes|fma,sonics,chirp-v2-xxl-alpha,62,0.06451613
+S9,r1_lp7,echoes|fma,sonics,chirp-v3,126,0.06349207
+S9,r1_lp7,echoes|fma,sonics,chirp-v3.5,474,0.033755273
+S9,r1_lp7,echoes|fma,sonics,udio-120s,457,0.05032823
+S9,r1_lp7,echoes|fma,sonics,udio-30s,131,0.0
+S9,r1_lp7,echoes|jamendo,aime,AudioLDM 2 Large,103,0.116504855
+S9,r1_lp7,echoes|jamendo,aime,AudioLDM 2 Music,103,0.21359223
+S9,r1_lp7,echoes|jamendo,aime,MusicGen Large,106,0.23584905
+S9,r1_lp7,echoes|jamendo,aime,MusicGen Medium,98,0.26530612
+S9,r1_lp7,echoes|jamendo,aime,MusicGen Small,103,0.24271844
+S9,r1_lp7,echoes|jamendo,aime,Mustango,105,0.01904762
+S9,r1_lp7,echoes|jamendo,aime,Riffusion,109,0.08256881
+S9,r1_lp7,echoes|jamendo,aime,Stable Audio v1,110,0.018181818
+S9,r1_lp7,echoes|jamendo,aime,Stable Audio v2,104,0.09615385
+S9,r1_lp7,echoes|jamendo,aime,Suno v3,107,0.11214953
+S9,r1_lp7,echoes|jamendo,aime,Suno v3.5,103,0.116504855
+S9,r1_lp7,echoes|jamendo,aime,Udio,99,0.04040404
+S9,r1_lp7,echoes|jamendo,fakemusiccaps,MusicGen_medium,259,0.2046332
+S9,r1_lp7,echoes|jamendo,fakemusiccaps,audioldm2,247,0.14979757
+S9,r1_lp7,echoes|jamendo,fakemusiccaps,musicldm,250,0.096
+S9,r1_lp7,echoes|jamendo,fakemusiccaps,mustango,246,0.08943089
+S9,r1_lp7,echoes|jamendo,fakemusiccaps,stable_audio_open,248,0.31451613
+S9,r1_lp7,echoes|jamendo,music8k,acestep1.5,229,0.0349345
+S9,r1_lp7,echoes|jamendo,music8k,heartmula,217,0.08755761
+S9,r1_lp7,echoes|jamendo,music8k,minimax_2.6,56,0.08928572
+S9,r1_lp7,echoes|jamendo,music8k,mureka_v9,144,0.055555556
+S9,r1_lp7,echoes|jamendo,music8k,suno_v5,307,0.07491857
+S9,r1_lp7,echoes|jamendo,music8k,suno_v5.5,297,0.14141414
+S9,r1_lp7,echoes|jamendo,sonics,chirp-v2-xxl-alpha,62,0.09677419
+S9,r1_lp7,echoes|jamendo,sonics,chirp-v3,126,0.06349207
+S9,r1_lp7,echoes|jamendo,sonics,chirp-v3.5,474,0.073839664
+S9,r1_lp7,echoes|jamendo,sonics,udio-120s,457,0.14660831
+S9,r1_lp7,echoes|jamendo,sonics,udio-30s,131,0.053435113
+S9,r1_lp7,aime|fma,echoes,acestep,88,0.125
+S9,r1_lp7,aime|fma,echoes,audioldm,152,0.14473684
+S9,r1_lp7,aime|fma,echoes,brev,82,0.0
+S9,r1_lp7,aime|fma,echoes,diffrhythm,161,0.06832298
+S9,r1_lp7,aime|fma,echoes,elevenlabs,88,0.056818184
+S9,r1_lp7,aime|fma,echoes,mubert,49,0.040816326
+S9,r1_lp7,aime|fma,echoes,musicgen,149,0.093959734
+S9,r1_lp7,aime|fma,echoes,producer,88,0.06818182
+S9,r1_lp7,aime|fma,echoes,songgen,161,0.08074534
+S9,r1_lp7,aime|fma,echoes,stableaudio,68,0.0882353
+S9,r1_lp7,aime|fma,echoes,suno,78,0.0
+S9,r1_lp7,aime|fma,echoes,udio,86,0.046511628
+S9,r1_lp7,aime|fma,fakemusiccaps,MusicGen_medium,259,0.15057915
+S9,r1_lp7,aime|fma,fakemusiccaps,audioldm2,247,0.11336032
+S9,r1_lp7,aime|fma,fakemusiccaps,musicldm,250,0.06
+S9,r1_lp7,aime|fma,fakemusiccaps,mustango,246,0.032520324
+S9,r1_lp7,aime|fma,fakemusiccaps,stable_audio_open,248,0.13709678
+S9,r1_lp7,aime|fma,music8k,acestep1.5,229,0.02183406
+S9,r1_lp7,aime|fma,music8k,heartmula,217,0.013824885
+S9,r1_lp7,aime|fma,music8k,minimax_2.6,56,0.035714287
+S9,r1_lp7,aime|fma,music8k,mureka_v9,144,0.0069444445
+S9,r1_lp7,aime|fma,music8k,suno_v5,307,0.019543974
+S9,r1_lp7,aime|fma,music8k,suno_v5.5,297,0.04040404
+S9,r1_lp7,aime|fma,sonics,chirp-v2-xxl-alpha,62,0.032258064
+S9,r1_lp7,aime|fma,sonics,chirp-v3,126,0.015873017
+S9,r1_lp7,aime|fma,sonics,chirp-v3.5,474,0.012658228
+S9,r1_lp7,aime|fma,sonics,udio-120s,457,0.0065645515
+S9,r1_lp7,aime|fma,sonics,udio-30s,131,0.053435113
+S9,r1_lp7,aime|jamendo,echoes,acestep,88,0.11363637
+S9,r1_lp7,aime|jamendo,echoes,audioldm,152,0.1513158
+S9,r1_lp7,aime|jamendo,echoes,brev,82,0.036585364
+S9,r1_lp7,aime|jamendo,echoes,diffrhythm,161,0.0931677
+S9,r1_lp7,aime|jamendo,echoes,elevenlabs,88,0.056818184
+S9,r1_lp7,aime|jamendo,echoes,mubert,49,0.14285715
+S9,r1_lp7,aime|jamendo,echoes,musicgen,149,0.37583894
+S9,r1_lp7,aime|jamendo,echoes,producer,88,0.125
+S9,r1_lp7,aime|jamendo,echoes,songgen,161,0.23602484
+S9,r1_lp7,aime|jamendo,echoes,stableaudio,68,0.029411765
+S9,r1_lp7,aime|jamendo,echoes,suno,78,0.0
+S9,r1_lp7,aime|jamendo,echoes,udio,86,0.1627907
+S9,r1_lp7,aime|jamendo,fakemusiccaps,MusicGen_medium,259,0.34362933
+S9,r1_lp7,aime|jamendo,fakemusiccaps,audioldm2,247,0.1659919
+S9,r1_lp7,aime|jamendo,fakemusiccaps,musicldm,250,0.16
+S9,r1_lp7,aime|jamendo,fakemusiccaps,mustango,246,0.1097561
+S9,r1_lp7,aime|jamendo,fakemusiccaps,stable_audio_open,248,0.37903225
+S9,r1_lp7,aime|jamendo,music8k,acestep1.5,229,0.082969435
+S9,r1_lp7,aime|jamendo,music8k,heartmula,217,0.02764977
+S9,r1_lp7,aime|jamendo,music8k,minimax_2.6,56,0.035714287
+S9,r1_lp7,aime|jamendo,music8k,mureka_v9,144,0.0069444445
+S9,r1_lp7,aime|jamendo,music8k,suno_v5,307,0.009771987
+S9,r1_lp7,aime|jamendo,music8k,suno_v5.5,297,0.06734007
+S9,r1_lp7,aime|jamendo,sonics,chirp-v2-xxl-alpha,62,0.06451613
+S9,r1_lp7,aime|jamendo,sonics,chirp-v3,126,0.04761905
+S9,r1_lp7,aime|jamendo,sonics,chirp-v3.5,474,0.02742616
+S9,r1_lp7,aime|jamendo,sonics,udio-120s,457,0.013129103
+S9,r1_lp7,aime|jamendo,sonics,udio-30s,131,0.129771
+S9,r0,sonics|fma,aime,AudioLDM 2 Large,103,0.7281553
+S9,r0,sonics|fma,aime,AudioLDM 2 Music,103,0.60194176
+S9,r0,sonics|fma,aime,MusicGen Large,106,0.0754717
+S9,r0,sonics|fma,aime,MusicGen Medium,98,0.10204082
+S9,r0,sonics|fma,aime,MusicGen Small,103,0.067961164
+S9,r0,sonics|fma,aime,Mustango,105,0.84761906
+S9,r0,sonics|fma,aime,Riffusion,109,0.0
+S9,r0,sonics|fma,aime,Stable Audio v1,110,0.054545455
+S9,r0,sonics|fma,aime,Stable Audio v2,104,0.0
+S9,r0,sonics|fma,aime,Suno v3,107,0.10280374
+S9,r0,sonics|fma,aime,Suno v3.5,103,0.058252428
+S9,r0,sonics|fma,aime,Udio,99,0.04040404
+S9,r0,sonics|fma,echoes,acestep,88,0.18181819
+S9,r0,sonics|fma,echoes,audioldm,152,0.81578946
+S9,r0,sonics|fma,echoes,brev,82,0.036585364
+S9,r0,sonics|fma,echoes,diffrhythm,161,0.06832298
+S9,r0,sonics|fma,echoes,elevenlabs,88,0.045454547
+S9,r0,sonics|fma,echoes,mubert,49,0.020408163
+S9,r0,sonics|fma,echoes,musicgen,149,0.16107382
+S9,r0,sonics|fma,echoes,producer,88,0.022727273
+S9,r0,sonics|fma,echoes,songgen,161,0.7826087
+S9,r0,sonics|fma,echoes,stableaudio,68,0.073529415
+S9,r0,sonics|fma,echoes,suno,78,0.025641026
+S9,r0,sonics|fma,echoes,udio,86,0.034883723
+S9,r0,sonics|fma,fakemusiccaps,MusicGen_medium,259,0.65637064
+S9,r0,sonics|fma,fakemusiccaps,audioldm2,247,0.7125506
+S9,r0,sonics|fma,fakemusiccaps,musicldm,250,0.812
+S9,r0,sonics|fma,fakemusiccaps,mustango,246,0.75609756
+S9,r0,sonics|fma,fakemusiccaps,stable_audio_open,248,0.50403225
+S9,r0,sonics|fma,music8k,acestep1.5,229,0.0043668123
+S9,r0,sonics|fma,music8k,heartmula,217,0.013824885
+S9,r0,sonics|fma,music8k,minimax_2.6,56,0.0
+S9,r0,sonics|fma,music8k,mureka_v9,144,0.0
+S9,r0,sonics|fma,music8k,suno_v5,307,0.009771987
+S9,r0,sonics|fma,music8k,suno_v5.5,297,0.0
+S9,r0,sonics|jamendo,aime,AudioLDM 2 Large,103,0.7669903
+S9,r0,sonics|jamendo,aime,AudioLDM 2 Music,103,0.74757284
+S9,r0,sonics|jamendo,aime,MusicGen Large,106,0.11320755
+S9,r0,sonics|jamendo,aime,MusicGen Medium,98,0.18367347
+S9,r0,sonics|jamendo,aime,MusicGen Small,103,0.14563107
+S9,r0,sonics|jamendo,aime,Mustango,105,0.9142857
+S9,r0,sonics|jamendo,aime,Riffusion,109,0.027522936
+S9,r0,sonics|jamendo,aime,Stable Audio v1,110,0.07272727
+S9,r0,sonics|jamendo,aime,Stable Audio v2,104,0.009615385
+S9,r0,sonics|jamendo,aime,Suno v3,107,0.13084112
+S9,r0,sonics|jamendo,aime,Suno v3.5,103,0.18446602
+S9,r0,sonics|jamendo,aime,Udio,99,0.13131313
+S9,r0,sonics|jamendo,echoes,acestep,88,0.2159091
+S9,r0,sonics|jamendo,echoes,audioldm,152,0.8684211
+S9,r0,sonics|jamendo,echoes,brev,82,0.048780486
+S9,r0,sonics|jamendo,echoes,diffrhythm,161,0.13664596
+S9,r0,sonics|jamendo,echoes,elevenlabs,88,0.09090909
+S9,r0,sonics|jamendo,echoes,mubert,49,0.020408163
+S9,r0,sonics|jamendo,echoes,musicgen,149,0.24832214
+S9,r0,sonics|jamendo,echoes,producer,88,0.10227273
+S9,r0,sonics|jamendo,echoes,songgen,161,0.8198758
+S9,r0,sonics|jamendo,echoes,stableaudio,68,0.0882353
+S9,r0,sonics|jamendo,echoes,suno,78,0.051282052
+S9,r0,sonics|jamendo,echoes,udio,86,0.058139537
+S9,r0,sonics|jamendo,fakemusiccaps,MusicGen_medium,259,0.74131274
+S9,r0,sonics|jamendo,fakemusiccaps,audioldm2,247,0.805668
+S9,r0,sonics|jamendo,fakemusiccaps,musicldm,250,0.892
+S9,r0,sonics|jamendo,fakemusiccaps,mustango,246,0.82520324
+S9,r0,sonics|jamendo,fakemusiccaps,stable_audio_open,248,0.74596775
+S9,r0,sonics|jamendo,music8k,acestep1.5,229,0.013100437
+S9,r0,sonics|jamendo,music8k,heartmula,217,0.023041476
+S9,r0,sonics|jamendo,music8k,minimax_2.6,56,0.035714287
+S9,r0,sonics|jamendo,music8k,mureka_v9,144,0.020833334
+S9,r0,sonics|jamendo,music8k,suno_v5,307,0.019543974
+S9,r0,sonics|jamendo,music8k,suno_v5.5,297,0.0
+S9,r0,fakemusiccaps|fma,aime,AudioLDM 2 Large,103,0.94174755
+S9,r0,fakemusiccaps|fma,aime,AudioLDM 2 Music,103,0.80582523
+S9,r0,fakemusiccaps|fma,aime,MusicGen Large,106,0.10377359
+S9,r0,fakemusiccaps|fma,aime,MusicGen Medium,98,0.08163265
+S9,r0,fakemusiccaps|fma,aime,MusicGen Small,103,0.097087376
+S9,r0,fakemusiccaps|fma,aime,Mustango,105,0.94285715
+S9,r0,fakemusiccaps|fma,aime,Riffusion,109,0.0091743115
+S9,r0,fakemusiccaps|fma,aime,Stable Audio v1,110,0.07272727
+S9,r0,fakemusiccaps|fma,aime,Stable Audio v2,104,0.009615385
+S9,r0,fakemusiccaps|fma,aime,Suno v3,107,0.10280374
+S9,r0,fakemusiccaps|fma,aime,Suno v3.5,103,0.14563107
+S9,r0,fakemusiccaps|fma,aime,Udio,99,0.11111111
+S9,r0,fakemusiccaps|fma,echoes,acestep,88,0.11363637
+S9,r0,fakemusiccaps|fma,echoes,audioldm,152,0.7763158
+S9,r0,fakemusiccaps|fma,echoes,brev,82,0.0121951215
+S9,r0,fakemusiccaps|fma,echoes,diffrhythm,161,0.049689442
+S9,r0,fakemusiccaps|fma,echoes,elevenlabs,88,0.022727273
+S9,r0,fakemusiccaps|fma,echoes,mubert,49,0.020408163
+S9,r0,fakemusiccaps|fma,echoes,musicgen,149,0.24832214
+S9,r0,fakemusiccaps|fma,echoes,producer,88,0.03409091
+S9,r0,fakemusiccaps|fma,echoes,songgen,161,0.66459626
+S9,r0,fakemusiccaps|fma,echoes,stableaudio,68,0.10294118
+S9,r0,fakemusiccaps|fma,echoes,suno,78,0.0
+S9,r0,fakemusiccaps|fma,echoes,udio,86,0.046511628
+S9,r0,fakemusiccaps|fma,music8k,acestep1.5,229,0.0
+S9,r0,fakemusiccaps|fma,music8k,heartmula,217,0.0
+S9,r0,fakemusiccaps|fma,music8k,minimax_2.6,56,0.0
+S9,r0,fakemusiccaps|fma,music8k,mureka_v9,144,0.0
+S9,r0,fakemusiccaps|fma,music8k,suno_v5,307,0.0032573289
+S9,r0,fakemusiccaps|fma,music8k,suno_v5.5,297,0.0
+S9,r0,fakemusiccaps|fma,sonics,chirp-v2-xxl-alpha,62,0.7580645
+S9,r0,fakemusiccaps|fma,sonics,chirp-v3,126,0.96031743
+S9,r0,fakemusiccaps|fma,sonics,chirp-v3.5,474,0.9746835
+S9,r0,fakemusiccaps|fma,sonics,udio-120s,457,0.6061269
+S9,r0,fakemusiccaps|fma,sonics,udio-30s,131,0.870229
+S9,r0,fakemusiccaps|jamendo,aime,AudioLDM 2 Large,103,0.9223301
+S9,r0,fakemusiccaps|jamendo,aime,AudioLDM 2 Music,103,0.79611653
+S9,r0,fakemusiccaps|jamendo,aime,MusicGen Large,106,0.14150943
+S9,r0,fakemusiccaps|jamendo,aime,MusicGen Medium,98,0.1734694
+S9,r0,fakemusiccaps|jamendo,aime,MusicGen Small,103,0.13592233
+S9,r0,fakemusiccaps|jamendo,aime,Mustango,105,0.9238095
+S9,r0,fakemusiccaps|jamendo,aime,Riffusion,109,0.0091743115
+S9,r0,fakemusiccaps|jamendo,aime,Stable Audio v1,110,0.06363636
+S9,r0,fakemusiccaps|jamendo,aime,Stable Audio v2,104,0.01923077
+S9,r0,fakemusiccaps|jamendo,aime,Suno v3,107,0.12149533
+S9,r0,fakemusiccaps|jamendo,aime,Suno v3.5,103,0.1262136
+S9,r0,fakemusiccaps|jamendo,aime,Udio,99,0.060606062
+S9,r0,fakemusiccaps|jamendo,echoes,acestep,88,0.11363637
+S9,r0,fakemusiccaps|jamendo,echoes,audioldm,152,0.78289473
+S9,r0,fakemusiccaps|jamendo,echoes,brev,82,0.0
+S9,r0,fakemusiccaps|jamendo,echoes,diffrhythm,161,0.062111802
+S9,r0,fakemusiccaps|jamendo,echoes,elevenlabs,88,0.022727273
+S9,r0,fakemusiccaps|jamendo,echoes,mubert,49,0.0
+S9,r0,fakemusiccaps|jamendo,echoes,musicgen,149,0.4966443
+S9,r0,fakemusiccaps|jamendo,echoes,producer,88,0.056818184
+S9,r0,fakemusiccaps|jamendo,echoes,songgen,161,0.7453416
+S9,r0,fakemusiccaps|jamendo,echoes,stableaudio,68,0.13235295
+S9,r0,fakemusiccaps|jamendo,echoes,suno,78,0.0
+S9,r0,fakemusiccaps|jamendo,echoes,udio,86,0.046511628
+S9,r0,fakemusiccaps|jamendo,music8k,acestep1.5,229,0.0043668123
+S9,r0,fakemusiccaps|jamendo,music8k,heartmula,217,0.004608295
+S9,r0,fakemusiccaps|jamendo,music8k,minimax_2.6,56,0.0
+S9,r0,fakemusiccaps|jamendo,music8k,mureka_v9,144,0.020833334
+S9,r0,fakemusiccaps|jamendo,music8k,suno_v5,307,0.0065146578
+S9,r0,fakemusiccaps|jamendo,music8k,suno_v5.5,297,0.0033670033
+S9,r0,fakemusiccaps|jamendo,sonics,chirp-v2-xxl-alpha,62,0.8548387
+S9,r0,fakemusiccaps|jamendo,sonics,chirp-v3,126,0.96825397
+S9,r0,fakemusiccaps|jamendo,sonics,chirp-v3.5,474,0.98945147
+S9,r0,fakemusiccaps|jamendo,sonics,udio-120s,457,0.6739606
+S9,r0,fakemusiccaps|jamendo,sonics,udio-30s,131,0.90076333
+S9,r0,echoes|fma,aime,AudioLDM 2 Large,103,0.32038835
+S9,r0,echoes|fma,aime,AudioLDM 2 Music,103,0.44660193
+S9,r0,echoes|fma,aime,MusicGen Large,106,0.10377359
+S9,r0,echoes|fma,aime,MusicGen Medium,98,0.1122449
+S9,r0,echoes|fma,aime,MusicGen Small,103,0.097087376
+S9,r0,echoes|fma,aime,Mustango,105,0.43809524
+S9,r0,echoes|fma,aime,Riffusion,109,0.018348623
+S9,r0,echoes|fma,aime,Stable Audio v1,110,0.06363636
+S9,r0,echoes|fma,aime,Stable Audio v2,104,0.07692308
+S9,r0,echoes|fma,aime,Suno v3,107,0.1495327
+S9,r0,echoes|fma,aime,Suno v3.5,103,0.106796116
+S9,r0,echoes|fma,aime,Udio,99,0.04040404
+S9,r0,echoes|fma,fakemusiccaps,MusicGen_medium,259,0.19305019
+S9,r0,echoes|fma,fakemusiccaps,audioldm2,247,0.3117409
+S9,r0,echoes|fma,fakemusiccaps,musicldm,250,0.312
+S9,r0,echoes|fma,fakemusiccaps,mustango,246,0.3495935
+S9,r0,echoes|fma,fakemusiccaps,stable_audio_open,248,0.22983871
+S9,r0,echoes|fma,music8k,acestep1.5,229,0.013100437
+S9,r0,echoes|fma,music8k,heartmula,217,0.06912442
+S9,r0,echoes|fma,music8k,minimax_2.6,56,0.017857144
+S9,r0,echoes|fma,music8k,mureka_v9,144,0.083333336
+S9,r0,echoes|fma,music8k,suno_v5,307,0.03257329
+S9,r0,echoes|fma,music8k,suno_v5.5,297,0.037037037
+S9,r0,echoes|fma,sonics,chirp-v2-xxl-alpha,62,0.5645161
+S9,r0,echoes|fma,sonics,chirp-v3,126,0.7777778
+S9,r0,echoes|fma,sonics,chirp-v3.5,474,0.7489452
+S9,r0,echoes|fma,sonics,udio-120s,457,0.50328225
+S9,r0,echoes|fma,sonics,udio-30s,131,0.18320611
+S9,r0,echoes|jamendo,aime,AudioLDM 2 Large,103,0.22330096
+S9,r0,echoes|jamendo,aime,AudioLDM 2 Music,103,0.47572815
+S9,r0,echoes|jamendo,aime,MusicGen Large,106,0.1509434
+S9,r0,echoes|jamendo,aime,MusicGen Medium,98,0.1734694
+S9,r0,echoes|jamendo,aime,MusicGen Small,103,0.14563107
+S9,r0,echoes|jamendo,aime,Mustango,105,0.33333334
+S9,r0,echoes|jamendo,aime,Riffusion,109,0.055045873
+S9,r0,echoes|jamendo,aime,Stable Audio v1,110,0.054545455
+S9,r0,echoes|jamendo,aime,Stable Audio v2,104,0.067307696
+S9,r0,echoes|jamendo,aime,Suno v3,107,0.1682243
+S9,r0,echoes|jamendo,aime,Suno v3.5,103,0.116504855
+S9,r0,echoes|jamendo,aime,Udio,99,0.07070707
+S9,r0,echoes|jamendo,fakemusiccaps,MusicGen_medium,259,0.1891892
+S9,r0,echoes|jamendo,fakemusiccaps,audioldm2,247,0.24291497
+S9,r0,echoes|jamendo,fakemusiccaps,musicldm,250,0.292
+S9,r0,echoes|jamendo,fakemusiccaps,mustango,246,0.39430895
+S9,r0,echoes|jamendo,fakemusiccaps,stable_audio_open,248,0.3467742
+S9,r0,echoes|jamendo,music8k,acestep1.5,229,0.02183406
+S9,r0,echoes|jamendo,music8k,heartmula,217,0.14285715
+S9,r0,echoes|jamendo,music8k,minimax_2.6,56,0.071428575
+S9,r0,echoes|jamendo,music8k,mureka_v9,144,0.16666667
+S9,r0,echoes|jamendo,music8k,suno_v5,307,0.09120521
+S9,r0,echoes|jamendo,music8k,suno_v5.5,297,0.043771043
+S9,r0,echoes|jamendo,sonics,chirp-v2-xxl-alpha,62,0.5967742
+S9,r0,echoes|jamendo,sonics,chirp-v3,126,0.82539684
+S9,r0,echoes|jamendo,sonics,chirp-v3.5,474,0.835443
+S9,r0,echoes|jamendo,sonics,udio-120s,457,0.58862144
+S9,r0,echoes|jamendo,sonics,udio-30s,131,0.19847329
+S9,r0,aime|fma,echoes,acestep,88,0.2159091
+S9,r0,aime|fma,echoes,audioldm,152,0.34210527
+S9,r0,aime|fma,echoes,brev,82,0.036585364
+S9,r0,aime|fma,echoes,diffrhythm,161,0.124223605
+S9,r0,aime|fma,echoes,elevenlabs,88,0.022727273
+S9,r0,aime|fma,echoes,mubert,49,0.08163265
+S9,r0,aime|fma,echoes,musicgen,149,0.046979867
+S9,r0,aime|fma,echoes,producer,88,0.14772727
+S9,r0,aime|fma,echoes,songgen,161,0.3416149
+S9,r0,aime|fma,echoes,stableaudio,68,0.0882353
+S9,r0,aime|fma,echoes,suno,78,0.012820513
+S9,r0,aime|fma,echoes,udio,86,0.10465116
+S9,r0,aime|fma,fakemusiccaps,MusicGen_medium,259,0.63320464
+S9,r0,aime|fma,fakemusiccaps,audioldm2,247,0.72064775
+S9,r0,aime|fma,fakemusiccaps,musicldm,250,0.624
+S9,r0,aime|fma,fakemusiccaps,mustango,246,0.48373982
+S9,r0,aime|fma,fakemusiccaps,stable_audio_open,248,0.41532257
+S9,r0,aime|fma,music8k,acestep1.5,229,0.030567685
+S9,r0,aime|fma,music8k,heartmula,217,0.004608295
+S9,r0,aime|fma,music8k,minimax_2.6,56,0.0
+S9,r0,aime|fma,music8k,mureka_v9,144,0.0
+S9,r0,aime|fma,music8k,suno_v5,307,0.0130293155
+S9,r0,aime|fma,music8k,suno_v5.5,297,0.0067340066
+S9,r0,aime|fma,sonics,chirp-v2-xxl-alpha,62,0.16129032
+S9,r0,aime|fma,sonics,chirp-v3,126,0.76984125
+S9,r0,aime|fma,sonics,chirp-v3.5,474,0.6371308
+S9,r0,aime|fma,sonics,udio-120s,457,0.08752735
+S9,r0,aime|fma,sonics,udio-30s,131,0.3129771
+S9,r0,aime|jamendo,echoes,acestep,88,0.1590909
+S9,r0,aime|jamendo,echoes,audioldm,152,0.25657895
+S9,r0,aime|jamendo,echoes,brev,82,0.024390243
+S9,r0,aime|jamendo,echoes,diffrhythm,161,0.0931677
+S9,r0,aime|jamendo,echoes,elevenlabs,88,0.011363637
+S9,r0,aime|jamendo,echoes,mubert,49,0.06122449
+S9,r0,aime|jamendo,echoes,musicgen,149,0.3489933
+S9,r0,aime|jamendo,echoes,producer,88,0.056818184
+S9,r0,aime|jamendo,echoes,songgen,161,0.3726708
+S9,r0,aime|jamendo,echoes,stableaudio,68,0.073529415
+S9,r0,aime|jamendo,echoes,suno,78,0.0
+S9,r0,aime|jamendo,echoes,udio,86,0.093023255
+S9,r0,aime|jamendo,fakemusiccaps,MusicGen_medium,259,0.5868726
+S9,r0,aime|jamendo,fakemusiccaps,audioldm2,247,0.6639676
+S9,r0,aime|jamendo,fakemusiccaps,musicldm,250,0.564
+S9,r0,aime|jamendo,fakemusiccaps,mustango,246,0.4593496
+S9,r0,aime|jamendo,fakemusiccaps,stable_audio_open,248,0.5282258
+S9,r0,aime|jamendo,music8k,acestep1.5,229,0.02183406
+S9,r0,aime|jamendo,music8k,heartmula,217,0.004608295
+S9,r0,aime|jamendo,music8k,minimax_2.6,56,0.0
+S9,r0,aime|jamendo,music8k,mureka_v9,144,0.0069444445
+S9,r0,aime|jamendo,music8k,suno_v5,307,0.0065146578
+S9,r0,aime|jamendo,music8k,suno_v5.5,297,0.0067340066
+S9,r0,aime|jamendo,sonics,chirp-v2-xxl-alpha,62,0.11290322
+S9,r0,aime|jamendo,sonics,chirp-v3,126,0.7619048
+S9,r0,aime|jamendo,sonics,chirp-v3.5,474,0.6687764
+S9,r0,aime|jamendo,sonics,udio-120s,457,0.12253829
+S9,r0,aime|jamendo,sonics,udio-30s,131,0.3129771

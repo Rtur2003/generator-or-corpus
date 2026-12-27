@@ -1,0 +1,26 @@
+id,source,archive_rel,member,reason
+echoes_4e317148c7504e6f,echoes,echoes/Echoes.zip,Echoes/ATA/musicgen/_musicgen_ATA_001.wav,reference track is ambiguous
+echoes_8c9d48281c9a2606,echoes,echoes/Echoes.zip,Echoes/TTA/musicgen/_musicgen_TTA_001.wav,reference track is ambiguous
+fma_18b350ed70071778,fma,fma/fma_medium.zip,fma_medium/065/065753.mp3,no usable audio
+fma_cfe319e2e650eb79,fma,fma/fma_medium.zip,fma_medium/080/080391.mp3,no usable audio
+fma_c3c3309eae025734,fma,fma/fma_medium.zip,fma_medium/098/098558.mp3,no usable audio
+fma_b4f73b17ba6baaf1,fma,fma/fma_medium.zip,fma_medium/098/098559.mp3,no usable audio
+fma_7db591c5ad47b7bd,fma,fma/fma_medium.zip,fma_medium/098/098568.mp3,no usable audio
+fma_0a0555961005fd72,fma,fma/fma_medium.zip,fma_medium/098/098569.mp3,no usable audio
+fma_7162904ee4ce82c9,fma,fma/fma_medium.zip,fma_medium/098/098571.mp3,no usable audio
+fma_858a036a44aaebd6,fma,fma/fma_medium.zip,fma_medium/099/099134.mp3,no usable audio
+fma_dc97a83d27315963,fma,fma/fma_medium.zip,fma_medium/098/098560.mp3,no usable audio
+fma_d8c41997461d7018,fma,fma/fma_medium.zip,fma_medium/098/098565.mp3,no usable audio
+fma_e1eca437a0027fd4,fma,fma/fma_medium.zip,fma_medium/098/098566.mp3,no usable audio
+fma_f3119251ef92310b,fma,fma/fma_medium.zip,fma_medium/098/098567.mp3,no usable audio
+fma_6bda4a4f1902ed1a,fma,fma/fma_medium.zip,fma_medium/105/105247.mp3,no usable audio
+fma_5f64b7fdacf8fec3,fma,fma/fma_medium.zip,fma_medium/107/107535.mp3,no usable audio
+fma_18b16558308a9b8c,fma,fma/fma_medium.zip,fma_medium/108/108925.mp3,no usable audio
+fma_eeba2a9ef2fdf0c8,fma,fma/fma_medium.zip,fma_medium/126/126981.mp3,no usable audio
+fma_d465a6dc7ddf3d44,fma,fma/fma_medium.zip,fma_medium/001/001486.mp3,no usable audio
+fma_92ead3083c293300,fma,fma/fma_medium.zip,fma_medium/005/005574.mp3,no usable audio
+fma_43c4162dfac96df1,fma,fma/fma_medium.zip,fma_medium/044/044374.mp3,no usable audio
+fma_41c83538e8fb406f,fma,fma/fma_medium.zip,fma_medium/048/048949.mp3,no usable audio
+fma_0b25810704836a01,fma,fma/fma_medium.zip,fma_medium/127/127336.mp3,no usable audio
+fma_077a52282ce7352a,fma,fma/fma_medium.zip,fma_medium/133/133297.mp3,no usable audio
+fma_536d9d27b5e3c9cf,fma,fma/fma_medium.zip,fma_medium/143/143992.mp3,no usable audio

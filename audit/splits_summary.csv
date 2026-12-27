@@ -1,0 +1,14 @@
+,,files,files,files,groups,groups,groups,sample,sample,sample,paper1_overlap,paper1_overlap,paper1_overlap
+partition,,calibration,test,train,calibration,test,train,calibration,test,train,calibration,test,train
+source,label,,,,,,,,,,,,
+aime,ai,948,1500,3552,74,121,289,750,1250,3000,312,372,1284
+aime,human,79,125,296,74,121,289,79,125,296,26,31,107
+echoes,ai,378,1514,2570,15,41,77,378,1250,2570,378,1514,2570
+echoes_ref,human,7,20,40,5,9,26,7,20,40,7,20,40
+fakemusiccaps,ai,3925,6880,16800,785,1372,3360,750,1250,3000,0,0,5
+fma,human,3829,6059,15089,833,1393,3305,767,1311,3104,693,852,2116
+jamendo,human,1175,2207,5307,224,376,961,750,1250,3000,99,38,364
+music8k,ai,446,1400,1768,147,251,593,446,1250,1768,0,0,0
+musicnet,human,38,70,222,13,28,80,38,70,222,0,0,0
+song_describer,human,82,164,460,24,50,117,82,164,460,0,6,14
+sonics,ai,7239,12516,29319,3757,6495,15184,750,1250,3000,0,0,0
