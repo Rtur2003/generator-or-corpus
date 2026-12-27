@@ -408,8 +408,8 @@ System & In-domain & Same generator & New generator & Same $-$ new \\
 into clips whose generator also occurs in $F_i$ (same) and clips whose generator family does not (new). In-domain:
 test clips of $F_i$ whose generator occurs in $F_k$. Human clips: test partition of the training human corpus. Family
 match: same product line (Suno, Udio, MusicGen, AudioLDM, Stable Audio, Mustango). Exact match: same model and
-version, leaving out clips that share only the family. Riffusion (AIME) and the same company's later FUZZ~2.0 (Echoes)
-count as different families. Same $-$ new uses comparisons with both values and can differ from the column difference,
+version, leaving out clips that share only the family. Riffusion (AIME) and Producer (Echoes, the same company's later
+FUZZ~2.0) count as different families. Same $-$ new uses comparisons with both values and can differ from the column difference,
 even in sign (S0, exact). Values average 20 class-balanced draws. Intervals: 2,000 lineage-group replicates.}}
 \end{{table*}}
 """
@@ -429,7 +429,7 @@ IMPL = {"clean": "Stored 30-s window, unprocessed",
         "mp3_32": "LAME, constant bit rate (kbit/s)", "aac_128": "FFmpeg AAC encoder, 128 kbit/s",
         "opus_64": "libopus at 48 kHz, 64 kbit/s",
         "encodec_1.5": "24-kHz EnCodec, 2, 4, 8 and 32 codebooks",
-        "dac44": "44.1-kHz DAC, 9 codebooks (about 7.8 kbit/s)", "dac44_q2": "44.1-kHz DAC, 2 codebooks (about 1.7 kbit/s)",
+        "dac44": "44.1-kHz DAC, all 9 codebooks (about 7.8 kbit/s)", "dac44_q2": "44.1-kHz DAC, 2 codebooks (about 1.7 kbit/s)",
         "lp4k": "Control: 5th-order Butterworth low-pass, one causal pass"}
 
 
@@ -574,6 +574,11 @@ def numbers_grid():
     for name, s, sh in [("SOneIn", "S1", "in"), ("SOneGen", "S1", "gen"), ("SOneReal", "S1", "real"), ("SEightIn", "S8", "in"),
                         ("SEightGen", "S8", "gen"), ("SEightReal", "S8", "real"), ("SNineIn", "S9", "in")]:
         mac[name] = num(m[s, "r1_lp7", sh])
+    c = table("cells")
+    mac["DrawSdMax"] = num(c.draw_sd.max())
+    c = c[(c.system != "S0") & (c.regime == "r1_lp7")].groupby("shift")[["tpr_at_1fpr", "eer"]].mean()
+    for sh, name in [("in", "In"), ("gen", "Gen"), ("real", "Real"), ("joint", "Joint")]:
+        mac[f"TprOne{name}"], mac[f"Eer{name}"] = num(c.tpr_at_1fpr[sh]), num(c.eer[sh])
     cost = m[:, "r0", "in"] - m[:, "r1_lp7", "in"].reindex(FOUR)  # in-domain AUROC lost by the equalization
     mac |= {"EqCostNine": num(cost["S9"])} | span("EqCostRest", cost[THREE])
     share = table("review_shares", "system", "regime")
@@ -586,6 +591,9 @@ def numbers_grid():
     mac["HThreeNRates"] = str(g.groupby("system").size().iloc[0])
     mac["HThreeNGens"] = str(len(g[["source", "generator"]].drop_duplicates()))
     mac["HThreeBelowMin"], mac["HThreeBelowMax"] = str(below.min()), str(below.max())
+    worst = g[g.system != "S0"].groupby(["system", "train"]).tpr.min()
+    assert len(worst) == 40 and (worst < 0.5).all()
+    mac["HThreePairMax"] = num(worst.max())
     mac |= {f"HThreeMed{WORD[s]}": num(v) for s, v in g.groupby("system").tpr.median().items()}
 
     p = table("policies").groupby(["policy", "shift"])[["fpr", "tpr"]].mean()
@@ -771,6 +779,7 @@ def numbers_generators():
     assert len(own) == 15 and not (own.fpr_lo > 0.05).any()
     assert x[classical & ~stt].eval("fpr_lo <= 0.05 <= fpr_hi").all() and (x[classical & stt].fpr_lo > 0.05).sum() == 2
     mac |= span("ExtraFpr", own.fpr) | span("ExtraStt", x[whole & stt].fpr) | span("ExtraSttRwcC", x[classical & stt].fpr)
+    mac |= span("ExtraSttRwcJ", x[(x.corpus == "rwc J") & stt].fpr)
     mac["ExtraHiMax"] = num(own.fpr_hi.max())
 
     p = table("e12_spectttra", "regime", "condition", "variant").loc["r1_lp7"]

@@ -13,7 +13,7 @@ other pair, so that a change of generator and a change of recordings can be meas
 | `code/` | scripts for the canonical store, splits, features, training, evaluation, tables and figures; `code/tools/pipeline.sh` lists every step in order |
 | `preregistration/` | the registration frozen on 2026-12-15, before any test window was scored |
 
-The package takes 82 MB: CSV and JSON files, Python and shell scripts.
+The package takes 141 MB: CSV and JSON files, Python and shell scripts.
 
 ## Checking the results
 
